@@ -1,0 +1,1194 @@
+{"text": "It's a complicated thing that happens to peoples' heads from time to time, where we just lose all hope and meaning in the world.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 110100000001000000000, "id": "00000000"}
+{"text": "Im so upset.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000001"}
+{"text": "I just cant say anything to her because I dont want to lose my one source of happiness.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000002"}
+{"text": "Like maybe I'm just not exerting enough energy to sleep through the night.", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "00000003"}
+{"text": "i burnt out and i still am unmotivated and feeling like shit.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Feelings_of_worthlessness", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 110100000001011000110, "id": "00000004"}
+{"text": "I mean my emotions are much more strong than usual.", "symptoms": ["Crying", "Agitation", "Irritability"], "label_id": 110000010000, "id": "00000005"}
+{"text": "This makes me feel awesome!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000006"}
+{"text": "I havent even read it and I want to cry.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000007"}
+{"text": "I'll definitely keep everything here in mind and start working on it ASAP.", "symptoms": ["Concentration_difficulty"], "label_id": 100, "id": "00000008"}
+{"text": "I get depressed and anxious about this too.", "symptoms": ["Sadness", "Pessimism", "Crying", "Irritability"], "label_id": 110000000100000010000, "id": "00000009"}
+{"text": "I do feel bad about it.", "symptoms": ["Sadness", "Guilty_feelings"], "label_id": 100010000000000000000, "id": "0000000A"}
+{"text": "I'd be pretty fucking happy.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000000B"}
+{"text": "I hate myself so much, and my evident stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "0000000C"}
+{"text": "But Id feel so terrible, even if someone did, for some reason, love me.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "0000000D"}
+{"text": "Ughhhh I'm in this position too and I am really pissed off, I feel your pain so much.", "symptoms": ["Sadness", "Irritability"], "label_id": 100000000000000010000, "id": "0000000E"}
+{"text": "I fucking hated it.", "symptoms": ["Irritability"], "label_id": 10000, "id": "0000000F"}
+{"text": "My instant reaction is to cry out of frustration during tests, which is so frivolous and annoying.", "symptoms": ["Sadness", "Agitation", "Irritability"], "label_id": 100000000010000010000, "id": "00000010"}
+{"text": "I won't get an award at the end of the year as everyone expects, and every time I think about that I feel sick.", "symptoms": ["Sadness", "Pessimism"], "label_id": 110000000000000000000, "id": "00000011"}
+{"text": "At one point I was stuck, and couldn't figure out what to do next.", "symptoms": ["Indecision", "Concentration_difficulty"], "label_id": 100000100, "id": "00000012"}
+{"text": "I feel so bad, I obviously am being so rude, but i cant help it.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Irritability"], "label_id": 101011100000000010000, "id": "00000013"}
+{"text": "When your mood is improved, you are more interesting to other people.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000014"}
+{"text": "I am utterly useless, and unable to get through a day without raging, debilitating thoughts.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Concentration_difficulty"], "label_id": 100010000100000000100, "id": "00000015"}
+{"text": "I know my thoughts get louder when I'm stressed, overwhelmed, hungry, angry, lonely, or tired.", "symptoms": ["Agitation", "Irritability", "Tiredness_or_fatigue"], "label_id": 10000010010, "id": "00000016"}
+{"text": "Since childhood, I've been sad, anxious, or sick.", "symptoms": ["Sadness", "Crying", "Agitation", "Loss_of_energy"], "label_id": 100000000110001000000, "id": "00000017"}
+{"text": "I cant even explain how much I hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 101000100100010000000, "id": "00000018"}
+{"text": "Now i feel even better!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000019"}
+{"text": "\"I am error.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "0000001A"}
+{"text": "It feels so shitty sometimes.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Self-dislike"], "label_id": 110100100000000000000, "id": "0000001B"}
+{"text": "Feelimg tired all the time sucks, especially when you cant figure out how to stop it.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 100100000001001000110, "id": "0000001C"}
+{"text": "I only feel stupid when I'm around other people because I start comparing myself to them.", "symptoms": ["Feelings_of_worthlessness"], "label_id": 10000000, "id": "0000001D"}
+{"text": "I am so sorry to everyone that I may have hurt.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Self-incrimination"], "label_id": 100011110000000000000, "id": "0000001E"}
+{"text": "I have no motivation for school, no motivation for anything.", "symptoms": ["Pessimism", "Social_withdrawal"], "label_id": 10000000001000000000, "id": "0000001F"}
+{"text": "Also, the main quest was way too short and there were a few instances where I continued on without realizing that I couldn't go back and accomplish things that I'd missed.", "symptoms": ["Concentration_difficulty"], "label_id": 100, "id": "00000020"}
+{"text": "I have no idea what to do.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "00000021"}
+{"text": "Nap for a long span", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "00000022"}
+{"text": "I look to how shitty are the lifes of some people I know and how badly I don't want to end up like them.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000023"}
+{"text": "But I got older and found that's it's just who I am, and it's fine.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "00000024"}
+{"text": "I'm sorry this is so badly written i just pulled an all nighter and now I'm tired lol", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "00000025"}
+{"text": "): its terrible when it feels like nothing works to get you out of a rut.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Indecision"], "label_id": 110100000001100000000, "id": "00000026"}
+{"text": "I cry about everything and care too much about everything, which leaves me burnt out and drained.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Irritability"], "label_id": 100010000100000010000, "id": "00000027"}
+{"text": "I cried a little reading it.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000028"}
+{"text": "I had some of the best times of my life, and you get incredibly close to all the guys, which really helps whenever you're in trouble or need help.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000029"}
+{"text": "Its so pointless for someone as worthless as me.", "symptoms": ["Sense_of_failure", "Loss_of_Pleasure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1100100000010000000, "id": "0000002A"}
+{"text": "I barely know what to do anymore.", "symptoms": ["Pessimism", "Social_withdrawal", "Indecision", "Concentration_difficulty"], "label_id": 10000000001100000100, "id": "0000002B"}
+{"text": "It was fun, even though I'm introverted.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000002C"}
+{"text": "I don't really have a lot of advice, don't have all this figured out for myself, sorry.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "0000002D"}
+{"text": "I really enjoy the freedom that comes along with owning a succulent.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000002E"}
+{"text": "Such a Failure in School", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101010100000010000000, "id": "0000002F"}
+{"text": "These are my experiences and what I like.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000030"}
+{"text": "I also tried to make myself eat a little bit of solid food every day even though it was usually only a couple bites.", "symptoms": ["Changes_in_appetite"], "label_id": 1000, "id": "00000031"}
+{"text": "I cant stand myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Self-incrimination"], "label_id": 101000110000000000000, "id": "00000032"}
+{"text": "Im feeling super relaxed tho!", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "00000033"}
+{"text": "I wish I didnt exist.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000034"}
+{"text": "I get depressed and anxious about this too.", "symptoms": ["Sadness", "Pessimism", "Crying", "Irritability"], "label_id": 110000000100000010000, "id": "00000035"}
+{"text": "Im probably a pain to be around due to my overall gloomy mood (though I can be cheerful at times).", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 100100000001000000000, "id": "00000036"}
+{"text": "Otherwise nothing will happen.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000037"}
+{"text": "I dont think I can survive the next couple of years, and I dont know if I even want to.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000038"}
+{"text": "Im saying I want to die", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000039"}
+{"text": "Can you be loved with a mental illness?", "symptoms": ["Sadness", "Pessimism", "Guilty_feelings", "Crying"], "label_id": 110010000100000000000, "id": "0000003A"}
+{"text": "I was super depressed, nobody cared.", "symptoms": ["Sadness", "Social_withdrawal", "Feelings_of_worthlessness"], "label_id": 100000000001010000000, "id": "0000003B"}
+{"text": "I feel like I will be disappointed.", "symptoms": ["Pessimism", "Sense_of_failure", "Sense_of_punishment"], "label_id": 11001000000000000000, "id": "0000003C"}
+{"text": "Great question, I'm interested as well.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000003D"}
+{"text": "I finally feel hope for my future, and to me, I consider that an achievement.", "symptoms": ["Pessimism", "Loss_of_Pleasure"], "label_id": 10100000000000000000, "id": "0000003E"}
+{"text": "Its so pointless for someone as worthless as me.", "symptoms": ["Sense_of_failure", "Loss_of_Pleasure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1100100000010000000, "id": "0000003F"}
+{"text": "It used to bother me, but I started feeling more rested after I accepted it as normal for me at this point in my life.", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "00000040"}
+{"text": "There's still hope out there.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000041"}
+{"text": "No wonder life seems dull.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000042"}
+{"text": "to put it simply, I am just too terrified to do so.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000043"}
+{"text": "I do not deserve to live anymore.", "symptoms": ["Sadness", "Suicidal_ideas"], "label_id": 100000001000000000000, "id": "00000044"}
+{"text": "I am so whiny, so disgustingly insensitive.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "00000045"}
+{"text": "Since childhood, I've been sad, anxious, or sick.", "symptoms": ["Sadness", "Crying", "Agitation", "Loss_of_energy"], "label_id": 100000000110001000000, "id": "00000046"}
+{"text": "Same here it pissed me off so much.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000047"}
+{"text": "I found the support and approach there invaluable).", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000048"}
+{"text": "The main point is that at first you might thinking any of these marginal things will make you miserable, and they might really make you miserable at first, but I'm amazed at the way my preferences change over time with repeated use.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000049"}
+{"text": "Loud noises make me almost have a panic attack and I have many weird associations with different things that set me off.", "symptoms": ["Irritability"], "label_id": 10000, "id": "0000004A"}
+{"text": "All I do is eat, sleep, and look at my phone because thats all I have the energy to do.", "symptoms": ["Loss_of_energy", "Change_of_sleep", "Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 1101010, "id": "0000004B"}
+{"text": "Its actually starting to get really frustrating, and I just feel really stupid.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Agitation", "Irritability"], "label_id": 101000100010000010000, "id": "0000004C"}
+{"text": "I'm frustrated by the severity.", "symptoms": ["Irritability"], "label_id": 10000, "id": "0000004D"}
+{"text": "I know what its like to want to kill yourself.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "0000004E"}
+{"text": "Besides the fact that I have anxiety, mild depression and suicidal ideation, I am constantly stressed and appear downtrodden all day.", "symptoms": ["Sadness", "Pessimism", "Crying"], "label_id": 110000000100000000000, "id": "0000004F"}
+{"text": "We are depressed so we propably dont compliment ourselves enough.", "symptoms": ["Loss_of_Pleasure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 100100000010000000, "id": "00000050"}
+{"text": "I don't regret any of it.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "00000051"}
+{"text": "im not confidence anymore i have anxiety i have depression i have trust issues to my girlfriend and im crying my eyes out i feel pain in my heart that i have never felt before.", "symptoms": ["Sadness", "Self-dislike", "Crying"], "label_id": 100000100100000000000, "id": "00000052"}
+{"text": "It's pretty annoying.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000053"}
+{"text": "I feel so absolutely disappointed in myself for almost wanting others to fail.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111011100000010000000, "id": "00000054"}
+{"text": "It just gets worse over time.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000055"}
+{"text": "I often hate the success of others", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Irritability"], "label_id": 111010100000000010000, "id": "00000056"}
+{"text": "Hope today goes well.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000057"}
+{"text": "In my head, I feel that any reason that I come up with to live is trivial and unimportant, and that I'm basically living for nothing.", "symptoms": ["Pessimism", "Sense_of_failure", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 11100000001000000000, "id": "00000058"}
+{"text": "I'm still pissed abt that.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000059"}
+{"text": "Its so stressful and i usually avoid social situations when i know that could happen... im sorry i dont know if its serious and im sad to hear that u get nauseous.. i hope you get better!", "symptoms": ["Sadness", "Social_withdrawal"], "label_id": 100000000001000000000, "id": "0000005A"}
+{"text": "I have bad anxiety too", "symptoms": ["Irritability"], "label_id": 10000, "id": "0000005B"}
+{"text": "I have said a couple things without thinking of the consequences and immediately after I internally regretted it but didn't correct it.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "0000005C"}
+{"text": "Thats why I hate myself so much.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "0000005D"}
+{"text": "I bawled my eyes out.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000005E"}
+{"text": "I'm feeling a little bit hungry but nothing that I can't handle, but I'm craving some pizza/pasta like I've never craved before.", "symptoms": ["Changes_in_appetite"], "label_id": 1000, "id": "0000005F"}
+{"text": "i burnt out and i still am unmotivated and feeling like shit.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Feelings_of_worthlessness", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 110100000001011000110, "id": "00000060"}
+{"text": "Sitting next to the person you love most in the world.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000061"}
+{"text": "Omfg I feel enlightened", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "00000062"}
+{"text": "I barely know what to do anymore.", "symptoms": ["Pessimism", "Social_withdrawal", "Indecision", "Concentration_difficulty"], "label_id": 10000000001100000100, "id": "00000063"}
+{"text": "But I'm still really disappointed!", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000064"}
+{"text": "I feel exactly the same way - particularly with the grades and everything.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "00000065"}
+{"text": "Im so sorry for being unbearably whiny and dramatic.", "symptoms": ["Sadness", "Agitation", "Irritability"], "label_id": 100000000010000010000, "id": "00000066"}
+{"text": "Can you be loved with a mental illness?", "symptoms": ["Sadness", "Pessimism", "Guilty_feelings", "Crying"], "label_id": 110010000100000000000, "id": "00000067"}
+{"text": "I dont take naps, but every morning I feel sick with stress Im not even sure why.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "00000068"}
+{"text": "I'm tired of feeling like something is intrinsically broken within me.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "00000069"}
+{"text": "Urges can flare up when there are stressful things going on.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "0000006A"}
+{"text": "I used it when I was sad or numb or anxious, even when I was happy at times.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000006B"}
+{"text": "I didn't really know what I was doing, but I loved the sense of freedom and exploration.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000006C"}
+{"text": "My instant reaction is to cry out of frustration during tests, which is so frivolous and annoying.", "symptoms": ["Sadness", "Agitation", "Irritability"], "label_id": 100000000010000010000, "id": "0000006D"}
+{"text": "I self harmed as a coping mechanism and I absolutely did not want people to know.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "0000006E"}
+{"text": "Im failing.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "0000006F"}
+{"text": "It's more gradual, and it makes you feel like you can cope with upcoming stressors.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "00000070"}
+{"text": "One thing for sure, I know that I'm not going to feel better if I keep doing what I'm doing- sitting on the couch or laying in bed.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000071"}
+{"text": "This post brought tears to my eyes.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000072"}
+{"text": "I thought about this way too much for my own good lol.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "00000073"}
+{"text": "I am utterly useless, and unable to get through a day without raging, debilitating thoughts.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Concentration_difficulty"], "label_id": 100010000100000000100, "id": "00000074"}
+{"text": "I am currently experiencing anxiety, mild depression and suicidal ideation.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000075"}
+{"text": "But it's certainly not very emotionally fulfilling.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000076"}
+{"text": "I really hate it sometimes.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000077"}
+{"text": "I get depressed and anxious about this too.", "symptoms": ["Sadness", "Pessimism", "Crying", "Irritability"], "label_id": 110000000100000010000, "id": "00000078"}
+{"text": "Yeah, mainly because Im tired all the time, no matter how much sleep I get.", "symptoms": ["Change_of_sleep", "Tiredness_or_fatigue"], "label_id": 100010, "id": "00000079"}
+{"text": "A lot of people think that it's all about being sad, but another huge symptom is not feeling anything.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "0000007A"}
+{"text": "I love that album so much", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000007B"}
+{"text": "Im probably a pain to be around due to my overall gloomy mood (though I can be cheerful at times).", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 100100000001000000000, "id": "0000007C"}
+{"text": "If you say, \"I hate myself!\"", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "0000007D"}
+{"text": "Feelimg tired all the time sucks, especially when you cant figure out how to stop it.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 100100000001001000110, "id": "0000007E"}
+{"text": "This is what happiness looks like", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000007F"}
+{"text": "Ill never have a successful career.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000080"}
+{"text": "It's a hard conundrum and I have yet to fully decide.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "00000081"}
+{"text": "My depression does manifest in my expression though - Im bad at hiding my feelings, which is something I hate about myself.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 111000100100010000000, "id": "00000082"}
+{"text": "Now I'm trying to sleep for more than two hours and I'm about to give up again.", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "00000083"}
+{"text": "I can't quite wrap my head around this.", "symptoms": ["Concentration_difficulty"], "label_id": 100, "id": "00000084"}
+{"text": "If you are depressed and want to kill yourself, I've been there.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000085"}
+{"text": "Sometimes we aren't really angry with ourselves, we're hurt, and angry at the wrongs other people have done to us.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000086"}
+{"text": "Sometimes we just don't have that strength, and that is okay.", "symptoms": ["Loss_of_energy", "Tiredness_or_fatigue"], "label_id": 1000010, "id": "00000087"}
+{"text": "But for example im depressed and socially anxous.", "symptoms": ["Sadness", "Social_withdrawal"], "label_id": 100000000001000000000, "id": "00000088"}
+{"text": "My instant reaction is to cry out of frustration during tests, which is so frivolous and annoying.", "symptoms": ["Sadness", "Agitation", "Irritability"], "label_id": 100000000010000010000, "id": "00000089"}
+{"text": "That's a good thing I'd imagine, it means I don't have to feel ashamed when i cry", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000008A"}
+{"text": "I feel so absolutely disappointed in myself for almost wanting others to fail.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111011100000010000000, "id": "0000008B"}
+{"text": "I'm feeling better about what I'm doing now.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000008C"}
+{"text": "* There is always hope, always something new to try.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "0000008D"}
+{"text": "I barely know what to do anymore.", "symptoms": ["Pessimism", "Social_withdrawal", "Indecision", "Concentration_difficulty"], "label_id": 10000000001100000100, "id": "0000008E"}
+{"text": "I mean it sucks but at least I know I don't wanna die now.", "symptoms": ["Pessimism", "Suicidal_ideas"], "label_id": 10000001000000000000, "id": "0000008F"}
+{"text": "Classic Sad ending, but it really happened.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000090"}
+{"text": "Im so sorry for being unbearably whiny and dramatic.", "symptoms": ["Sadness", "Agitation", "Irritability"], "label_id": 100000000010000010000, "id": "00000091"}
+{"text": "A lot of us were depressed, alone, and anxious.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000092"}
+{"text": "Things just stop being fun, everythings just a chore.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000093"}
+{"text": "Im such a repulsive waste of life - unproductive, worthless, and with a future thats crumbling before it has even begun.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 111000000000010000000, "id": "00000094"}
+{"text": "My production quality has generally been pretty bad.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "00000095"}
+{"text": "I'm so tired, and being tired only makes it worse.", "symptoms": ["Loss_of_energy", "Tiredness_or_fatigue"], "label_id": 1000010, "id": "00000096"}
+{"text": "But it crushes me as I wake up each day to know that none of this will ever happen.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000097"}
+{"text": "I am utterly useless, and unable to get through a day without raging, debilitating thoughts.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Concentration_difficulty"], "label_id": 100010000100000000100, "id": "00000098"}
+{"text": "I just feel like if they see a bad mark theyll reject me point blank.", "symptoms": ["Sense_of_punishment"], "label_id": 1000000000000000, "id": "00000099"}
+{"text": "Really, really sad day here in Brazil.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000009A"}
+{"text": "I want to cry", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "0000009B"}
+{"text": "She is the love of my life i love her more than anything.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000009C"}
+{"text": "It makes me really self conscious cause I'm a really small person pretty much everywhere and I hear nothing but negative stuff about that.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "0000009D"}
+{"text": "Part of me still feels like I have no right to be depressed, but I'm now pretty sure that I have it.", "symptoms": ["Sadness", "Guilty_feelings", "Self-dislike"], "label_id": 100010100000000000000, "id": "0000009E"}
+{"text": "I love completing all the side quests.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000009F"}
+{"text": "\"today I don't feel like doing anything...\"", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Tiredness_or_fatigue"], "label_id": 100000001000000010, "id": "000000A0"}
+{"text": "Yes you really cant know 100% surely if someday the love of your life is going to fuck you up.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000000A1"}
+{"text": "It's exhilarating to watch it finally roll over after a great run, huh?", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000A2"}
+{"text": "I know my thoughts get louder when I'm stressed, overwhelmed, hungry, angry, lonely, or tired.", "symptoms": ["Agitation", "Irritability", "Tiredness_or_fatigue"], "label_id": 10000010010, "id": "000000A3"}
+{"text": "For a moment I was elated that I had done it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000A4"}
+{"text": "I didnt drop out, but took some time off after a suicide attempt landed me in the hospital.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000000A5"}
+{"text": "I hate myself so much, I wish I could just die.", "symptoms": ["Sadness", "Pessimism", "Self-dislike", "Suicidal_ideas"], "label_id": 110000101000000000000, "id": "000000A6"}
+{"text": "I am so sorry to everyone that I may have hurt.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Self-incrimination"], "label_id": 100011110000000000000, "id": "000000A7"}
+{"text": "I guess I am a child, who doesn't read so good.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000000A8"}
+{"text": "I think I have depression. Stream of consciousness rant", "symptoms": ["Sadness", "Loss_of_Pleasure", "Agitation"], "label_id": 100100000010000000000, "id": "000000A9"}
+{"text": "Definitely, I feel like my memory has declined so much since I started having real episodes", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000000AA"}
+{"text": "It's a bit like intrusive thoughts in real life- just because you think about something awful doesn't mean you want to do it, that you're going to do it, or that it has some deep meaning.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000000AB"}
+{"text": "Just let me grieve in peace :'(", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "000000AC"}
+{"text": "I thought I'd never be happy or fulfilled.", "symptoms": ["Pessimism", "Loss_of_Pleasure"], "label_id": 10100000000000000000, "id": "000000AD"}
+{"text": "A lifetime of being comically awful makes you a paranoid, jaded, angry person.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000000AE"}
+{"text": "I am a horrible person.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000000AF"}
+{"text": "Very happy with it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000B0"}
+{"text": "I feel so absolutely disappointed in myself for almost wanting others to fail.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111011100000010000000, "id": "000000B1"}
+{"text": "Thank you so much, I'm so excited to try all of these goodies out!!!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000B2"}
+{"text": "Movies remind me of that, too, and it makes me sad.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000000B3"}
+{"text": "I feel like crying when other people cry, I feel disgust when others do, anger, joy, etc., even when I don't know the original source of their emotion.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "000000B4"}
+{"text": "Thats why I hate myself so much.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000000B5"}
+{"text": "Im 15 as well, and I am also absolutely miserable.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "000000B6"}
+{"text": "Forced to go to therapy", "symptoms": ["Sense_of_failure", "Suicidal_ideas"], "label_id": 1000001000000000000, "id": "000000B7"}
+{"text": "I feel sick to my stomach - Im so worthless, I could never do that.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 111000000000010000000, "id": "000000B8"}
+{"text": "I dont know what to do.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "000000B9"}
+{"text": "I feel lightheaded and sick constantly, and even the smallest chores make me tired.", "symptoms": ["Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 1000110, "id": "000000BA"}
+{"text": "I absolutely hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000000BB"}
+{"text": "I cry about everything and care too much about everything, which leaves me burnt out and drained.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Irritability"], "label_id": 100010000100000010000, "id": "000000BC"}
+{"text": "I often hate the success of others", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Irritability"], "label_id": 111010100000000010000, "id": "000000BD"}
+{"text": "It's really fun and makes for great memories.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000BE"}
+{"text": "My depression does manifest in my expression though - Im bad at hiding my feelings, which is something I hate about myself.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 111000100100010000000, "id": "000000BF"}
+{"text": "It was so incredibly satisfying", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000C0"}
+{"text": "What helps me is keeping suicide as a comforting last resort.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000000C1"}
+{"text": "I hate myself every day because of my grades.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "000000C2"}
+{"text": "I'm very happy with my Roku.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000C3"}
+{"text": "Even \"fun\" things are dreaded, because they drain me so much.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "000000C4"}
+{"text": "I thought I was failing as a wife.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000000C5"}
+{"text": "Urges flare up when things like that happen and we're sad and stressed and overwhelmed.", "symptoms": ["Sadness", "Crying", "Agitation", "Irritability"], "label_id": 100000000110000010000, "id": "000000C6"}
+{"text": "I have sleeping problems and thats why i usually skip school(thats why im stressed all the time).", "symptoms": ["Change_of_sleep", "Tiredness_or_fatigue"], "label_id": 100010, "id": "000000C7"}
+{"text": "thank you so much for the kind words, they made my day.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000C8"}
+{"text": "it fills me with hope that there isnt just one neat path.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000000C9"}
+{"text": "Perfectionism in conjunction with extremely low self esteem has contributed to this.", "symptoms": ["Sense_of_failure", "Self-dislike"], "label_id": 1000100000000000000, "id": "000000CA"}
+{"text": "Im more upset with myself for leaving it within reach.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "000000CB"}
+{"text": "Its a dark cloud over my life too.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000000CC"}
+{"text": "I absolutely hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000000CD"}
+{"text": "I'm so stoked.", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "000000CE"}
+{"text": "and am very happy about it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000CF"}
+{"text": "I'm not trying to be a dick and sorry for being long winded, but just take a step back and realize that we're all basically the same, just trying to find some happiness and meaning in life.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000D0"}
+{"text": "My therapist even said upfront that things will get worse before it gets better.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000000D1"}
+{"text": "Seemed no matter what I did, the end result wasn't good.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure"], "label_id": 111000000000000000000, "id": "000000D2"}
+{"text": "I am so sorry to everyone that I may have hurt.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Self-incrimination"], "label_id": 100011110000000000000, "id": "000000D3"}
+{"text": "I'm sorry, I didn't mean to make you unhappy.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "000000D4"}
+{"text": "I admit my mistake, I was thinking about it the wrong way.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000000D5"}
+{"text": "A lengthy slew of toxic thoughts", "symptoms": ["Sadness", "Self-dislike", "Agitation"], "label_id": 100000100010000000000, "id": "000000D6"}
+{"text": "I think I'd be extremely desperate and would run around crying and screaming.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000000D7"}
+{"text": "I feel so absolutely disappointed in myself for almost wanting others to fail.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111011100000010000000, "id": "000000D8"}
+{"text": "I loved putting the story together as I went along, and after I was finished I really enjoyed reading other people's interpretations of the game.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000D9"}
+{"text": "Anything below perfection leave me as a disappointed, crying mess.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Crying", "Irritability"], "label_id": 111010100100000010000, "id": "000000DA"}
+{"text": "Everything makes me tired.", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "000000DB"}
+{"text": "Ill be left a sobbing, useless mess for the rest of my life - which may not last much longer, at this rate.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000000DC"}
+{"text": "The \"best\" part of my life is now almost gone, and  Im already watching my future crumble at my fingertips as my grades steadily decline.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000000DD"}
+{"text": "I recently came to the realization that I'm bi, but I've never had a sexual encounter with a man before.", "symptoms": [], "label_id": 0, "id": "000000DE"}
+{"text": "I am HORRIFYING.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000000DF"}
+{"text": "The prospect of suicide is such a comfort", "symptoms": ["Pessimism", "Suicidal_ideas"], "label_id": 10000001000000000000, "id": "000000E0"}
+{"text": "That was fun to figure out!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000E1"}
+{"text": "Being around someone who is constantly bringing your mood down (even though its not on purpose) gets very tiring, even though you care about them and want to help them feel more positive.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000000E2"}
+{"text": "I feel lightheaded and sick constantly, and even the smallest chores make me tired.", "symptoms": ["Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 1000110, "id": "000000E3"}
+{"text": "I often hate the success of others", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Irritability"], "label_id": 111010100000000010000, "id": "000000E4"}
+{"text": "My depression does manifest in my expression though - Im bad at hiding my feelings, which is something I hate about myself.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 111000100100010000000, "id": "000000E5"}
+{"text": "Feelimg tired all the time sucks, especially when you cant figure out how to stop it.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 100100000001001000110, "id": "000000E6"}
+{"text": "It's a complicated thing that happens to peoples' heads from time to time, where we just lose all hope and meaning in the world.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 110100000001000000000, "id": "000000E7"}
+{"text": "Definitely didn't have my hopes up, I just figure something is better than nothing", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000000E8"}
+{"text": "All I do is eat, sleep, and look at my phone because thats all I have the energy to do.", "symptoms": ["Loss_of_energy", "Change_of_sleep", "Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 1101010, "id": "000000E9"}
+{"text": "Break-ups SUCK, there is no denying that.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000000EA"}
+{"text": "Your post and thoughts bring us joy!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000EB"}
+{"text": "If I let it, it can drive me fucking nuts- makes me irritable and hate everyone just for having the audacity to be themselves.", "symptoms": ["Sadness", "Irritability"], "label_id": 100000000000000010000, "id": "000000EC"}
+{"text": "Wondering how much longer you can do this before you kill yourself is your body's intuition knowing this isn't right and saying it wants out.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000000ED"}
+{"text": "Needless to say, I was pretty annoyed.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000000EE"}
+{"text": "I shouldn't be upset about it because I was fine and nothing bad happened.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment"], "label_id": 100011000000000000000, "id": "000000EF"}
+{"text": "Im failing school im failing my life.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000000F0"}
+{"text": "I'm honestly terrified getting ready to jump in.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000000F1"}
+{"text": "Everyone gets sad sometimes but depression is when it doesn't go away and it effects your daily life.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000000F2"}
+{"text": "My seizures got to the point where I was afraid to go anywhere, do anything, or try new things, and all I could manage was to lay on the couch and cry.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "000000F3"}
+{"text": "Why am I so useless?", "symptoms": ["Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 1000000000010000000, "id": "000000F4"}
+{"text": "It's making my anxiety really bad and idk how to cope.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000000F5"}
+{"text": "Apparently Ive been doing it wrong.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000000F6"}
+{"text": "But the worst is if im in a crowded place i always feel like dying.", "symptoms": ["Sadness", "Social_withdrawal"], "label_id": 100000000001000000000, "id": "000000F7"}
+{"text": "): its terrible when it feels like nothing works to get you out of a rut.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Indecision"], "label_id": 110100000001100000000, "id": "000000F8"}
+{"text": "im not confidence anymore i have anxiety i have depression i have trust issues to my girlfriend and im crying my eyes out i feel pain in my heart that i have never felt before.", "symptoms": ["Sadness", "Self-dislike", "Crying"], "label_id": 100000100100000000000, "id": "000000F9"}
+{"text": "Just feels like whatever I try to do, someone else could've done it better, or it's just not the right thing to do.", "symptoms": ["Sense_of_failure", "Loss_of_Pleasure"], "label_id": 1100000000000000000, "id": "000000FA"}
+{"text": "I have mostly solved this in my life by simply being introspective about what makes me happy.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000000FB"}
+{"text": "And I hate how I feel the need to burden other people with this.", "symptoms": ["Sadness", "Self-incrimination"], "label_id": 100000010000000000000, "id": "000000FC"}
+{"text": "Ohh I feel this... it creates so much stress... that constant fear that you're going to be found out or exposed, and that the only coping skill you have will be taken away, you'll get in trouble, or that people won't understand and react badly.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000000FD"}
+{"text": "i burnt out and i still am unmotivated and feeling like shit.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Feelings_of_worthlessness", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 110100000001011000110, "id": "000000FE"}
+{"text": "Why am I so useless?", "symptoms": ["Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 1000000000010000000, "id": "000000FF"}
+{"text": "Ughhhh I'm in this position too and I am really pissed off, I feel your pain so much.", "symptoms": ["Sadness", "Irritability"], "label_id": 100000000000000010000, "id": "00000100"}
+{"text": "It's incredibly easy to look down on the people we've been before, or to be discontented with where we are because we wish we were somewhere else.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000101"}
+{"text": "Thats why I think I should never get into a relationship - Im drained even being by myself.", "symptoms": ["Loss_of_interest_in_sex"], "label_id": 1, "id": "00000102"}
+{"text": "because of her Im crying at the moment and i have pain in my heart like real pain i feel like some one is poking it with needles.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000103"}
+{"text": "I used to be really mean to people too, and i feel really bad about it, and I wish I could apologize to them.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 101011100000000000000, "id": "00000104"}
+{"text": "i hate myself so much, and i hate my obvious stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "00000105"}
+{"text": "I thought I'd never be happy or fulfilled.", "symptoms": ["Pessimism", "Loss_of_Pleasure"], "label_id": 10100000000000000000, "id": "00000106"}
+{"text": "I know that everything  seems pointless and useless right now, but it will get better.", "symptoms": ["Pessimism", "Feelings_of_worthlessness"], "label_id": 10000000000010000000, "id": "00000107"}
+{"text": "Even the smallest compliment feels amazing and its okay.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000108"}
+{"text": "I am so dumb.", "symptoms": ["Feelings_of_worthlessness"], "label_id": 10000000, "id": "00000109"}
+{"text": "I really hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "0000010A"}
+{"text": "Seemed no matter what I did, the end result wasn't good.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure"], "label_id": 111000000000000000000, "id": "0000010B"}
+{"text": "Its totally exhausting and draining.", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "0000010C"}
+{"text": "I'm sorry, I wish I could just make everything better.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "0000010D"}
+{"text": "And I hate how I feel the need to burden other people with this.", "symptoms": ["Sadness", "Self-incrimination"], "label_id": 100000010000000000000, "id": "0000010E"}
+{"text": "I do feel bad about it.", "symptoms": ["Sadness", "Guilty_feelings"], "label_id": 100010000000000000000, "id": "0000010F"}
+{"text": "\"today I don't feel like doing anything...\"", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Tiredness_or_fatigue"], "label_id": 100000001000000010, "id": "00000110"}
+{"text": "I want to cry", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000111"}
+{"text": "Im such a useless idiot.", "symptoms": ["Self-dislike", "Feelings_of_worthlessness"], "label_id": 100000010000000, "id": "00000112"}
+{"text": "i hate myself so much, and i hate my obvious stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "00000113"}
+{"text": "I feel so absolutely disappointed in myself for almost wanting others to fail.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111011100000010000000, "id": "00000114"}
+{"text": "im failing my life im losing grip on my self.", "symptoms": ["Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1000100000010000000, "id": "00000115"}
+{"text": "These little things make me feel like I have a grip on life, so maybe theyll help you too.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000116"}
+{"text": "It sucks though, always feeling ashamed and undeserving.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111010100000010000000, "id": "00000117"}
+{"text": "I'm not stressed about anything at all, which is weird because I'm a planner and a worrier!", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "00000118"}
+{"text": "apologies for the extreme negativity everyone.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment"], "label_id": 111011000000000000000, "id": "00000119"}
+{"text": "Just because I feel like cutting doesn't mean I have to act on it, and thinking of it like that helps me put some space between feeling like I need to cut and actually doing it.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "0000011A"}
+{"text": "\"](/spoiler) Fucking tears everywhere, every single time I remember that moment.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "0000011B"}
+{"text": "This just made my day!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000011C"}
+{"text": "My co-workers are excellent, good fun and hard working.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000011D"}
+{"text": "It's really fucked up and depressing and intense.", "symptoms": ["Irritability"], "label_id": 10000, "id": "0000011E"}
+{"text": "It feels really annoying.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000011F"}
+{"text": "I barely know what to do anymore.", "symptoms": ["Pessimism", "Social_withdrawal", "Indecision", "Concentration_difficulty"], "label_id": 10000000001100000100, "id": "00000120"}
+{"text": "I don't think about baseball during sex any more.", "symptoms": ["Loss_of_interest_in_sex"], "label_id": 1, "id": "00000121"}
+{"text": "I'm just kidding I cry like a baby every other month after remembering a pet that died or wallowing in my own depression.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000122"}
+{"text": "But I was desperate and felt my only options were to drop out or drop dead, and I didn't really want to die.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000123"}
+{"text": "Last week I had less than two hours of sleep for three days in a row.", "symptoms": ["Change_of_sleep"], "label_id": 100000, "id": "00000124"}
+{"text": "I feel like a fucking loser.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "00000125"}
+{"text": "Im so scared and exhausted as well.", "symptoms": ["Sadness", "Tiredness_or_fatigue"], "label_id": 100000000000000000010, "id": "00000126"}
+{"text": "I feel like a fucking loser.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "00000127"}
+{"text": "Thats quite interesting actually.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000128"}
+{"text": "I used to be really mean to people too, and i feel really bad about it, and I wish I could apologize to them.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 101011100000000000000, "id": "00000129"}
+{"text": "Dealing with depression is hard.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000012A"}
+{"text": "Then again I'm a weirdo and have fun doing this stuff.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000012B"}
+{"text": "Im not sure what to do.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "0000012C"}
+{"text": "I hate myself so much, I wish I could just die.", "symptoms": ["Sadness", "Pessimism", "Self-dislike", "Suicidal_ideas"], "label_id": 110000101000000000000, "id": "0000012D"}
+{"text": "Cry.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "0000012E"}
+{"text": "I found someone I love and truly want to be with, and she seems to genuinely care about me.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000012F"}
+{"text": "I hate myself so much, I wish I could just die.", "symptoms": ["Sadness", "Pessimism", "Self-dislike", "Suicidal_ideas"], "label_id": 110000101000000000000, "id": "00000130"}
+{"text": "And it was unbelievably fun.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000131"}
+{"text": "I try to pay attention, I really do, but I just naturally zone out in conversations a lot or forget to do things.", "symptoms": ["Concentration_difficulty"], "label_id": 100, "id": "00000132"}
+{"text": "I don't understand why I choose to keep on living, that I've just not fully realized how little I care about my own life.", "symptoms": ["Pessimism", "Suicidal_ideas", "Social_withdrawal"], "label_id": 10000001001000000000, "id": "00000133"}
+{"text": "Forced to go to therapy", "symptoms": ["Sense_of_failure", "Suicidal_ideas"], "label_id": 1000001000000000000, "id": "00000134"}
+{"text": "i'll take the death thanks", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000135"}
+{"text": "I was smart like you but I wasn't able to finish and felt like failure, like life would never be worth anything because I wasn't worth anything.", "symptoms": ["Loss_of_Pleasure", "Feelings_of_worthlessness"], "label_id": 100000000010000000, "id": "00000136"}
+{"text": "Unmotivated, lazy, over emotional, feeling like shit, i over eat or eat too little, nothing is enjoyable or interesting.", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 100000001000001010, "id": "00000137"}
+{"text": "Just feels like whatever I try to do, someone else could've done it better, or it's just not the right thing to do.", "symptoms": ["Sense_of_failure", "Loss_of_Pleasure"], "label_id": 1100000000000000000, "id": "00000138"}
+{"text": "Ah, fun times.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000139"}
+{"text": "Urges flare up when things like that happen and we're sad and stressed and overwhelmed.", "symptoms": ["Sadness", "Crying", "Agitation", "Irritability"], "label_id": 100000000110000010000, "id": "0000013A"}
+{"text": "Enjoyable.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000013B"}
+{"text": "I used to get annoyed about things like this, but I matured and it doesn't bother me now.", "symptoms": ["Irritability"], "label_id": 10000, "id": "0000013C"}
+{"text": "i burnt out and i still am unmotivated and feeling like shit.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Feelings_of_worthlessness", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 110100000001011000110, "id": "0000013D"}
+{"text": "Suicide.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "0000013E"}
+{"text": "I know how horrible I am when I enter an anxious or depressive state.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 100011100000000000000, "id": "0000013F"}
+{"text": "I do not deserve to live anymore.", "symptoms": ["Sadness", "Suicidal_ideas"], "label_id": 100000001000000000000, "id": "00000140"}
+{"text": "I can enjoy myself more.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000141"}
+{"text": "I get depressed and anxious about this too.", "symptoms": ["Sadness", "Pessimism", "Crying", "Irritability"], "label_id": 110000000100000010000, "id": "00000142"}
+{"text": "i have no idea what to do.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "00000143"}
+{"text": "My life is already disintegrating, and I hate my grades.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "00000144"}
+{"text": "Cry.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000145"}
+{"text": "His compliment was one of the coolest things to happen to me.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000146"}
+{"text": "It feels so shitty sometimes.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Self-dislike"], "label_id": 110100100000000000000, "id": "00000147"}
+{"text": "It's like everyone is moving on and I've been passed by.", "symptoms": ["Feelings_of_worthlessness"], "label_id": 10000000, "id": "00000148"}
+{"text": "In those days I usually feel lazier and don't want to do anything the whole day.", "symptoms": ["Social_withdrawal", "Tiredness_or_fatigue"], "label_id": 1000000010, "id": "00000149"}
+{"text": "I am a person who experiences toxics envious thoughts constantly.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "0000014A"}
+{"text": "If I let it, it can drive me fucking nuts- makes me irritable and hate everyone just for having the audacity to be themselves.", "symptoms": ["Sadness", "Irritability"], "label_id": 100000000000000010000, "id": "0000014B"}
+{"text": "I get more urges when I'm hungry, angry, lonely, overwhelmed, or tired.", "symptoms": ["Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 1010, "id": "0000014C"}
+{"text": "I had a rough home life and was bullied in school, which gave me a very negative outlook on life.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "0000014D"}
+{"text": "my whole future is ruined, and all the good marks I have received before are useless now.", "symptoms": ["Pessimism", "Feelings_of_worthlessness"], "label_id": 10000000000010000000, "id": "0000014E"}
+{"text": "Exercise has been proven to be a pretty bad way to lose weight, but it's a damn good way to improve your mood and just generally feel better.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000014F"}
+{"text": "But still I'd be hella pissed", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000150"}
+{"text": "I've beat the campaign and most of the showcases, and I love this game.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000151"}
+{"text": "thyroid and anxiety", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "00000152"}
+{"text": "Basicly just a long period of time without food.", "symptoms": ["Changes_in_appetite"], "label_id": 1000, "id": "00000153"}
+{"text": "I thought it was hopeless and I was exhausted.", "symptoms": ["Loss_of_energy", "Tiredness_or_fatigue"], "label_id": 1000010, "id": "00000154"}
+{"text": "I mean my emotions are much more strong than usual.", "symptoms": ["Crying", "Agitation", "Irritability"], "label_id": 110000010000, "id": "00000155"}
+{"text": "I have never been diagnosed with anxiety or anything, but I am a fairly \"high-strung\" person, however I didn't notice anything out of the ordinary in regards to my mental health.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "00000156"}
+{"text": "And best of all, I found this awesome community!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000157"}
+{"text": "Slept for 90 minutes in the afternoon and felt really tired later, which was expected.", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "00000158"}
+{"text": "This just adds to the many factors that are contributing to my already-crumbling future, as I have posted about before.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "00000159"}
+{"text": "On the other hand, if you're waiting for the best and the best happens, you're like \"meh, ok.\", and if something bad happens you're very sad.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "0000015A"}
+{"text": "I have something similar happen where people will randomly ask if Im okay because I look sad.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000015B"}
+{"text": "i burnt out and i still am unmotivated and feeling like shit.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Feelings_of_worthlessness", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 110100000001011000110, "id": "0000015C"}
+{"text": "I hate myself so much, and my evident stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "0000015D"}
+{"text": "Youre going to make me cry.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "0000015E"}
+{"text": "My body convulses so much that it looks like I'm seizing.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "0000015F"}
+{"text": "I really hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "00000160"}
+{"text": "I feel so absolutely disappointed in myself for almost wanting others to fail.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111011100000010000000, "id": "00000161"}
+{"text": "i burnt out and i still am unmotivated and feeling like shit.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Feelings_of_worthlessness", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 110100000001011000110, "id": "00000162"}
+{"text": "It was a lot of the same stuff- making me take the blame, isolating me from friends, etc.", "symptoms": ["Self-incrimination"], "label_id": 10000000000000, "id": "00000163"}
+{"text": "The self harm just gets worse and worse and will never be enough.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000164"}
+{"text": "I thought I was the only one who almost wishes for the panic attack to happen so I'll feel better.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000165"}
+{"text": "My depression does manifest in my expression though - Im bad at hiding my feelings, which is something I hate about myself.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 111000100100010000000, "id": "00000166"}
+{"text": "Wishing I could die", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000167"}
+{"text": "It sucks though, always feeling ashamed and undeserving.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111010100000010000000, "id": "00000168"}
+{"text": "Life is fucked.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000169"}
+{"text": "I know how horrible I am when I enter an anxious or depressive state.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 100011100000000000000, "id": "0000016A"}
+{"text": "I shouldn't be upset about it because I was fine and nothing bad happened.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment"], "label_id": 100011000000000000000, "id": "0000016B"}
+{"text": "I feel so bad, I obviously am being so rude, but i cant help it.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Irritability"], "label_id": 101011100000000010000, "id": "0000016C"}
+{"text": "We wanted to do so much and just didn't have time.", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "0000016D"}
+{"text": "Getting  too excited forces you to wake up!", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "0000016E"}
+{"text": "I cant finnish anything [help please]", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "0000016F"}
+{"text": "I mean my emotions are much more strong than usual.", "symptoms": ["Crying", "Agitation", "Irritability"], "label_id": 110000010000, "id": "00000170"}
+{"text": "Every time I have an edible, even when I consciously limit myself to a very small dose, I cease to function.", "symptoms": ["Changes_in_appetite"], "label_id": 1000, "id": "00000171"}
+{"text": "[Spoilers AMoL] I just finished a memory of light for the first time. My soul is in shambles.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000172"}
+{"text": "I havent even read it and I want to cry.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000173"}
+{"text": "I'm just kidding I cry like a baby every other month after remembering a pet that died or wallowing in my own depression.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000174"}
+{"text": "My MOH can't come to my wedding [sad rant]", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000175"}
+{"text": "All my previous passions and hobbies have gone down the drain.", "symptoms": ["Pessimism", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 10100000001000000000, "id": "00000176"}
+{"text": "I used to be really mean to people too, and i feel really bad about it, and I wish I could apologize to them.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 101011100000000000000, "id": "00000177"}
+{"text": "Own that shit and fucking enjoy it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000178"}
+{"text": "All my previous passions and hobbies have gone down the drain.", "symptoms": ["Pessimism", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 10100000001000000000, "id": "00000179"}
+{"text": "Thats why I hate myself so much.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "0000017A"}
+{"text": "Intrusive thoughts also usually signal that I have a need that's not being met (like I'm hungry, angry, lonely, tired, stressed, overwhelmed, whatever) and so it helps to take a minute to ask, What do I need in this moment?", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000017B"}
+{"text": "I am utterly useless, and unable to get through a day without raging, debilitating thoughts.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Concentration_difficulty"], "label_id": 100010000100000000100, "id": "0000017C"}
+{"text": "We are depressed so we propably dont compliment ourselves enough.", "symptoms": ["Loss_of_Pleasure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 100100000010000000, "id": "0000017D"}
+{"text": "I loved this moment.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000017E"}
+{"text": "Best decision ever.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "0000017F"}
+{"text": "I'm so proud of myself for this one!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000180"}
+{"text": "I would honestly be pretty damn happy about it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000181"}
+{"text": "I don't understand why I choose to keep on living, that I've just not fully realized how little I care about my own life.", "symptoms": ["Pessimism", "Suicidal_ideas", "Social_withdrawal"], "label_id": 10000001001000000000, "id": "00000182"}
+{"text": "Depression is creeping back in along with anxiety.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000183"}
+{"text": "Again, I'm sorry, and I hope you understand my mistakes.", "symptoms": ["Guilty_feelings", "Self-incrimination"], "label_id": 10010000000000000, "id": "00000184"}
+{"text": "It was really isolating and in some ways made things worse (though I was relieved to be out of the abusive situation).", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000185"}
+{"text": "It makes me think something happened or there is some sort of reason so I feel bad.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "00000186"}
+{"text": "I cant stand myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Self-incrimination"], "label_id": 101000110000000000000, "id": "00000187"}
+{"text": "Can you be loved with a mental illness?", "symptoms": ["Sadness", "Pessimism", "Guilty_feelings", "Crying"], "label_id": 110010000100000000000, "id": "00000188"}
+{"text": "I performed poorly this year, something that crushes me every day to think about, and I know that I wont get an award.", "symptoms": ["Sense_of_failure", "Self-dislike"], "label_id": 1000100000000000000, "id": "00000189"}
+{"text": "The more I check the time, the more anxious I get and the harder it is to sleep.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "0000018A"}
+{"text": "It's bad for my heart and my psyche at this rate.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000018B"}
+{"text": "I am so sorry to everyone that I may have hurt.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Self-incrimination"], "label_id": 100011110000000000000, "id": "0000018C"}
+{"text": "I am so swallowed by this anxiety, depression, and self-hatred.", "symptoms": ["Sadness", "Guilty_feelings", "Self-dislike"], "label_id": 100010100000000000000, "id": "0000018D"}
+{"text": "It just makes me hate myself more.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 111001100000000000000, "id": "0000018E"}
+{"text": "But Id feel so terrible, even if someone did, for some reason, love me.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "0000018F"}
+{"text": "I'm tired of always feeling sick and like nothing is ever right.", "symptoms": ["Sadness", "Irritability"], "label_id": 100000000000000010000, "id": "00000190"}
+{"text": "Its actually starting to get really frustrating, and I just feel really stupid.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Agitation", "Irritability"], "label_id": 101000100010000010000, "id": "00000191"}
+{"text": "I get more urges when I'm hungry, angry, lonely, overwhelmed, or tired.", "symptoms": ["Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 1010, "id": "00000192"}
+{"text": "The time we got to spend with our closest family members was amazing, the level of stress was low, and it was truly an intimate experience we will cherish forever.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000193"}
+{"text": "Why am I so useless.", "symptoms": ["Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 1000000000010000000, "id": "00000194"}
+{"text": "Feeling more motivated today!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000195"}
+{"text": "I feel the same way - the thought of actually killing myself fills me with such anxiety.", "symptoms": ["Sadness", "Suicidal_ideas"], "label_id": 100000001000000000000, "id": "00000196"}
+{"text": "Otherwise what I did was try and go to events and do hobbies that interested me- which was hard when I was feeling depressed but I tried to do something that excited me each day.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000197"}
+{"text": "I'm very tempted to get these things all the time, because I value my time.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000198"}
+{"text": "Its so terrifying - life petrifies me.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000199"}
+{"text": "We are of course, responsible for our own actions.", "symptoms": ["Self-incrimination"], "label_id": 10000000000000, "id": "0000019A"}
+{"text": "I dont even know who I am when I snap at people, and I feel so disgusting afterwards.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Irritability"], "label_id": 101000100000000010000, "id": "0000019B"}
+{"text": "You dont need to check on me, its my fault.", "symptoms": ["Self-incrimination"], "label_id": 10000000000000, "id": "0000019C"}
+{"text": "I experienced something similar with my panic disorder and I felt so trapped, like things would never get better and I would always be sick, even if there wasn't anything physically wrong.", "symptoms": ["Irritability"], "label_id": 10000, "id": "0000019D"}
+{"text": "Since childhood, I've been sad, anxious, or sick.", "symptoms": ["Sadness", "Crying", "Agitation", "Loss_of_energy"], "label_id": 100000000110001000000, "id": "0000019E"}
+{"text": "Sometimes we just don't have that strength, and that is okay.", "symptoms": ["Loss_of_energy", "Tiredness_or_fatigue"], "label_id": 1000010, "id": "0000019F"}
+{"text": "I didn't gain any weight, but I was pretty drowsy (But I welcomed that because otherwise I wasn't getting any sleep).", "symptoms": ["Change_of_sleep", "Tiredness_or_fatigue"], "label_id": 100010, "id": "000001A0"}
+{"text": "This keeps me going every day.", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "000001A1"}
+{"text": "The prospect of suicide is such a comfort", "symptoms": ["Pessimism", "Suicidal_ideas"], "label_id": 10000001000000000000, "id": "000001A2"}
+{"text": "I hate this so much!", "symptoms": ["Irritability"], "label_id": 10000, "id": "000001A3"}
+{"text": "I was just expressing my frustration.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000001A4"}
+{"text": "I felt okay if I was on my bed and not doing too much.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000001A5"}
+{"text": "Unmotivated, lazy, over emotional, feeling like shit, i over eat or eat too little, nothing is enjoyable or interesting.", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 100000001000001010, "id": "000001A6"}
+{"text": "I am so angry and disappointed with myself and my obvious lack of intelligence.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness", "Irritability"], "label_id": 101000100000010010000, "id": "000001A7"}
+{"text": "Im feeling super relaxed tho!", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "000001A8"}
+{"text": "It feels so shitty sometimes.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Self-dislike"], "label_id": 110100100000000000000, "id": "000001A9"}
+{"text": "Nothing I do is ever enough, is it?", "symptoms": ["Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1000100000010000000, "id": "000001AA"}
+{"text": "All my previous passions and hobbies have gone down the drain.", "symptoms": ["Pessimism", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 10100000001000000000, "id": "000001AB"}
+{"text": "I am a horrible person.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000001AC"}
+{"text": "Forgotten by all, friends, family, father.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "000001AD"}
+{"text": "It just makes me hate myself more.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 111001100000000000000, "id": "000001AE"}
+{"text": "We are extremely happy with it.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "000001AF"}
+{"text": "i burnt out and i still am unmotivated and feeling like shit.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Feelings_of_worthlessness", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 110100000001011000110, "id": "000001B0"}
+{"text": "It sucks so bad and it feels pointless to even try.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure"], "label_id": 110100000000000000000, "id": "000001B1"}
+{"text": "Can you be loved with a mental illness?", "symptoms": ["Sadness", "Pessimism", "Guilty_feelings", "Crying"], "label_id": 110010000100000000000, "id": "000001B2"}
+{"text": "I dont even know who I am when I snap at people, and I feel so disgusting afterwards.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Irritability"], "label_id": 101000100000000010000, "id": "000001B3"}
+{"text": "Im so sorry for being unbearably whiny and dramatic.", "symptoms": ["Sadness", "Agitation", "Irritability"], "label_id": 100000000010000010000, "id": "000001B4"}
+{"text": "\"today I don't feel like doing anything...\"", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Tiredness_or_fatigue"], "label_id": 100000001000000010, "id": "000001B5"}
+{"text": "Sometimes I still relapse, but I don't beat myself up over it and I don't feel trapped anymore.", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "000001B6"}
+{"text": "Its in the palm of my hands if I ever see my future crumble too irreparably.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000001B7"}
+{"text": "I've been feeling slightly better about life recently... a little excited for the future, which is rare.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000001B8"}
+{"text": "I'd be back on my feet in 20 minutes, often exhausted from the whole ordeal.", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "000001B9"}
+{"text": "So we were bored to tears most of the time and that wasn't making me feel better at all.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Crying"], "label_id": 100100000100000000000, "id": "000001BA"}
+{"text": "It just makes me hate myself more.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 111001100000000000000, "id": "000001BB"}
+{"text": "I don't understand why I choose to keep on living, that I've just not fully realized how little I care about my own life.", "symptoms": ["Pessimism", "Suicidal_ideas", "Social_withdrawal"], "label_id": 10000001001000000000, "id": "000001BC"}
+{"text": "Depression is mainly centered around a sense of self-worthlessness for me.", "symptoms": ["Sense_of_failure", "Self-dislike", "Self-incrimination", "Feelings_of_worthlessness"], "label_id": 1000110000010000000, "id": "000001BD"}
+{"text": "I had a rough home life and was bullied in school, which gave me a very negative outlook on life.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "000001BE"}
+{"text": "I was super depressed, nobody cared.", "symptoms": ["Sadness", "Social_withdrawal", "Feelings_of_worthlessness"], "label_id": 100000000001010000000, "id": "000001BF"}
+{"text": "And then being too broke to buy things you actually need.", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "000001C0"}
+{"text": "It's a complicated thing that happens to peoples' heads from time to time, where we just lose all hope and meaning in the world.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 110100000001000000000, "id": "000001C1"}
+{"text": "I felt so much better after I quit most socials... now I have more control and I'm not being bombarded by everyone else's highlight reels so it's easier to not compare myself to them.", "symptoms": ["Social_withdrawal"], "label_id": 1000000000, "id": "000001C2"}
+{"text": "It sucks though, always feeling ashamed and undeserving.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111010100000010000000, "id": "000001C3"}
+{"text": "I can't sleep bc it beats so hard and then it's all I can focus on.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "000001C4"}
+{"text": "I liked the movie, and this event was fun.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001C5"}
+{"text": "It just makes me hate myself more.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 111001100000000000000, "id": "000001C6"}
+{"text": "I'm not sure it will ever go away, but the difference is that now it doesn't have such a hold on me, that negative voice isn't so loud, and I know how to manage these feelings.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000001C7"}
+{"text": "Seemed no matter what I did, the end result wasn't good.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure"], "label_id": 111000000000000000000, "id": "000001C8"}
+{"text": "My mum always gets mad at me for being sad or in a bad mood and that makes me feel like sobbing in a tiny ball.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000001C9"}
+{"text": "I know it's petty but it makes me feel better.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001CA"}
+{"text": "We are extremely happy with it.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "000001CB"}
+{"text": "Forgotten by all, friends, family, father.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "000001CC"}
+{"text": "It's one of my favorite experiences, driving through it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001CD"}
+{"text": "I hate myself", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "000001CE"}
+{"text": "I don't want to be a failure.", "symptoms": ["Sadness", "Sense_of_failure"], "label_id": 101000000000000000000, "id": "000001CF"}
+{"text": "Now, I feel like I have more to live for.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000001D0"}
+{"text": "cause real life SUCKS", "symptoms": ["Sadness", "Pessimism"], "label_id": 110000000000000000000, "id": "000001D1"}
+{"text": "The beautiful scenes are amazing.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001D2"}
+{"text": "It's not only a money making side-hustle, but a fun hobby and passion project.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001D3"}
+{"text": "I am so whiny, so disgustingly insensitive.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000001D4"}
+{"text": "Unmotivated, lazy, over emotional, feeling like shit, i over eat or eat too little, nothing is enjoyable or interesting.", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 100000001000001010, "id": "000001D5"}
+{"text": "To suddenly not be that person anymore completely sucked.", "symptoms": ["Sadness", "Self-dislike"], "label_id": 100000100000000000000, "id": "000001D6"}
+{"text": "Depression is mainly centered around a sense of self-worthlessness for me.", "symptoms": ["Sense_of_failure", "Self-dislike", "Self-incrimination", "Feelings_of_worthlessness"], "label_id": 1000110000010000000, "id": "000001D7"}
+{"text": "I was crying while reading this post - I am so, so sorry that you are feeling this way.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "000001D8"}
+{"text": "So we were bored to tears most of the time and that wasn't making me feel better at all.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Crying"], "label_id": 100100000100000000000, "id": "000001D9"}
+{"text": "I feel like I dont even get excited about things anymore.", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Loss_of_interest_in_sex"], "label_id": 100000001000000001, "id": "000001DA"}
+{"text": "Depression is mainly centered around a sense of self-worthlessness for me.", "symptoms": ["Sense_of_failure", "Self-dislike", "Self-incrimination", "Feelings_of_worthlessness"], "label_id": 1000110000010000000, "id": "000001DB"}
+{"text": "I just hate how Im alone with my thoughts during that time.", "symptoms": ["Sadness", "Self-dislike"], "label_id": 100000100000000000000, "id": "000001DC"}
+{"text": "\"I've been feeling really anxious \\[and depressed?\\] lately and am having trouble with \\[ work, school, relationships, whatever\\] because of it.\"", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000001DD"}
+{"text": "Anything below perfection leave me as a disappointed, crying mess.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Crying", "Irritability"], "label_id": 111010100100000010000, "id": "000001DE"}
+{"text": "Never have I ever had suicidal thoughts.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000001DF"}
+{"text": "I snap at people or sometimes hit myself in the middle of a panic attack.", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "000001E0"}
+{"text": "It's a silly problem to have, and I feel like an entitled brat for even complaining about it.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "000001E1"}
+{"text": "Im such a repulsive waste of life - unproductive, worthless, and with a future thats crumbling before it has even begun.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 111000000000010000000, "id": "000001E2"}
+{"text": "I'm tired of feeling like something is intrinsically broken within me.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "000001E3"}
+{"text": "My depression does manifest in my expression though - Im bad at hiding my feelings, which is something I hate about myself.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 111000100100010000000, "id": "000001E4"}
+{"text": "Im not suicidal or homicidal or anything like that, but I'm just sick and tired of feeling this way.", "symptoms": ["Loss_of_Pleasure", "Agitation", "Social_withdrawal"], "label_id": 100000011000000000, "id": "000001E5"}
+{"text": "thank you for this uplifting story, I really needed it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001E6"}
+{"text": "I'm tired of being in pain, if it's not one thing, it's something else, and sometimes I just want out.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000001E7"}
+{"text": "Ill never be successful.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000001E8"}
+{"text": "I honestly cried during every single episode.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "000001E9"}
+{"text": "I was pretty proud of myself for that.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000001EA"}
+{"text": "Keep the idea of suicide as the last resort in your mind.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000001EB"}
+{"text": "There's no way to fix this as far as I know.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000001EC"}
+{"text": "Urges flare up when things like that happen and we're sad and stressed and overwhelmed.", "symptoms": ["Sadness", "Crying", "Agitation", "Irritability"], "label_id": 100000000110000010000, "id": "000001ED"}
+{"text": "I cant stand myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Self-incrimination"], "label_id": 101000110000000000000, "id": "000001EE"}
+{"text": "I'm not stressed about anything at all, which is weird because I'm a planner and a worrier!", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "000001EF"}
+{"text": "I dont even know what to do with myself.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "000001F0"}
+{"text": "Does anyone else wake up in the middle of the night with a panic attack?", "symptoms": ["Change_of_sleep"], "label_id": 100000, "id": "000001F1"}
+{"text": "It makes me feel better too.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001F2"}
+{"text": "I cry about everything and care too much about everything, which leaves me burnt out and drained.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Irritability"], "label_id": 100010000100000010000, "id": "000001F3"}
+{"text": "It's always been shit", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000001F4"}
+{"text": "Im 15 as well, and I am also absolutely miserable.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "000001F5"}
+{"text": "I am a high school student who needs to die.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000001F6"}
+{"text": "I find myself filled with contempt for the intelligent individuals who are receiving top marks, which also manifests in more self-hatred.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "000001F7"}
+{"text": "So as I said in the title, I cannot express how happy it makes it to finally have it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001F8"}
+{"text": "Actually I was the rude person in this one.", "symptoms": ["Self-dislike", "Self-incrimination"], "label_id": 110000000000000, "id": "000001F9"}
+{"text": "So yea fun times lol", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000001FA"}
+{"text": "I'm so tired, and being tired only makes it worse.", "symptoms": ["Loss_of_energy", "Tiredness_or_fatigue"], "label_id": 1000010, "id": "000001FB"}
+{"text": "I am a horrible person.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000001FC"}
+{"text": "Im probably a pain to be around due to my overall gloomy mood (though I can be cheerful at times).", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 100100000001000000000, "id": "000001FD"}
+{"text": "I think I have depression. Stream of consciousness rant", "symptoms": ["Sadness", "Loss_of_Pleasure", "Agitation"], "label_id": 100100000010000000000, "id": "000001FE"}
+{"text": "apologies for the extreme negativity everyone.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment"], "label_id": 111011000000000000000, "id": "000001FF"}
+{"text": "I was being cyberbullied and it just made my depression even worse.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000200"}
+{"text": "Sometimes it just feels useless to even talk at all.", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal"], "label_id": 100000001000000000, "id": "00000201"}
+{"text": "I cant even explain how much I hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 101000100100010000000, "id": "00000202"}
+{"text": "A lengthy slew of toxic thoughts", "symptoms": ["Sadness", "Self-dislike", "Agitation"], "label_id": 100000100010000000000, "id": "00000203"}
+{"text": "I love it!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000204"}
+{"text": "I fucking pity myself and hate myself but those feelings are better that feeling empty and emotionless, sometimes just crying can make you feel 10 times better.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000205"}
+{"text": "Im already failing in high school - I feel like I have no life or future.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000206"}
+{"text": "I feel like I will be disappointed.", "symptoms": ["Pessimism", "Sense_of_failure", "Sense_of_punishment"], "label_id": 11001000000000000000, "id": "00000207"}
+{"text": "While I did have thoughts about maybe jumping ship, as you put it, it wasn't an option for me.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000208"}
+{"text": "But there's no sense crying over every mistake.", "symptoms": ["Sense_of_punishment"], "label_id": 1000000000000000, "id": "00000209"}
+{"text": "All I do is eat, sleep, and look at my phone because thats all I have the energy to do.", "symptoms": ["Loss_of_energy", "Change_of_sleep", "Changes_in_appetite", "Tiredness_or_fatigue"], "label_id": 1101010, "id": "0000020A"}
+{"text": "Fuck this week", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000020B"}
+{"text": "I dont even deserve to, due to my utter lack of intelligence.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "0000020C"}
+{"text": "im failing my life im losing grip on my self.", "symptoms": ["Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1000100000010000000, "id": "0000020D"}
+{"text": "I absolutely hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "0000020E"}
+{"text": "Anything below perfection leave me as a disappointed, crying mess.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Crying", "Irritability"], "label_id": 111010100100000010000, "id": "0000020F"}
+{"text": "It felt hopeless, and somehow even violent like I was being tossed about in the waves.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000210"}
+{"text": "I performed poorly this year, something that crushes me every day to think about, and I know that I wont get an award.", "symptoms": ["Sense_of_failure", "Self-dislike"], "label_id": 1000100000000000000, "id": "00000211"}
+{"text": "I do not know what to do with myself, and my anxiety is heightened with mild depression.", "symptoms": ["Sadness", "Indecision"], "label_id": 100000000000100000000, "id": "00000212"}
+{"text": "Such a Failure in School", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101010100000010000000, "id": "00000213"}
+{"text": "I know that things will just get harder.", "symptoms": ["Pessimism", "Sense_of_punishment"], "label_id": 10001000000000000000, "id": "00000214"}
+{"text": "It pisses me off so much.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000215"}
+{"text": "): its terrible when it feels like nothing works to get you out of a rut.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Indecision"], "label_id": 110100000001100000000, "id": "00000216"}
+{"text": "Its actually starting to get really frustrating, and I just feel really stupid.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Agitation", "Irritability"], "label_id": 101000100010000010000, "id": "00000217"}
+{"text": "Actually I was the rude person in this one.", "symptoms": ["Self-dislike", "Self-incrimination"], "label_id": 110000000000000, "id": "00000218"}
+{"text": "I thought it was hopeless and I was exhausted.", "symptoms": ["Loss_of_energy", "Tiredness_or_fatigue"], "label_id": 1000010, "id": "00000219"}
+{"text": "I cry about everything and care too much about everything, which leaves me burnt out and drained.", "symptoms": ["Sadness", "Guilty_feelings", "Crying", "Irritability"], "label_id": 100010000100000010000, "id": "0000021A"}
+{"text": "I was a cutter, I was suicidal, and I felt like I had no future.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "0000021B"}
+{"text": "I didn't gain any weight, but I was pretty drowsy (But I welcomed that because otherwise I wasn't getting any sleep).", "symptoms": ["Change_of_sleep", "Tiredness_or_fatigue"], "label_id": 100010, "id": "0000021C"}
+{"text": "i hate myself so much, and i hate my obvious stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "0000021D"}
+{"text": "Its so stressful and i usually avoid social situations when i know that could happen... im sorry i dont know if its serious and im sad to hear that u get nauseous.. i hope you get better!", "symptoms": ["Sadness", "Social_withdrawal"], "label_id": 100000000001000000000, "id": "0000021E"}
+{"text": "I'm tired of always feeling sick and like nothing is ever right.", "symptoms": ["Sadness", "Irritability"], "label_id": 100000000000000010000, "id": "0000021F"}
+{"text": "It feels horrible.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000220"}
+{"text": "In my head, I feel that any reason that I come up with to live is trivial and unimportant, and that I'm basically living for nothing.", "symptoms": ["Pessimism", "Sense_of_failure", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 11100000001000000000, "id": "00000221"}
+{"text": "This makes me sad.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000222"}
+{"text": "Such a Failure in School", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101010100000010000000, "id": "00000223"}
+{"text": "Even \"fun\" things are dreaded, because they drain me so much.", "symptoms": ["Sadness", "Loss_of_Pleasure"], "label_id": 100100000000000000000, "id": "00000224"}
+{"text": "One of the funniest things I have seen in a long time.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000225"}
+{"text": "It doesn't take courage to kill yourself.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000226"}
+{"text": "I was super depressed, nobody cared.", "symptoms": ["Sadness", "Social_withdrawal", "Feelings_of_worthlessness"], "label_id": 100000000001010000000, "id": "00000227"}
+{"text": "I'm basically terrified of not being happy with my life.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000228"}
+{"text": "I'd be more afraid of killing myself than asking for help.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000229"}
+{"text": "apologies for the extreme negativity everyone.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment"], "label_id": 111011000000000000000, "id": "0000022A"}
+{"text": "Sometimes I still relapse, but I don't beat myself up over it and I don't feel trapped anymore.", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "0000022B"}
+{"text": "A big thing for me has been taking time to grieve the loss of my health and working on accepting a new normal (it's still a process and some days are better than others).", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000022C"}
+{"text": "Perfectionism in conjunction with extremely low self esteem has contributed to this.", "symptoms": ["Sense_of_failure", "Self-dislike"], "label_id": 1000100000000000000, "id": "0000022D"}
+{"text": "I loved it so much and always got complements on it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000022E"}
+{"text": "I cant even explain how much I hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 101000100100010000000, "id": "0000022F"}
+{"text": "That's true, they are probably pretty annoyed to be matched with someone as low as me, but it can't be helped I guess.", "symptoms": ["Sadness", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 100000100000010000000, "id": "00000230"}
+{"text": "I'm quite happy with how it turned out.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000231"}
+{"text": "But Id feel so terrible, even if someone did, for some reason, love me.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "00000232"}
+{"text": "I always had problems to sleep, but in the last two months it's getting worse day after day.", "symptoms": ["Change_of_sleep"], "label_id": 100000, "id": "00000233"}
+{"text": "im not confidence anymore i have anxiety i have depression i have trust issues to my girlfriend and im crying my eyes out i feel pain in my heart that i have never felt before.", "symptoms": ["Sadness", "Self-dislike", "Crying"], "label_id": 100000100100000000000, "id": "00000234"}
+{"text": "I absolutely hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "00000235"}
+{"text": "I highly recommend its an amazing cure for higly stressful days(every day for me) and even just to feel better about everything", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000236"}
+{"text": "I often hate the success of others", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Irritability"], "label_id": 111010100000000010000, "id": "00000237"}
+{"text": "I don't want to be a failure.", "symptoms": ["Sadness", "Sense_of_failure"], "label_id": 101000000000000000000, "id": "00000238"}
+{"text": "And what's more is that I got so wrapped up in self harm because it was just something I had always done, that I couldn't picture my life, myself without it.", "symptoms": ["Self-incrimination", "Suicidal_ideas"], "label_id": 11000000000000, "id": "00000239"}
+{"text": "I really hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "0000023A"}
+{"text": "Sometimes when you're depressed you forget how to have fun and enjoy others.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000023B"}
+{"text": "I just hate how Im alone with my thoughts during that time.", "symptoms": ["Sadness", "Self-dislike"], "label_id": 100000100000000000000, "id": "0000023C"}
+{"text": "Updating you: it is going poorly.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "0000023D"}
+{"text": "When it comes to self harm, I think it's more that God doesn't want us to hurt ourselves and wants us to take our pain to him.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "0000023E"}
+{"text": "I feel like I dont even get excited about things anymore.", "symptoms": ["Loss_of_Pleasure", "Social_withdrawal", "Loss_of_interest_in_sex"], "label_id": 100000001000000001, "id": "0000023F"}
+{"text": "I dont know what to do either.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "00000240"}
+{"text": "Its so pointless for someone as worthless as me.", "symptoms": ["Sense_of_failure", "Loss_of_Pleasure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1100100000010000000, "id": "00000241"}
+{"text": "I'd be really upset because it shows he doesn't care about me enough to make sure I felt good too.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000242"}
+{"text": "It sucks so bad and it feels pointless to even try.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure"], "label_id": 110100000000000000000, "id": "00000243"}
+{"text": "It brought me to tears", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000244"}
+{"text": "I am so swallowed by this anxiety, depression, and self-hatred.", "symptoms": ["Sadness", "Guilty_feelings", "Self-dislike"], "label_id": 100010100000000000000, "id": "00000245"}
+{"text": "I cried a little reading it.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000246"}
+{"text": "Even when my therapist asked if I was feeling suicidal, I said no (even though I was) because I was afraid she would think I was stupid.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "00000247"}
+{"text": "Anything below perfection leave me as a disappointed, crying mess.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Crying", "Irritability"], "label_id": 111010100100000010000, "id": "00000248"}
+{"text": "I feel lightheaded and sick constantly, and even the smallest chores make me tired.", "symptoms": ["Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 1000110, "id": "00000249"}
+{"text": "apologies for the extreme negativity everyone.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment"], "label_id": 111011000000000000000, "id": "0000024A"}
+{"text": "So we were bored to tears most of the time and that wasn't making me feel better at all.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Crying"], "label_id": 100100000100000000000, "id": "0000024B"}
+{"text": "That makes almost anyone depressed.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000024C"}
+{"text": "I usually wake up around 2-3am and then start to panic.", "symptoms": ["Change_of_sleep"], "label_id": 100000, "id": "0000024D"}
+{"text": "I know how horrible I am when I enter an anxious or depressive state.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 100011100000000000000, "id": "0000024E"}
+{"text": "It was so frustrating and I felt like no one believed me that something wasn't right.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000024F"}
+{"text": "It sucks so bad and it feels pointless to even try.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure"], "label_id": 110100000000000000000, "id": "00000250"}
+{"text": "I am so angry and disappointed with myself and my obvious lack of intelligence.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness", "Irritability"], "label_id": 101000100000010010000, "id": "00000251"}
+{"text": "But for example im depressed and socially anxous.", "symptoms": ["Sadness", "Social_withdrawal"], "label_id": 100000000001000000000, "id": "00000252"}
+{"text": "It has made me feel so much better.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000253"}
+{"text": "Its so pointless for someone as worthless as me.", "symptoms": ["Sense_of_failure", "Loss_of_Pleasure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1100100000010000000, "id": "00000254"}
+{"text": "I think that's why most threads get 0-2 comment, even though there's 60k subscribers.", "symptoms": [], "label_id": 0, "id": "00000255"}
+{"text": "Lets see a video of you playing your drums blindfolded.", "symptoms": [], "label_id": 0, "id": "00000256"}
+{"text": "I clicked this expecting a fan make and I'm so pleasantly surprised!!!", "symptoms": [], "label_id": 0, "id": "00000257"}
+{"text": "](https://i.ytimg.com/vi/La1oMBgphEk/maxresdefault.jpg)", "symptoms": [], "label_id": 0, "id": "00000258"}
+{"text": "We do request that you seek approval for your monetization model in the registration process.", "symptoms": [], "label_id": 0, "id": "00000259"}
+{"text": "I wish that family a good recovery.", "symptoms": [], "label_id": 0, "id": "0000025A"}
+{"text": "I feel like normal tired is the feeling of not being able to open your eyes, while the fatigued sick part comes in when my body and mind are tired instead of just my muscles.", "symptoms": [], "label_id": 0, "id": "0000025B"}
+{"text": "2017767", "symptoms": [], "label_id": 0, "id": "0000025C"}
+{"text": "Me?", "symptoms": [], "label_id": 0, "id": "0000025D"}
+{"text": "(Actually some local regions did get some spinoffs, seasons that dont really match what we others are getting)", "symptoms": [], "label_id": 0, "id": "0000025E"}
+{"text": "It makes it kinda useless.", "symptoms": [], "label_id": 0, "id": "0000025F"}
+{"text": "Sex is just an invention created by the Illuminati so that we don't pay attention to their schemes because society is focusing on sex.", "symptoms": [], "label_id": 0, "id": "00000260"}
+{"text": "Some of us just wanted a subreddit about aliens.", "symptoms": [], "label_id": 0, "id": "00000261"}
+{"text": "The song was on an old CD disk of mine and I wanted to know what it was called.", "symptoms": [], "label_id": 0, "id": "00000262"}
+{"text": "Quite the opposite, religion has always been the one been used to gain power.", "symptoms": [], "label_id": 0, "id": "00000263"}
+{"text": "They create a few problems, the most important of which is that new communities can't grow into popularity.", "symptoms": [], "label_id": 0, "id": "00000264"}
+{"text": "You are very attractive too!", "symptoms": [], "label_id": 0, "id": "00000265"}
+{"text": "This will install a generic USB driver.", "symptoms": [], "label_id": 0, "id": "00000266"}
+{"text": "Im very worried I am one of these.", "symptoms": [], "label_id": 0, "id": "00000267"}
+{"text": "I've gotten in more fights than I'd like over how to spell and/or pronounce my name.", "symptoms": [], "label_id": 0, "id": "00000268"}
+{"text": "Then you abolish states and make everyone for them self without any central planing, bureaucrats etc.", "symptoms": [], "label_id": 0, "id": "00000269"}
+{"text": "Theyd wear the same outfits in different episodes but they wouldnt always be wearing exactly the same clothes.", "symptoms": [], "label_id": 0, "id": "0000026A"}
+{"text": "* Taxes- I am against this sort of \"flat\" taxing.", "symptoms": [], "label_id": 0, "id": "0000026B"}
+{"text": "A chef.", "symptoms": [], "label_id": 0, "id": "0000026C"}
+{"text": "And the players will rarely do those things unless theyve been somewhat railroaded.", "symptoms": [], "label_id": 0, "id": "0000026D"}
+{"text": "Sometimes.", "symptoms": [], "label_id": 0, "id": "0000026E"}
+{"text": "So good.", "symptoms": [], "label_id": 0, "id": "0000026F"}
+{"text": "It just happens.", "symptoms": [], "label_id": 0, "id": "00000270"}
+{"text": "I haven't used Bumble since :)", "symptoms": [], "label_id": 0, "id": "00000271"}
+{"text": "L", "symptoms": [], "label_id": 0, "id": "00000272"}
+{"text": "If you look in my post history, youll see Ive made a post on /r/personalfinance already and am in the process of trying to get all of these things.", "symptoms": [], "label_id": 0, "id": "00000273"}
+{"text": "Found the mobile user", "symptoms": [], "label_id": 0, "id": "00000274"}
+{"text": "I've had tists say talking to me for a month without ever putting me under is too long, but I think that they don't have my trust then and I won't put any effort into that if they won't.", "symptoms": [], "label_id": 0, "id": "00000275"}
+{"text": "I cant believe I lost my curls already!", "symptoms": [], "label_id": 0, "id": "00000276"}
+{"text": "[They wouldn't agree apparently.", "symptoms": [], "label_id": 0, "id": "00000277"}
+{"text": "Weird purple cylindrical thing with a switch on it.", "symptoms": [], "label_id": 0, "id": "00000278"}
+{"text": "I was raised primarily dutch, but I do know frisian.", "symptoms": [], "label_id": 0, "id": "00000279"}
+{"text": "Homing missiles on the Inquisitor are a bit unnecessary as you already have a pretty strong attack from  range 2-3.", "symptoms": [], "label_id": 0, "id": "0000027A"}
+{"text": "Our goal is to provide information about the number and types of requests for user account information and removal of content that we receive, and how often we are legally required to respond.", "symptoms": [], "label_id": 0, "id": "0000027B"}
+{"text": "Soap in the mouth, either a bar or a few pumps of the hand wash.", "symptoms": [], "label_id": 0, "id": "0000027C"}
+{"text": "Sadly the music was too loud, and it was really the last moment, as she had to leave immediatly, so she left without knowing.", "symptoms": [], "label_id": 0, "id": "0000027D"}
+{"text": "Many never do.", "symptoms": [], "label_id": 0, "id": "0000027E"}
+{"text": "Its a casual conversation so it normalizes it.", "symptoms": [], "label_id": 0, "id": "0000027F"}
+{"text": "This is exactly the kind of framing I needed.", "symptoms": [], "label_id": 0, "id": "00000280"}
+{"text": "If Im watching a movie for the first time, particularly something Ive been eagerly waiting for, I want to be able to watch it and immerse myself in it.", "symptoms": [], "label_id": 0, "id": "00000281"}
+{"text": "My intention is to make your jobs easier.", "symptoms": [], "label_id": 0, "id": "00000282"}
+{"text": "It kind of is.", "symptoms": [], "label_id": 0, "id": "00000283"}
+{"text": "I make $16/hour.", "symptoms": [], "label_id": 0, "id": "00000284"}
+{"text": "I'm not sure how it works, but I know that's how she's doing it.", "symptoms": [], "label_id": 0, "id": "00000285"}
+{"text": "I was just in a wedding as a bridesmaid and I literally cried when I was shopping for color correctors and foundation a few weeks ago, but my skin has gotten so much better that the products actually worked to cover the blemishes that I still have.", "symptoms": [], "label_id": 0, "id": "00000286"}
+{"text": "His staff can take the fuckin metro like the rest of us.", "symptoms": [], "label_id": 0, "id": "00000287"}
+{"text": "But semantics aren't funny.", "symptoms": [], "label_id": 0, "id": "00000288"}
+{"text": "Anyway... That was a tangent.", "symptoms": [], "label_id": 0, "id": "00000289"}
+{"text": "Sorry for the late replay I got busy \nIs the pump marking noise does it feel full anything not the right color it may just need to be cleaned", "symptoms": [], "label_id": 0, "id": "0000028A"}
+{"text": "This both ideologies are on the opposite side of a political spectrum.", "symptoms": [], "label_id": 0, "id": "0000028B"}
+{"text": "Start listening.", "symptoms": [], "label_id": 0, "id": "0000028C"}
+{"text": ".", "symptoms": [], "label_id": 0, "id": "0000028D"}
+{"text": "For what?", "symptoms": [], "label_id": 0, "id": "0000028E"}
+{"text": "he made an account just to message me and here we are 3 years later!", "symptoms": [], "label_id": 0, "id": "0000028F"}
+{"text": "It was inspiring to witness [organic takeovers](https://www.reddit.com/r/blog/comments/7j8fkt/an_analysis_of_net_neutrality_activism_on_reddit/) of the front page \\(twice\\), read touching [stories](https://www.reddit.com/r/blog/comments/6mtgtp/we_need_your_voice_as_we_continue_the_fight_for/) about how net neutrality matters in users everyday lives, see bills about net neutrality [discussed on the front page](https://www.reddit.com/r/technology/comments/7j6kn4/congress_has_set_out_a_bill_to_stop_the_fcc/) \\(with over 100,000 upvotes and cross-posts to over 100 communities\\), and watch redditors exercise their voices as citizens in the [hundreds of thousands of calls](https://thenextweb.com/insider/2017/11/22/reddit-net-neutrality-fcc-protest/) they drove to Congress.", "symptoms": [], "label_id": 0, "id": "00000290"}
+{"text": "Yes, you are one of the exceptions.", "symptoms": [], "label_id": 0, "id": "00000291"}
+{"text": "I'm just curious where all the true differences are.", "symptoms": [], "label_id": 0, "id": "00000292"}
+{"text": "Please bring back the gesture shortcuts like swiping left on a comment to collapse the whole thread, or two-finger-tap to upvote!", "symptoms": [], "label_id": 0, "id": "00000293"}
+{"text": "The website was full of all sorts of interesting background stuff before the movie came out, including a bio for Craig's Bond.", "symptoms": [], "label_id": 0, "id": "00000294"}
+{"text": "It seemed to work out just fine back then- in fact it was a period of unprecedented prosperity that has yet to be matched since.", "symptoms": [], "label_id": 0, "id": "00000295"}
+{"text": "I was sounding super gay when I was in kindergarten and I sound super gay now.", "symptoms": [], "label_id": 0, "id": "00000296"}
+{"text": "The giant worm left the room, but it left a scrawled out message on the wall just saying \"I was your chance\".", "symptoms": [], "label_id": 0, "id": "00000297"}
+{"text": "Thanks for the questions!", "symptoms": [], "label_id": 0, "id": "00000298"}
+{"text": "Ahhh happy cake day from me too!", "symptoms": [], "label_id": 0, "id": "00000299"}
+{"text": "b) A two sided die.", "symptoms": [], "label_id": 0, "id": "0000029A"}
+{"text": "I know the gazebo story but I wouldnt have picked up on that as a reference.", "symptoms": [], "label_id": 0, "id": "0000029B"}
+{"text": "How much of your time do you sit there watching a band play?", "symptoms": [], "label_id": 0, "id": "0000029C"}
+{"text": "I started working very young so I could have support myself should I no longer be able to live at home.", "symptoms": [], "label_id": 0, "id": "0000029D"}
+{"text": "Communism is a stateless, moneyless and classless society - that means, therefore, that its final stage is anarchism.", "symptoms": [], "label_id": 0, "id": "0000029E"}
+{"text": "I really like the lime, cherry-lime, tangerine, and (after some getting used to) coconut flavors.", "symptoms": [], "label_id": 0, "id": "0000029F"}
+{"text": "Paging /u/Mart2d2", "symptoms": [], "label_id": 0, "id": "000002A0"}
+{"text": "I could eat...", "symptoms": [], "label_id": 0, "id": "000002A1"}
+{"text": "Its all on me.", "symptoms": [], "label_id": 0, "id": "000002A2"}
+{"text": "Its kept me invested  for a while.", "symptoms": [], "label_id": 0, "id": "000002A3"}
+{"text": "would you say that you are a person who is for the ethical treatment of animals, or a person who is against the ethical treatment of animals?", "symptoms": [], "label_id": 0, "id": "000002A4"}
+{"text": "That's just because, as Bakunin said, it will always evolve into tyranny, casually what these tankies support, and never help the working class.", "symptoms": [], "label_id": 0, "id": "000002A5"}
+{"text": "Stateless is just without borders  The hell.", "symptoms": [], "label_id": 0, "id": "000002A6"}
+{"text": "Would I have to plead not guilty for a reduced fine?", "symptoms": [], "label_id": 0, "id": "000002A7"}
+{"text": "In the short-term we need to come together internally.", "symptoms": [], "label_id": 0, "id": "000002A8"}
+{"text": "It was amazing.", "symptoms": [], "label_id": 0, "id": "000002A9"}
+{"text": "Me neither, grade 11 biology is the furthest my formal education goes.", "symptoms": [], "label_id": 0, "id": "000002AA"}
+{"text": "this shouldnt be shocking.", "symptoms": [], "label_id": 0, "id": "000002AB"}
+{"text": "It's not a rule for the subreddit; I, personally, am asking you for context.", "symptoms": [], "label_id": 0, "id": "000002AC"}
+{"text": "for some reason, i just lose interest.", "symptoms": [], "label_id": 0, "id": "000002AD"}
+{"text": "Workouts are lifting 3x/week, for the last year and a half or so.", "symptoms": [], "label_id": 0, "id": "000002AE"}
+{"text": "i graduated with a 3.75 and next to no AP classes.", "symptoms": [], "label_id": 0, "id": "000002AF"}
+{"text": "That is the most cynical possible interpretation, yes.", "symptoms": [], "label_id": 0, "id": "000002B0"}
+{"text": "Our most pressing priority is hiring, particularly engineers.", "symptoms": [], "label_id": 0, "id": "000002B1"}
+{"text": "Is there a way to do this or am I still cursed with only having 4 of my 5 pickup positions useable?", "symptoms": [], "label_id": 0, "id": "000002B2"}
+{"text": "What makes it better than any other kind?", "symptoms": [], "label_id": 0, "id": "000002B3"}
+{"text": "Also, China isn't far-left.", "symptoms": [], "label_id": 0, "id": "000002B4"}
+{"text": "Canon", "symptoms": [], "label_id": 0, "id": "000002B5"}
+{"text": "Missed a username.", "symptoms": [], "label_id": 0, "id": "000002B6"}
+{"text": "All that \"audition\" video told us was this series is going to have the same uninspired, cookie-cutter, hollywood action movie tripe that is everywhere and in everything (and especially every trailer) for the past decade or so.", "symptoms": [], "label_id": 0, "id": "000002B7"}
+{"text": "Doesnt sound like a good idea to let your romantic feelings for him to continue though.", "symptoms": [], "label_id": 0, "id": "000002B8"}
+{"text": "Cheap rooms in HCOL areas exist but they're so rare", "symptoms": [], "label_id": 0, "id": "000002B9"}
+{"text": "Anyone who gives a damn about you won't let you struggle to make ends meet while they have thousands of dollars left over to play with every month.", "symptoms": [], "label_id": 0, "id": "000002BA"}
+{"text": "A+ but u just got me in trouble at work gotta tun it down over here!", "symptoms": [], "label_id": 0, "id": "000002BB"}
+{"text": "One moment shes Katherine Hepburn we have no weapons... then shes Mae West Arent you a little short for a stormtrooper?", "symptoms": [], "label_id": 0, "id": "000002BC"}
+{"text": "We're still not selling or giving access to individual user data.", "symptoms": [], "label_id": 0, "id": "000002BD"}
+{"text": "The idea of actually having a good (a 3$ raise from what Im doing now, and twice the hours) job brings me so much joy for now.", "symptoms": [], "label_id": 0, "id": "000002BE"}
+{"text": "Whenever your friends or family try to have a conversation with you, you only talk about Subaru's zero landfill plant in Indiana.", "symptoms": [], "label_id": 0, "id": "000002BF"}
+{"text": "Basically, it boils down to all keys having identical relationships between their tonic and the other pitches in their set when using ET.", "symptoms": [], "label_id": 0, "id": "000002C0"}
+{"text": "Sometimes it's both.", "symptoms": [], "label_id": 0, "id": "000002C1"}
+{"text": "Is the official one great quality or are there better options out there both for looks and grip?", "symptoms": [], "label_id": 0, "id": "000002C2"}
+{"text": "Come 900 however, the reminder hits and the event is back at 930 all of a sudden.", "symptoms": [], "label_id": 0, "id": "000002C3"}
+{"text": "You don't have to lie and cheat to explore connections and get laid.", "symptoms": [], "label_id": 0, "id": "000002C4"}
+{"text": "And he may have a slightly eidetic memory, as every time a monster was introduced early on he'd say things to the other players like \"They're Kobolds, they've only got 2d6-2 HP and a 12 AC so they shouldn't be too much of a problem\" so I had to be sure he wouldn't know everything about *my* monsters.", "symptoms": [], "label_id": 0, "id": "000002C5"}
+{"text": "This entire comment thread is democracy manifest.", "symptoms": [], "label_id": 0, "id": "000002C6"}
+{"text": "mainly peanut butter and cheese sandwiches (it's good be nice to me).", "symptoms": [], "label_id": 0, "id": "000002C7"}
+{"text": "The back of the ticket and any website has not been helpful.", "symptoms": [], "label_id": 0, "id": "000002C8"}
+{"text": "Under the box, make sure WinUSB is chosen.", "symptoms": [], "label_id": 0, "id": "000002C9"}
+{"text": "There are a lot of religious communities that agree with respecting the agency of individuals and their identities.", "symptoms": [], "label_id": 0, "id": "000002CA"}
+{"text": "My mom is also hypermobile (no diagnosis) and she has MS, so asking her is not really an option (since I still do not know).", "symptoms": [], "label_id": 0, "id": "000002CB"}
+{"text": "I hear \"English\" more than \"Imperial\" in the US.", "symptoms": [], "label_id": 0, "id": "000002CC"}
+{"text": "You guys should just hold your horses and stop horsing around.", "symptoms": [], "label_id": 0, "id": "000002CD"}
+{"text": "Qi is a brittish tv-series, and they do a section called \"general ignorance\" which are full of these.", "symptoms": [], "label_id": 0, "id": "000002CE"}
+{"text": "I can assure you it's not because I wanted to fit in with gay people or shove my sexuality down people's throats, although there may be one or two people who are like that.", "symptoms": [], "label_id": 0, "id": "000002CF"}
+{"text": "It is a gene mutation, that could have happened at any point in time.", "symptoms": [], "label_id": 0, "id": "000002D0"}
+{"text": "I just felt so stupid for not knowing why dividing did not work.", "symptoms": [], "label_id": 0, "id": "000002D1"}
+{"text": "I just really find math a beatiful thing", "symptoms": [], "label_id": 0, "id": "000002D2"}
+{"text": "Have you tried shooting at it?", "symptoms": [], "label_id": 0, "id": "000002D3"}
+{"text": "Why?", "symptoms": [], "label_id": 0, "id": "000002D4"}
+{"text": "**Here's the explanation part you're looking for**\n\nA couple of weeks ago the [moviecritic](http://www.reddit.com/r/moviecritic) reddit popped into the top ten\nreddits, causing quite a stir.", "symptoms": [], "label_id": 0, "id": "000002D5"}
+{"text": "she got trapped under a desk with a very easy route out, kept whining until i put a piece of popcorn down out of her reach and she went right out.", "symptoms": [], "label_id": 0, "id": "000002D6"}
+{"text": "I may have seen this girl at the ren faire this weekend.", "symptoms": [], "label_id": 0, "id": "000002D7"}
+{"text": "Get good grades.", "symptoms": [], "label_id": 0, "id": "000002D8"}
+{"text": "is this trying to say that or you're happy or you're dead?", "symptoms": [], "label_id": 0, "id": "000002D9"}
+{"text": "While you won't probably find, at least in classical and oldest essays, anarchism being defined as the opposition to unjustified hierarchies, it's pretty much what all these classical anarchists were writing about.", "symptoms": [], "label_id": 0, "id": "000002DA"}
+{"text": "Horseshit.", "symptoms": [], "label_id": 0, "id": "000002DB"}
+{"text": "My partner and I are poly and almost completely date separately.", "symptoms": [], "label_id": 0, "id": "000002DC"}
+{"text": "New mod mail is built on this stack as well.", "symptoms": [], "label_id": 0, "id": "000002DD"}
+{"text": "They said infection too, since my CRP was raised and I fainted from low HR once, but no other symptoms either.", "symptoms": [], "label_id": 0, "id": "000002DE"}
+{"text": "There is a lot going on around here.", "symptoms": [], "label_id": 0, "id": "000002DF"}
+{"text": "Right.", "symptoms": [], "label_id": 0, "id": "000002E0"}
+{"text": "Nat 20 memes\n\n*REEEEEEEEEEEEEEEEEE*", "symptoms": [], "label_id": 0, "id": "000002E1"}
+{"text": "All you are doing is making everyone have to re-tune for the sake of this \"brightness.\"", "symptoms": [], "label_id": 0, "id": "000002E2"}
+{"text": "Thank you for your explanation!", "symptoms": [], "label_id": 0, "id": "000002E3"}
+{"text": "I agree re charm.", "symptoms": [], "label_id": 0, "id": "000002E4"}
+{"text": "Not sure.", "symptoms": [], "label_id": 0, "id": "000002E5"}
+{"text": "Sex partners are the absolute most valuable items.", "symptoms": [], "label_id": 0, "id": "000002E6"}
+{"text": "Right above that one is  [\"an expert at programming and solving problems with a computer\"](http://www.merriam-webster.com/dictionary/hacker)", "symptoms": [], "label_id": 0, "id": "000002E7"}
+{"text": "Maybe not.", "symptoms": [], "label_id": 0, "id": "000002E8"}
+{"text": "Mine does this too, it steals my heart every time", "symptoms": [], "label_id": 0, "id": "000002E9"}
+{"text": "Note: I am the only device connected to the network currently, all of my roomates are out today.", "symptoms": [], "label_id": 0, "id": "000002EA"}
+{"text": "I love Cosmo Brain!", "symptoms": [], "label_id": 0, "id": "000002EB"}
+{"text": "My brother and I used to make so many crappy movies in this thing and then showcase them to one another", "symptoms": [], "label_id": 0, "id": "000002EC"}
+{"text": "It's what you do with the clichs that makes all the difference.", "symptoms": [], "label_id": 0, "id": "000002ED"}
+{"text": "Depending on demand, that's a reasonable request.", "symptoms": [], "label_id": 0, "id": "000002EE"}
+{"text": "Sorry to vent weirdly.", "symptoms": [], "label_id": 0, "id": "000002EF"}
+{"text": "When something gets banned the mods often attempt to recreate the same communities, which we try and stay on top of, so it's an ongoing process today.", "symptoms": [], "label_id": 0, "id": "000002F0"}
+{"text": "So, while the algo is the same, the content very well might be aging differently from what you've been used to (we haven't measured it yet).", "symptoms": [], "label_id": 0, "id": "000002F1"}
+{"text": "If I do find something, I will be sure to inform you.", "symptoms": [], "label_id": 0, "id": "000002F2"}
+{"text": "Next week around Wednesday.", "symptoms": [], "label_id": 0, "id": "000002F3"}
+{"text": "Pretty close!!", "symptoms": [], "label_id": 0, "id": "000002F4"}
+{"text": "There was a function to add your own.", "symptoms": [], "label_id": 0, "id": "000002F5"}
+{"text": "it's not windows 10 and that's all i care about", "symptoms": [], "label_id": 0, "id": "000002F6"}
+{"text": "I'm sure luck played a huge role in my situation.", "symptoms": [], "label_id": 0, "id": "000002F7"}
+{"text": "got dethroned as the male Youtuber who does makeup and now people are searching for a less controversial replacement.", "symptoms": [], "label_id": 0, "id": "000002F8"}
+{"text": "He was determined that he was going to have a pre-existing rivalry with someone for some interesting conflict in the party.", "symptoms": [], "label_id": 0, "id": "000002F9"}
+{"text": "So I think about that a lot.", "symptoms": [], "label_id": 0, "id": "000002FA"}
+{"text": "So I dance at a local Arthur Murray and they're about to do a series of parties based on video games and I was looking for some interesting songs or covers of songs to bring.", "symptoms": [], "label_id": 0, "id": "000002FB"}
+{"text": "Seconded.", "symptoms": [], "label_id": 0, "id": "000002FC"}
+{"text": "Sounds like quite the interesting idea.", "symptoms": [], "label_id": 0, "id": "000002FD"}
+{"text": "I would tell her touch my fucking computer I will call the cops and if she does touch it call them and enjoy the show and when they get there say to your mom welcome to the thunder dome motherfucker", "symptoms": [], "label_id": 0, "id": "000002FE"}
+{"text": "I mean, like, unless they actually own it.", "symptoms": [], "label_id": 0, "id": "000002FF"}
+{"text": "Stay strong and know that he is in the wrong, not you.", "symptoms": [], "label_id": 0, "id": "00000300"}
+{"text": "Consider Vessery for TIE/D builds as his ability works well with it and he synergises well with others wanting TLs like inquisitor (though you have to not use it before he gets to go, VI can help).", "symptoms": [], "label_id": 0, "id": "00000301"}
+{"text": "Gay guys face each other when fucking missionary style, as demonstrated by \\[this NSFW Wikipedia page\\]([https://en.wikipedia.org/wiki/Missionary\\_position#Anal\\_sex,\\_tribadism\\_and\\_other\\_aspects](https://en.wikipedia.org/wiki/Missionary_position#Anal_sex,_tribadism_and_other_aspects)).", "symptoms": [], "label_id": 0, "id": "00000302"}
+{"text": "Before any enlightened person comes, Leninism and Marxism-Leninism was what was put into practice in the USSR, Juche in North Korea, Maoism in China - and all of these have got something in common: they weren't/aren't communists.", "symptoms": [], "label_id": 0, "id": "00000303"}
+{"text": "2017618", "symptoms": [], "label_id": 0, "id": "00000304"}
+{"text": "Lord have mercy... my finger started throbbing just looking at it!", "symptoms": [], "label_id": 0, "id": "00000305"}
+{"text": "Roll a d10 and whoever is closest to 10?", "symptoms": [], "label_id": 0, "id": "00000306"}
+{"text": "I'm not proud to be gay but I'm proud of things relating to being gay.", "symptoms": [], "label_id": 0, "id": "00000307"}
+{"text": "In my opinion, it would require everyone's agreement or acceptance to make big changes.", "symptoms": [], "label_id": 0, "id": "00000308"}
+{"text": "That said, I support Rojava, regardless of if it's anarchist or not.", "symptoms": [], "label_id": 0, "id": "00000309"}
+{"text": "I would suggest just smoking lightly and checking how you feel every few minutes.", "symptoms": [], "label_id": 0, "id": "0000030A"}
+{"text": "Those PLUMP LIPS", "symptoms": [], "label_id": 0, "id": "0000030B"}
+{"text": "Referring to gay men as a friend of Dorothy made reference both to the male characters in the Wizard of Oz and them being fans of Judy Garland, who played Dorothy.", "symptoms": [], "label_id": 0, "id": "0000030C"}
+{"text": "Threw in a couple of random encounters and the threat of being vastly outnumbered in combat and potential capture if the challenge was failed.", "symptoms": [], "label_id": 0, "id": "0000030D"}
+{"text": "Reddit is a place to have open and authentic discussions.", "symptoms": [], "label_id": 0, "id": "0000030E"}
+{"text": "Molly Weasley: beer snob", "symptoms": [], "label_id": 0, "id": "0000030F"}
+{"text": "After I met my bf for the first time, we didnt see each other again for almost a year too and wow oh wow, I honestly think that second time was my favorite visit so far.", "symptoms": [], "label_id": 0, "id": "00000310"}
+{"text": "Currently leaning toward a large ship, either a scum ship or one of the yt-1300 options.", "symptoms": [], "label_id": 0, "id": "00000311"}
+{"text": "it's the \"band\" (just joe hawley) that made the mind electric, only one album called hawaii part ii but it's good) are pretty damn good.", "symptoms": [], "label_id": 0, "id": "00000312"}
+{"text": "They won't show that side to you.", "symptoms": [], "label_id": 0, "id": "00000313"}
+{"text": "However, the people making this music are heavily influenced by traditions that use tuning systems and modes outside equal tempered, diatonic western music.", "symptoms": [], "label_id": 0, "id": "00000314"}
+{"text": "It was just that the method of calculating the probability of a hit was more complicated than it needed to be.", "symptoms": [], "label_id": 0, "id": "00000315"}
+{"text": "So nice.", "symptoms": [], "label_id": 0, "id": "00000316"}
+{"text": "It's been almost a week man.", "symptoms": [], "label_id": 0, "id": "00000317"}
+{"text": "If pitch shifted a recordig in C major up a whole step would it still have the same innate \"pure, innocent joy?\"", "symptoms": [], "label_id": 0, "id": "00000318"}
+{"text": "We'd like to be able to account for all of these situations.", "symptoms": [], "label_id": 0, "id": "00000319"}
+{"text": "No matter how good the person is, power can always break people down, anyone.", "symptoms": [], "label_id": 0, "id": "0000031A"}
+{"text": ":)", "symptoms": [], "label_id": 0, "id": "0000031B"}
+{"text": "Pst.... That movie's actually 40 years old.", "symptoms": [], "label_id": 0, "id": "0000031C"}
+{"text": "He could stand to have more to say, but with a personality like Jc its best for the co-host to be a little yes-manny to make things flow right.", "symptoms": [], "label_id": 0, "id": "0000031D"}
+{"text": "Then I just STC and air dry.", "symptoms": [], "label_id": 0, "id": "0000031E"}
+{"text": "It's not that Italians and Ashkenazi Jews started getting super pale but that people collectively decided Italians and Ashkenazi Jews meet the standards of whiteness.", "symptoms": [], "label_id": 0, "id": "0000031F"}
+{"text": "Wow just.. wow.", "symptoms": [], "label_id": 0, "id": "00000320"}
+{"text": "POTS in itself does not impact it.", "symptoms": [], "label_id": 0, "id": "00000321"}
+{"text": "By the time we understand all that I feel like we'll be able to simply use gene therapy to change anything disease related in the genome.", "symptoms": [], "label_id": 0, "id": "00000322"}
+{"text": "We should have stayed friends but once I crossed that bridge I became attached and made excuses for him because I had thought so highly of him when we were friends.", "symptoms": [], "label_id": 0, "id": "00000323"}
+{"text": "Same thing happened to me with the Enders Game movie, also.", "symptoms": [], "label_id": 0, "id": "00000324"}
+{"text": "Any help?", "symptoms": [], "label_id": 0, "id": "00000325"}
+{"text": "Do you have straight hair?", "symptoms": [], "label_id": 0, "id": "00000326"}
+{"text": "Almost all US ones have three pins as well.", "symptoms": [], "label_id": 0, "id": "00000327"}
+{"text": "Or vice versa!", "symptoms": [], "label_id": 0, "id": "00000328"}
+{"text": "Its just insecure people.", "symptoms": [], "label_id": 0, "id": "00000329"}
+{"text": "The battle is worth it, keep fighting!", "symptoms": [], "label_id": 0, "id": "0000032A"}
+{"text": "You think this is more likely than scientists and cartographers being correct about the size and shape of the earth?", "symptoms": [], "label_id": 0, "id": "0000032B"}
+{"text": "Why does it require central planning?", "symptoms": [], "label_id": 0, "id": "0000032C"}
+{"text": "But after chilling together on the couch for a while, he kissed me and told me he loved me first.", "symptoms": [], "label_id": 0, "id": "0000032D"}
+{"text": "I think you should say to him exactly what you write in this post.", "symptoms": [], "label_id": 0, "id": "0000032E"}
+{"text": "No, not common here.", "symptoms": [], "label_id": 0, "id": "0000032F"}
+{"text": "I said I saw them when they came out, and I enjoyed them.", "symptoms": [], "label_id": 0, "id": "00000330"}
+{"text": "Talk about what things you want to try if penetration isn't possible.", "symptoms": [], "label_id": 0, "id": "00000331"}
+{"text": "he is.", "symptoms": [], "label_id": 0, "id": "00000332"}
+{"text": "They said my loans wouldn't be available until I began school.", "symptoms": [], "label_id": 0, "id": "00000333"}
+{"text": "Karma becomes the only currency in the world.", "symptoms": [], "label_id": 0, "id": "00000334"}
+{"text": "My poor as fuck grandma owns a croquet set.", "symptoms": [], "label_id": 0, "id": "00000335"}
+{"text": "I think Id have a hard time with the dont ask, dont tell rule because I want it to be normal.", "symptoms": [], "label_id": 0, "id": "00000336"}
+{"text": "All of the parks have a unique feel, and something special to offer.", "symptoms": [], "label_id": 0, "id": "00000337"}
+{"text": "Our PR team is always lecturing me to be a little less Joe Biden.", "symptoms": [], "label_id": 0, "id": "00000338"}
+{"text": "It really depends on the person.", "symptoms": [], "label_id": 0, "id": "00000339"}
+{"text": "There are many subreddits whose contents I and many others find offensive, but that alone is not justification for banning.", "symptoms": [], "label_id": 0, "id": "0000033A"}
+{"text": "2017687", "symptoms": [], "label_id": 0, "id": "0000033B"}
+{"text": "One for /r/LostRedditors here.", "symptoms": [], "label_id": 0, "id": "0000033C"}
+{"text": "Somehow with the contrasting text or something my brain is really oscillating between seeing this as an innie or an outie cube", "symptoms": [], "label_id": 0, "id": "0000033D"}
+{"text": "At this point though, should I just cash out and use it to pay down my debt?", "symptoms": [], "label_id": 0, "id": "0000033E"}
+{"text": "By using knowledge of the stars, its easy to find out what hemisphere youre on.", "symptoms": [], "label_id": 0, "id": "0000033F"}
+{"text": "Wording them clearly is not.", "symptoms": [], "label_id": 0, "id": "00000340"}
+{"text": "Its so much deeper than I thought itd be.", "symptoms": [], "label_id": 0, "id": "00000341"}
+{"text": "I heavily subluxed my shoulder this past tuesday, with heavy I mean it took some force to get it back.", "symptoms": [], "label_id": 0, "id": "00000342"}
+{"text": "This does this in text input boxes and when you try and right click on highlighted text elsewhere.", "symptoms": [], "label_id": 0, "id": "00000343"}
+{"text": "Dude!", "symptoms": [], "label_id": 0, "id": "00000344"}
+{"text": "*\n\nI totally, unironically, love that adaptation with all my heart.", "symptoms": [], "label_id": 0, "id": "00000345"}
+{"text": "I found this very productive.", "symptoms": [], "label_id": 0, "id": "00000346"}
+{"text": "Also, minor, but some of the smaller rocks kind of merge into the base part of the foam.", "symptoms": [], "label_id": 0, "id": "00000347"}
+{"text": "Casual and relaxed.", "symptoms": [], "label_id": 0, "id": "00000348"}
+{"text": "Then some time through lunch everyone left, except my friend, because she wasn't done eating.", "symptoms": [], "label_id": 0, "id": "00000349"}
+{"text": "Just dont give up!", "symptoms": [], "label_id": 0, "id": "0000034A"}
+{"text": "/u/trollabot subject6073", "symptoms": [], "label_id": 0, "id": "0000034B"}
+{"text": "I couldn't sit back and allow someone to be misled like that.", "symptoms": [], "label_id": 0, "id": "0000034C"}
+{"text": "One of the more recent ones for chronic ill and depression: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4768533/", "symptoms": [], "label_id": 0, "id": "0000034D"}
+{"text": "I get what you mean, and I definitely see your point.", "symptoms": [], "label_id": 0, "id": "0000034E"}
+{"text": "Thats my dream retirement job... to own a bookstore... just a quaint hole in the wall place that the locals go to for quite reading and, of course, the sage advice of the bookstore owner on their next selection.", "symptoms": [], "label_id": 0, "id": "0000034F"}
+{"text": "Don't become too ambitious though, I now have an overuse injury in my big toe", "symptoms": [], "label_id": 0, "id": "00000350"}
+{"text": "But the bulk of the work needs to come from men, at least at first, because of the nature of the power dynamics involved.", "symptoms": [], "label_id": 0, "id": "00000351"}
+{"text": "Nothing wrong with it.", "symptoms": [], "label_id": 0, "id": "00000352"}
+{"text": "But they LOVE Israel.", "symptoms": [], "label_id": 0, "id": "00000353"}
+{"text": "Respect", "symptoms": [], "label_id": 0, "id": "00000354"}
+{"text": "Hello.", "symptoms": [], "label_id": 0, "id": "00000355"}
+{"text": "the painting is perfect", "symptoms": [], "label_id": 0, "id": "00000356"}
+{"text": "2,017,650\n\nHow many more times can I be late, right?", "symptoms": [], "label_id": 0, "id": "00000357"}
+{"text": "Filling this in gives\n\n1=a*(-4)^2 +b*-4 +c\n\n1= -16a-4b+c\n\n-16a-4b+c-1=0\n\nA,b and c are your 3 variables", "symptoms": [], "label_id": 0, "id": "00000358"}
+{"text": "Try to take out the bois battery and the laptop battery and unplug the charger and let it sit for a few mins then put the battery back in and the bois battery and try then or it could be that the fan is unplugged or it does not pick it up so it shuts off once it realised that the fans not there", "symptoms": [], "label_id": 0, "id": "00000359"}
+{"text": "so she gets... speceal gifts... and i do nt...?", "symptoms": [], "label_id": 0, "id": "0000035A"}
+{"text": "It's all really petty and childish.", "symptoms": [], "label_id": 0, "id": "0000035B"}
+{"text": "I like it!", "symptoms": [], "label_id": 0, "id": "0000035C"}
+{"text": "Then I was waiting to finally catch it then my game crashed It reappeared but it was only CP 600.", "symptoms": [], "label_id": 0, "id": "0000035D"}
+{"text": "I have friends who have sat down to marathon them with glee and I just have less than no interest in committing for that long to seeing these films again.", "symptoms": [], "label_id": 0, "id": "0000035E"}
+{"text": "A 6 month old should have 200ml of milk three to four times a day, with some water on the side!", "symptoms": [], "label_id": 0, "id": "0000035F"}
+{"text": "Since then, reddit has grown far larger than my wildest dreams.", "symptoms": [], "label_id": 0, "id": "00000360"}
+{"text": "I once had a situation were I slid down a 60 degree slope as I was trying to climb it.", "symptoms": [], "label_id": 0, "id": "00000361"}
+{"text": "Timing, wit, audience, all that.", "symptoms": [], "label_id": 0, "id": "00000362"}
+{"text": "Something about the juicy pineapple with the cheese and tomato just feels like exactly what my body needs.", "symptoms": [], "label_id": 0, "id": "00000363"}
+{"text": "While many of these changes were mainly centered on the economy, all of these new anarchist movements or ideologies wanted the same, the abolition of hierarchies.", "symptoms": [], "label_id": 0, "id": "00000364"}
+{"text": "I think they should be able to see the role of the person they doused", "symptoms": [], "label_id": 0, "id": "00000365"}
+{"text": "Overall: Very Uncomfortable", "symptoms": [], "label_id": 0, "id": "00000366"}
+{"text": "Thats awesome!", "symptoms": [], "label_id": 0, "id": "00000367"}
+{"text": "I was raised by educators, and was taught how to think rather than what to think before I could talk.", "symptoms": [], "label_id": 0, "id": "00000368"}
+{"text": "House party light lion", "symptoms": [], "label_id": 0, "id": "00000369"}
+{"text": "Well now I need to know!", "symptoms": [], "label_id": 0, "id": "0000036A"}
+{"text": "then you will know you will like the shampoo and conditioner!", "symptoms": [], "label_id": 0, "id": "0000036B"}
+{"text": "Again, what happened in Orlando is horrible, and above all, we need to keep things in perspective.", "symptoms": [], "label_id": 0, "id": "0000036C"}
+{"text": "I absolutely don't see it that way and I was a kid for long enough.", "symptoms": [], "label_id": 0, "id": "0000036D"}
+{"text": "Perfect", "symptoms": [], "label_id": 0, "id": "0000036E"}
+{"text": "Im trying to stay within a budget, and having little rewards feels so nice and guilt-free.", "symptoms": [], "label_id": 0, "id": "0000036F"}
+{"text": "Starting now, anyone who mass-downvotes every link on a reddit will have their voting privileges removed.", "symptoms": [], "label_id": 0, "id": "00000370"}
+{"text": "For those of you who have power supplies like the pedal power 2, etc.", "symptoms": [], "label_id": 0, "id": "00000371"}
+{"text": "You're opponent isn't going to be attacking you or anything.", "symptoms": [], "label_id": 0, "id": "00000372"}
+{"text": "I would love to see an episode of DS9 set in Deadwood a la \"Far Beyond the Stars\" and a Star Trek setting of a Deadwood episode.", "symptoms": [], "label_id": 0, "id": "00000373"}
+{"text": "She left me 6 months ago after I found out she had been cheating on me for the last year of our relationship.", "symptoms": [], "label_id": 0, "id": "00000374"}
+{"text": "Expect more detail from Dogecoin's part.", "symptoms": [], "label_id": 0, "id": "00000375"}
+{"text": "49-20-48-61-74-65-20-4d-79-20-4c-69-66-65-2e-20-4e-65-76-65-72-2e", "symptoms": [], "label_id": 0, "id": "00000376"}
+{"text": "If you're going, however, to call yourself an anarchist, you must first research about the ideology, which is something I'm sure most \"an\"caps don't do, just like many teenagers don't do and just call themselves anarchists to feel rebellious.", "symptoms": [], "label_id": 0, "id": "00000377"}
+{"text": "This is where so many DMs go wrong.", "symptoms": [], "label_id": 0, "id": "00000378"}
+{"text": "the flair for this post is grammatically incorrect", "symptoms": [], "label_id": 0, "id": "00000379"}
+{"text": "Craving  snacks, Hungry +1.", "symptoms": [], "label_id": 0, "id": "0000037A"}
+{"text": "Who said it and where is evidence of that?", "symptoms": [], "label_id": 0, "id": "0000037B"}
+{"text": "My players always jump to conclusions, and I kinda know how they think now so I engineer situations where I know what theyll assume and I can pull the rug out and subvert expectations.", "symptoms": [], "label_id": 0, "id": "0000037C"}
+{"text": "Well yeah, the kids will always beat her.", "symptoms": [], "label_id": 0, "id": "0000037D"}
+{"text": "Thank you for your judgement", "symptoms": [], "label_id": 0, "id": "0000037E"}
+{"text": "Yeah, and protests generally only gets violent when people start triggering the protesters and when the police starts to beat people down.", "symptoms": [], "label_id": 0, "id": "0000037F"}
+{"text": "I think you mean monkshood or wolfsbane or, if you are a muggle- aconite.", "symptoms": [], "label_id": 0, "id": "00000380"}
+{"text": "More experienced women are better at saying no because they've faced the gorilla many times before.", "symptoms": [], "label_id": 0, "id": "00000381"}
+{"text": "My players recently started bitching about it when I pointed out that theyd need to put some stuff down at some point or they wouldnt be able to pick some stuff up.", "symptoms": [], "label_id": 0, "id": "00000382"}
+{"text": "From my experience on anarchy subs there is heavy usage of Russian symbolism \n\nSources?", "symptoms": [], "label_id": 0, "id": "00000383"}
+{"text": "Is this a result of the mobility feat?", "symptoms": [], "label_id": 0, "id": "00000384"}
+{"text": "All before leaving the shower.", "symptoms": [], "label_id": 0, "id": "00000385"}
+{"text": "She promised me that she deeply cared about me and encouraged me to tell her about my issues with my boyfriend.", "symptoms": [], "label_id": 0, "id": "00000386"}
+{"text": "EDIT: get cultured, kids.", "symptoms": [], "label_id": 0, "id": "00000387"}
+{"text": "Ive been researching prime lenses and other lenses trying to figure out which one I want to go t next..", "symptoms": [], "label_id": 0, "id": "00000388"}
+{"text": "What if we dont want everyone to know we are active in certain subreddits especially NSFW ones?", "symptoms": [], "label_id": 0, "id": "00000389"}
+{"text": "Do you have many memories before this time?", "symptoms": [], "label_id": 0, "id": "0000038A"}
+{"text": "If it wasn't, there would be little point.", "symptoms": [], "label_id": 0, "id": "0000038B"}
+{"text": "It'll bother you to your core and you'll just resent him in a dirty house instead of a clean one.", "symptoms": [], "label_id": 0, "id": "0000038C"}
+{"text": "Sometimes I'll switch to airplane mode and back and that will get the data back for a few minutes.", "symptoms": [], "label_id": 0, "id": "0000038D"}
+{"text": "Also, even with edibles, I definitely go out of my way to only do them every couple of months partly because I don't want to become dependent on them and partly because I don't want the experience to get old.", "symptoms": [], "label_id": 0, "id": "0000038E"}
+{"text": "Many of us can not afford a \"better mic\" that will work in the field in the most ideal way possible.", "symptoms": [], "label_id": 0, "id": "0000038F"}
+{"text": "That's so obviously a priority compared to working out.", "symptoms": [], "label_id": 0, "id": "00000390"}
+{"text": "It actually doesn't matter if he does or doesn't bomb any country if he actively encourages the bombing of other countries or does nothing to stop these kind of conflicts, especially when Trump is responsible for all this crap.", "symptoms": [], "label_id": 0, "id": "00000391"}
+{"text": "Lighting guys dont even use the word engineer, they say director, those who mix and make beats usually prefer producer even though it also is sorta technically inaccurate.", "symptoms": [], "label_id": 0, "id": "00000392"}
+{"text": "Not a single window in sight on it.", "symptoms": [], "label_id": 0, "id": "00000393"}
+{"text": "Close, but the word \"hair\" has a possessive case of -an on it, which by the way you translate the sentence, shouldn't be there.", "symptoms": [], "label_id": 0, "id": "00000394"}
+{"text": "I registered over the summer and this is my first time voting and I just assumed I was registered, but I checked and I'm not.", "symptoms": [], "label_id": 0, "id": "00000395"}
+{"text": "The distance between any A and the C right above it is two and a half steps- 150 cents- no matter what octave.", "symptoms": [], "label_id": 0, "id": "00000396"}
+{"text": "This like Harry Potter for adults!", "symptoms": [], "label_id": 0, "id": "00000397"}
+{"text": "\"In that case do you mind if I take some home?\"", "symptoms": [], "label_id": 0, "id": "00000398"}
+{"text": "In some cases, we both go on independent dates with someone before we all get together.", "symptoms": [], "label_id": 0, "id": "00000399"}
+{"text": "\"Marx said X so it means X is an objective truth\"\n\nEven if it was true, organised religion is no friend of anarchists.", "symptoms": [], "label_id": 0, "id": "0000039A"}
+{"text": "Does anyone know if there are real soundtracks for the rest of the films?", "symptoms": [], "label_id": 0, "id": "0000039B"}
+{"text": "I believe its some sort of warning system from our ancestors to alert the family group of danger, just gone haywire; what with eons of language and toolmaking and all that.", "symptoms": [], "label_id": 0, "id": "0000039C"}
+{"text": "Cool knobs on that one there.", "symptoms": [], "label_id": 0, "id": "0000039D"}
+{"text": "As a person with curly hair, I can appreciate a randomness to it, but if I was going to be on a magazine cover I would want to look like i was on a magazine cover.", "symptoms": [], "label_id": 0, "id": "0000039E"}
+{"text": "But I approve.", "symptoms": [], "label_id": 0, "id": "0000039F"}
+{"text": "2038741", "symptoms": [], "label_id": 0, "id": "000003A0"}
+{"text": "Anarcho-communism is about cooperatives and a decentralised planned economy, without bureaucracy, because everyone is part of the government.", "symptoms": [], "label_id": 0, "id": "000003A1"}
+{"text": "Great.", "symptoms": [], "label_id": 0, "id": "000003A2"}
+{"text": "This completely misunderstands and ignores most of what the religious text says about such things\n\nWell, it's OP who said that it's God the one who should judge, not us.", "symptoms": [], "label_id": 0, "id": "000003A3"}
+{"text": "Vader would have never destroyed Padme's final resting place.", "symptoms": [], "label_id": 0, "id": "000003A4"}
+{"text": "People depend on Reddit, and we felt it would be irresponsible to take it offline, even for a protest as important is this one.", "symptoms": [], "label_id": 0, "id": "000003A5"}
+{"text": "--- ..- -.", "symptoms": [], "label_id": 0, "id": "000003A6"}
+{"text": "Is that something you can really solve in any country?", "symptoms": [], "label_id": 0, "id": "000003A7"}
+{"text": "Or that there's ever really a consensus on what the \"right\" belief ultimately is.", "symptoms": [], "label_id": 0, "id": "000003A8"}
+{"text": "If he finds out it's random guys shes sleeping with at conferences, that's one thing.", "symptoms": [], "label_id": 0, "id": "000003A9"}
+{"text": "There are a couple of notable changes to the API terms that Id like to highlight.", "symptoms": [], "label_id": 0, "id": "000003AA"}
+{"text": "Way to go!", "symptoms": [], "label_id": 0, "id": "000003AB"}
+{"text": "i lick those cause they're salty.", "symptoms": [], "label_id": 0, "id": "000003AC"}
+{"text": "Identify gaps in your knowledge\n4. Review and simplify\n\nIts essentially the ELI5 concept, really.", "symptoms": [], "label_id": 0, "id": "000003AD"}
+{"text": "And for what it's worth- 60 is probably too big.", "symptoms": [], "label_id": 0, "id": "000003AE"}
+{"text": "It has worked - but not in the way they wanted it to work.", "symptoms": [], "label_id": 0, "id": "000003AF"}
+{"text": "17.91", "symptoms": [], "label_id": 0, "id": "000003B0"}
+{"text": "Do I need to remind you of ISIS?", "symptoms": [], "label_id": 0, "id": "000003B1"}
+{"text": "No international communism but each country operate separately as communist one.", "symptoms": [], "label_id": 0, "id": "000003B2"}
+{"text": "Someone tell me who this is", "symptoms": [], "label_id": 0, "id": "000003B3"}
+{"text": "A couple of times, my players tried to coax me into doing this by forcing two NPCs to interact, I imagine because they thought it would be funny watching me try to keep track of the whole thing while having a conversation with myself.", "symptoms": [], "label_id": 0, "id": "000003B4"}
+{"text": "Be sure that he keeps it on.", "symptoms": [], "label_id": 0, "id": "000003B5"}
+{"text": "I'm really curious as to his answer to that question.", "symptoms": [], "label_id": 0, "id": "000003B6"}
+{"text": "Is this the same night of his win, or is it a superstars taping later that week?", "symptoms": [], "label_id": 0, "id": "000003B7"}
+{"text": "Then why classify people as schizophrenics and call them mentally ill?", "symptoms": [], "label_id": 0, "id": "000003B8"}
+{"text": "This is absolutely adorable.", "symptoms": [], "label_id": 0, "id": "000003B9"}
+{"text": "Or plant in hay bales like we do on our farm!", "symptoms": [], "label_id": 0, "id": "000003BA"}
+{"text": "This is a correct sum, yet your answer is negative.", "symptoms": [], "label_id": 0, "id": "000003BB"}
+{"text": "I would say around 100.", "symptoms": [], "label_id": 0, "id": "000003BC"}
+{"text": "I will, thanks for the suggestion!", "symptoms": [], "label_id": 0, "id": "000003BD"}
+{"text": "However anatomy in ancient humans is barely comparable to us, so it would be a hard comparison.", "symptoms": [], "label_id": 0, "id": "000003BE"}
+{"text": "Some will, yes, and we'll introduce them in time as they ramp up.", "symptoms": [], "label_id": 0, "id": "000003BF"}
+{"text": "But we always have a clean spare blanket to throw on the couch lol", "symptoms": [], "label_id": 0, "id": "000003C0"}
+{"text": "Lots of plans for the front page.", "symptoms": [], "label_id": 0, "id": "000003C1"}
+{"text": "In Norway they have a brand called Bamse-mums which are comparable to marshmallow bears dipped in chocolate.", "symptoms": [], "label_id": 0, "id": "000003C2"}
+{"text": "i went down the street across from the path.", "symptoms": [], "label_id": 0, "id": "000003C3"}
+{"text": "My lower ribs flare out a bit and are quite flexible which could probably cause the odd movements.", "symptoms": [], "label_id": 0, "id": "000003C4"}
+{"text": "So well I started talling with this guy that was in my class and he was my bestfriend.", "symptoms": [], "label_id": 0, "id": "000003C5"}
+{"text": "In my experience from the couple side of things, we've tried really hard to accommodate potential partners.", "symptoms": [], "label_id": 0, "id": "000003C6"}
+{"text": "hope everything works out for you.", "symptoms": [], "label_id": 0, "id": "000003C7"}
+{"text": "Fuck that myth busters twat AND his shitty tools.", "symptoms": [], "label_id": 0, "id": "000003C8"}
+{"text": "There is certainly a place for alternative medicine, just not as an actual alternative.", "symptoms": [], "label_id": 0, "id": "000003C9"}
+{"text": "Her ex kept telling her that he thought he fell in love with other girls but was never sure.", "symptoms": [], "label_id": 0, "id": "000003CA"}
+{"text": "I've been pushing a strategy change to build modmail as a separate app on our api.", "symptoms": [], "label_id": 0, "id": "000003CB"}
+{"text": "If someone punches you in the face, do you owe them a lesson in why punching people is wrong?", "symptoms": [], "label_id": 0, "id": "000003CC"}
+{"text": "Not LA, but I am in an area with no earthquakes or tornadoes.", "symptoms": [], "label_id": 0, "id": "000003CD"}
+{"text": "The main things we need to implement is the other type of NSFW classification, which isnt too difficult.", "symptoms": [], "label_id": 0, "id": "000003CE"}
+{"text": "That's not true, it only advocates for regulating the economy and giving power to the workers (regarding the economy), that's not incompatible with anarchism, the people, workers, controlling the means of production isn't a state or anything like that.", "symptoms": [], "label_id": 0, "id": "000003CF"}
+{"text": "However, when we separate the behavior of some of r/the_donald users from their politics, it is their behavior we cannot tolerate.", "symptoms": [], "label_id": 0, "id": "000003D0"}
+{"text": "Ive done it 3 or 4 times now.", "symptoms": [], "label_id": 0, "id": "000003D1"}
+{"text": "What if I asked you to build a cabinet with nothing but a dull-ass sawblade and a stubby flathead screwdriver?", "symptoms": [], "label_id": 0, "id": "000003D2"}
+{"text": "But I am very uncomfortable with all of it.", "symptoms": [], "label_id": 0, "id": "000003D3"}
+{"text": "15 minutes!!!", "symptoms": [], "label_id": 0, "id": "000003D4"}
+{"text": "Both fascist Germany under Hitler and Italy under Mussolini worked first to organize and clean up their respective countries and then build the war machines that they later intended to and did use, despite Germany being under restrictions of the Versailles treaty to NOT build a military force.", "symptoms": [], "label_id": 0, "id": "000003D5"}
+{"text": "Why does this happen?", "symptoms": [], "label_id": 0, "id": "000003D6"}
+{"text": "Hope you feel better soon!", "symptoms": [], "label_id": 0, "id": "000003D7"}
+{"text": "The absolute sense of entitlement.", "symptoms": [], "label_id": 0, "id": "000003D8"}
+{"text": "That's a crazy amount from just workouts in a month btw.", "symptoms": [], "label_id": 0, "id": "000003D9"}
+{"text": "I think the best you can do is support her and try to help as much as you can for now.", "symptoms": [], "label_id": 0, "id": "000003DA"}
+{"text": "Went ahead poorly converting 5e into vaguely Star Wars related stuff.", "symptoms": [], "label_id": 0, "id": "000003DB"}
+{"text": "I always refer to them as \"snotcatchers\".", "symptoms": [], "label_id": 0, "id": "000003DC"}
+{"text": "So I have a test this coming Thursday in which I will have to write an essay with a certain structure (intro, 2 arguments pro, 1 argument con plus refutation and outro).", "symptoms": [], "label_id": 0, "id": "000003DD"}
+{"text": "Come on, I still have got things to do before risking my life, even by such causes.", "symptoms": [], "label_id": 0, "id": "000003DE"}
+{"text": "I have always loved this video.", "symptoms": [], "label_id": 0, "id": "000003DF"}
+{"text": "Yes he does.", "symptoms": [], "label_id": 0, "id": "000003E0"}
+{"text": "It's easier to let the anxiety pass when you won't come across this person's content on accident and there's an active step (unblocking) between you and them.", "symptoms": [], "label_id": 0, "id": "000003E1"}
+{"text": "Now you have your answer.", "symptoms": [], "label_id": 0, "id": "000003E2"}
+{"text": "On the other hand, it is very clear", "symptoms": [], "label_id": 0, "id": "000003E3"}
+{"text": "I also really like soup dumplings.", "symptoms": [], "label_id": 0, "id": "000003E4"}
+{"text": "This is going to require some tech cleverness, but I know we can do it because I've done stuff like this plenty of times before.", "symptoms": [], "label_id": 0, "id": "000003E5"}
+{"text": "small dogs are insatiable", "symptoms": [], "label_id": 0, "id": "000003E6"}
+{"text": "Exhausted but happy with the productive session.", "symptoms": [], "label_id": 0, "id": "000003E7"}
+{"text": "I have found GP is more an UK term while GP is american.", "symptoms": [], "label_id": 0, "id": "000003E8"}
+{"text": "It's so (fruity/unique/local/insert buzzword), you should just have a sip to taste it!\"", "symptoms": [], "label_id": 0, "id": "000003E9"}
+{"text": "e: \"no longer require\" doesn't mean \"eliminate\"", "symptoms": [], "label_id": 0, "id": "000003EA"}
+{"text": "2fa after that.", "symptoms": [], "label_id": 0, "id": "000003EB"}
+{"text": "We have no intention of making our relationship exclusive at any point in the future and our conversations about life plans and goals have included the planned uncertainty that other future partners would bring to the table.", "symptoms": [], "label_id": 0, "id": "000003EC"}
+{"text": "Wait for the next bus or whatever, but don't stress over the fact that you will be late.", "symptoms": [], "label_id": 0, "id": "000003ED"}
+{"text": "No more shifting!", "symptoms": [], "label_id": 0, "id": "000003EE"}
+{"text": "They definitely wont let you have anything between your legs anymore.", "symptoms": [], "label_id": 0, "id": "000003EF"}
+{"text": "A good idea might might be to have a conversation with her about what both of your intentions are.", "symptoms": [], "label_id": 0, "id": "000003F0"}
+{"text": "I do have a small meal plan.", "symptoms": [], "label_id": 0, "id": "000003F1"}
+{"text": "Yes I still have the clicker in.", "symptoms": [], "label_id": 0, "id": "000003F2"}
+{"text": "It really depends on the context.", "symptoms": [], "label_id": 0, "id": "000003F3"}
+{"text": "What are the benefits of doing this?", "symptoms": [], "label_id": 0, "id": "000003F4"}
+{"text": "I just like the bright blue of her eyes... :)", "symptoms": [], "label_id": 0, "id": "000003F5"}
+{"text": "Guess we will see when the first competition videos/pictures start rolling around", "symptoms": [], "label_id": 0, "id": "000003F6"}
+{"text": "But I know I dont like it.", "symptoms": [], "label_id": 0, "id": "000003F7"}
+{"text": "Because they mostly deal with people that couldnt understand what they are thinking or couldnt be bothered to care about it.", "symptoms": [], "label_id": 0, "id": "000003F8"}
+{"text": "I think I just got so worried because I had no reference point for what to expect.", "symptoms": [], "label_id": 0, "id": "000003F9"}
+{"text": "Aquarius!", "symptoms": [], "label_id": 0, "id": "000003FA"}
+{"text": "Sexism towards men does not exist.", "symptoms": [], "label_id": 0, "id": "000003FB"}
+{"text": "The popularity of a reddit is based on the number of\nsubmissions, votes, and general level of activity of the reddit.", "symptoms": [], "label_id": 0, "id": "000003FC"}
+{"text": "I remember having to try and explain the concept to my players several times over before they got it.", "symptoms": [], "label_id": 0, "id": "000003FD"}
+{"text": "Don't worry pal, the process will be quick and painless.\"", "symptoms": [], "label_id": 0, "id": "000003FE"}
+{"text": "We collect as little as possible to run the site; we share as little with advertisers as possible (specifically, we do not share individual browsing habits); and we want you to understand what you have control over (almost everything).", "symptoms": [], "label_id": 0, "id": "000003FF"}
+{"text": "!FINAL ANSWER IN NEXT HINT!", "symptoms": [], "label_id": 0, "id": "00000400"}
+{"text": "Yes, I should have been more sensitive to the harassment angle yesterday.", "symptoms": [], "label_id": 0, "id": "00000401"}
+{"text": "Blue - Marina", "symptoms": [], "label_id": 0, "id": "00000402"}
+{"text": "How do I get rid of them if I've already gotten rid of the app?", "symptoms": [], "label_id": 0, "id": "00000403"}
+{"text": "That's all the law said.", "symptoms": [], "label_id": 0, "id": "00000404"}
+{"text": "The definition of agnostic is incorrect.", "symptoms": [], "label_id": 0, "id": "00000405"}
+{"text": "Thanks for sharing your perspective with me, really.", "symptoms": [], "label_id": 0, "id": "00000406"}
+{"text": "Ive always said the same thing; if I had dietary concerns that might actually kill me or cause me to be very seriously ill, I would never trust anyone but myself to prepare food for me.", "symptoms": [], "label_id": 0, "id": "00000407"}
+{"text": "The only people who are interested in you romantically are those you find repulsive and are a gender you are not attracted to.", "symptoms": [], "label_id": 0, "id": "00000408"}
+{"text": "just today my dad got a hot dog with mustard when he asked for no mustard (place was busy, not their fault) and he just... wiped it off?", "symptoms": [], "label_id": 0, "id": "00000409"}
+{"text": "It gets shaky at the perfect moment, at the moment of reaction.", "symptoms": [], "label_id": 0, "id": "0000040A"}
+{"text": "Theyd made me promise beforehand not to go easy on them and not to fudge anything.", "symptoms": [], "label_id": 0, "id": "0000040B"}
+{"text": "What platform do you plan to have it on?", "symptoms": [], "label_id": 0, "id": "0000040C"}
+{"text": "Maybe it'll take hold this time.", "symptoms": [], "label_id": 0, "id": "0000040D"}
+{"text": "Are there any right now?", "symptoms": [], "label_id": 0, "id": "0000040E"}
+{"text": "One of the good things about the popularity of MMA is that it has given drunk idiots the idea that they know how to fight and reasonable people the skills to take down drunk idiots like this.", "symptoms": [], "label_id": 0, "id": "0000040F"}
+{"text": "Thanks for your comment, that puts things into a better perspective to me.", "symptoms": [], "label_id": 0, "id": "00000410"}
+{"text": "X-wing would work pretty well these days too.", "symptoms": [], "label_id": 0, "id": "00000411"}
+{"text": "Consider getting a quality vibrator and practice kegels.", "symptoms": [], "label_id": 0, "id": "00000412"}
+{"text": "Dude, that's absurd.", "symptoms": [], "label_id": 0, "id": "00000413"}
+{"text": "Read Renzo Novatore, though.", "symptoms": [], "label_id": 0, "id": "00000414"}
+{"text": "Last time I looked was like 15 years ago.", "symptoms": [], "label_id": 0, "id": "00000415"}
+{"text": "*many* of us chief.", "symptoms": [], "label_id": 0, "id": "00000416"}
+{"text": "Capitalism is about hierarchy and power through the economy, instead of through politics or government, at all.", "symptoms": [], "label_id": 0, "id": "00000417"}
+{"text": "I think these sound bad, are way too big, and aren't as loud as you'd expect them to be.", "symptoms": [], "label_id": 0, "id": "00000418"}
+{"text": "Potted yellow along the cushion almost the whole lenght of the table and from a pretty bad position to begin with, but I had a nice lead and decided to go for it anyway.", "symptoms": [], "label_id": 0, "id": "00000419"}
+{"text": "Smh", "symptoms": [], "label_id": 0, "id": "0000041A"}
+{"text": "I have to admit to not knowing what that is.", "symptoms": [], "label_id": 0, "id": "0000041B"}
+{"text": "When is your followup?", "symptoms": [], "label_id": 0, "id": "0000041C"}
+{"text": "Their thought was that I would make the logical connection that Santa gives presents to kids who celebrate Christmas and my family gave me presents for Hannukah.", "symptoms": [], "label_id": 0, "id": "0000041D"}
+{"text": "I wish him a fast recovery, he was a great player.", "symptoms": [], "label_id": 0, "id": "0000041E"}
+{"text": "I eventually came out and thankfully wasn't kicked out.", "symptoms": [], "label_id": 0, "id": "0000041F"}
+{"text": "Could be having a satire stroke.", "symptoms": [], "label_id": 0, "id": "00000420"}
+{"text": "But which voice is true and which one isnt, probably doesnt really matter unless theyre both telling you different things.", "symptoms": [], "label_id": 0, "id": "00000421"}
+{"text": "The tree was dead when we started to rent the place 3 years ago the landlord never took it down then a big ass wind storm took it down", "symptoms": [], "label_id": 0, "id": "00000422"}
+{"text": "I personally think it might be a bit big, but just save up your doge.", "symptoms": [], "label_id": 0, "id": "00000423"}
+{"text": "I also got vampires.", "symptoms": [], "label_id": 0, "id": "00000424"}
+{"text": "90 in was a seriously good point for me- when I actually started to feel *good*.", "symptoms": [], "label_id": 0, "id": "00000425"}
+{"text": "Where are they coming undone?", "symptoms": [], "label_id": 0, "id": "00000426"}
+{"text": "\"First, how shatter-proof will the glass be?", "symptoms": [], "label_id": 0, "id": "00000427"}
+{"text": "You can also use a bit more gel after you spritz with water.", "symptoms": [], "label_id": 0, "id": "00000428"}
+{"text": "Any time one of my players, in response to uncovering some lore or information, declares loudly to the others, \"Obviously,\" followed by complete speculation, it's wrong.", "symptoms": [], "label_id": 0, "id": "00000429"}
+{"text": "reddit had better technology than Digg.", "symptoms": [], "label_id": 0, "id": "0000042A"}
+{"text": "Not the correct order to do those things but once the damage was done I knew there was no going back so I ended things.", "symptoms": [], "label_id": 0, "id": "0000042B"}
+{"text": "if your mom won't get one, i'd say ask your boyfriend, but don't tell your mom it came from him of course.", "symptoms": [], "label_id": 0, "id": "0000042C"}
+{"text": "Im good to go now if you are?", "symptoms": [], "label_id": 0, "id": "0000042D"}
+{"text": "After watching countless you tube videos and stalking Instagram curly girls I finally decided to go for it!", "symptoms": [], "label_id": 0, "id": "0000042E"}
+{"text": "It actually goes in full cycles of 90 minutes, but you only arrive in deep sleep about 30 minutes after falling asleep", "symptoms": [], "label_id": 0, "id": "0000042F"}
+{"text": "r/suspiciouslySpecific\n\nUsed to be as it said.", "symptoms": [], "label_id": 0, "id": "00000430"}
+{"text": "Doesn't make it any less toxic or irritating though.", "symptoms": [], "label_id": 0, "id": "00000431"}
+{"text": "Id probably already be all mind blown out by the fact that I was on an alien planet to begin with.", "symptoms": [], "label_id": 0, "id": "00000432"}
+{"text": "They're okay with poly as long as they feel they're a priority and don't feel threatened by your other relationships.", "symptoms": [], "label_id": 0, "id": "00000433"}
+{"text": "2346390", "symptoms": [], "label_id": 0, "id": "00000434"}
+{"text": "Today is me and my SO's 2 year anniversary!", "symptoms": [], "label_id": 0, "id": "00000435"}
+{"text": "JUST JOKING.", "symptoms": [], "label_id": 0, "id": "00000436"}
+{"text": "I'm head over heels in love with him and we haven't had any relationship problems because we communicate so well.", "symptoms": [], "label_id": 0, "id": "00000437"}
+{"text": "I've been playing for a few months now, but I struggle on Prince difficulty or higher.", "symptoms": [], "label_id": 0, "id": "00000438"}
+{"text": "Happy birthday, enjoy the day with your family!", "symptoms": [], "label_id": 0, "id": "00000439"}
+{"text": "Edit: sorry, just realized you already said coloring pages.", "symptoms": [], "label_id": 0, "id": "0000043A"}
+{"text": "!filling this in gives us f(x)=n(x-2)^(2)+5!", "symptoms": [], "label_id": 0, "id": "0000043B"}
+{"text": "While I don't consider Rachel Maddow.", "symptoms": [], "label_id": 0, "id": "0000043C"}
+{"text": "Also, unless you are trying to deliberately influence answers, have any agree/disagree statements simple and lacking any sort of negation.", "symptoms": [], "label_id": 0, "id": "0000043D"}
+{"text": "It would make more sense if Tagge and Motti's titles were reversed- if you imagine Tagge as the admiral and Motti as the general, their discussion is easier to understand.", "symptoms": [], "label_id": 0, "id": "0000043E"}
+{"text": "One piece unlimitrd cruise!", "symptoms": [], "label_id": 0, "id": "0000043F"}
+{"text": "Whats proper English, the kind you use?", "symptoms": [], "label_id": 0, "id": "00000440"}
+{"text": "Mine too.", "symptoms": [], "label_id": 0, "id": "00000441"}
+{"text": "Instead of swipe to collapse, there is a little button in the lower right to skip to the next thread.", "symptoms": [], "label_id": 0, "id": "00000442"}
+{"text": "We are hiring at the same time, of course, but I'm just getting warmed up.", "symptoms": [], "label_id": 0, "id": "00000443"}
+{"text": "As a result, my most recent relationship (with the girl I was convinced was the love of my life, and wed talked about getting married), has just ended.", "symptoms": [], "label_id": 0, "id": "00000444"}
+{"text": "R", "symptoms": [], "label_id": 0, "id": "00000445"}
+{"text": "Reality is:\n\n1.", "symptoms": [], "label_id": 0, "id": "00000446"}
+{"text": "just because im familiar with it doesnt make it okay.", "symptoms": [], "label_id": 0, "id": "00000447"}
+{"text": "Consider that they may not feel safe discussing it with you.", "symptoms": [], "label_id": 0, "id": "00000448"}
+{"text": "Mmm, havent passed out before.", "symptoms": [], "label_id": 0, "id": "00000449"}
+{"text": "Id say just trust you artist, they know best.", "symptoms": [], "label_id": 0, "id": "0000044A"}
+{"text": "Casual and relaxed.", "symptoms": [], "label_id": 0, "id": "0000044B"}
+{"text": "Think about any of the reports for paranormal happenings that have multiple witnesses.", "symptoms": [], "label_id": 0, "id": "0000044C"}
+{"text": "I'd really like communities to come and go organically.", "symptoms": [], "label_id": 0, "id": "0000044D"}
+{"text": "It may seem harsh to break up over something like this as this is your first relationship, but this is a pretty big indicator that he knows what your boundaries are and doesn't fully respect them.", "symptoms": [], "label_id": 0, "id": "0000044E"}
+{"text": "Yo what up with that oversized Randall 215?", "symptoms": [], "label_id": 0, "id": "0000044F"}
+{"text": "Dude.", "symptoms": [], "label_id": 0, "id": "00000450"}
+{"text": "i didn't even realize this was a sensory issue until like.", "symptoms": [], "label_id": 0, "id": "00000451"}
+{"text": "2017618", "symptoms": [], "label_id": 0, "id": "00000452"}
+{"text": "Nothing wrong with it.", "symptoms": [], "label_id": 0, "id": "00000453"}
+{"text": "And it's entirely unreasonable for him to put that responsibility on them.", "symptoms": [], "label_id": 0, "id": "00000454"}
+{"text": "is this sub specifically for teens or is it just for anyone?", "symptoms": [], "label_id": 0, "id": "00000455"}
+{"text": "Sorry, this is the r/Anarchism sub, aka real anarchism sub.", "symptoms": [], "label_id": 0, "id": "00000456"}
+{"text": "I, at least, make a distinction between state and government.", "symptoms": [], "label_id": 0, "id": "00000457"}
+{"text": "So I tried telling her.", "symptoms": [], "label_id": 0, "id": "00000458"}
+{"text": "/noen nako kalal o lakon ka deo asenal o laken alo le akol./\n\n\"People fear taking a new step and uttering a new word the most.\"", "symptoms": [], "label_id": 0, "id": "00000459"}
+{"text": "The tree was dead when we started to rent the place 3 years ago the landlord never took it down then a big ass wind storm took it down", "symptoms": [], "label_id": 0, "id": "0000045A"}
+{"text": "That the church is just about money and power and not spirituality?", "symptoms": [], "label_id": 0, "id": "0000045B"}
+{"text": "The quote isnt about loaded dice, but a girl is complaining that someone uploaded naked photos of her to the internet.", "symptoms": [], "label_id": 0, "id": "0000045C"}
+{"text": "Basically, it boils down to all keys having identical relationships between their tonic and the other pitches in their set when using ET.", "symptoms": [], "label_id": 0, "id": "0000045D"}
+{"text": "It will be rewarding to see myself getting better on paper.", "symptoms": [], "label_id": 0, "id": "0000045E"}
+{"text": "Could I get some context?", "symptoms": [], "label_id": 0, "id": "0000045F"}
+{"text": "T", "symptoms": [], "label_id": 0, "id": "00000460"}
+{"text": "Wow that looks really manoeuvrable...", "symptoms": [], "label_id": 0, "id": "00000461"}
+{"text": "Theyve either put in a lot of hard work designing everything for you to play in, or theyre making the effort to DM everything for you, keeping all those plates spinning trying to help you have a good time.", "symptoms": [], "label_id": 0, "id": "00000462"}
+{"text": "She promised me that she deeply cared about me and encouraged me to tell her about my issues with my boyfriend.", "symptoms": [], "label_id": 0, "id": "00000463"}
+{"text": "Sounds like a troll.", "symptoms": [], "label_id": 0, "id": "00000464"}
+{"text": "I got a new job to get away from that coworker.", "symptoms": [], "label_id": 0, "id": "00000465"}
+{"text": "He's incredibly attractive, educated, personable, thoughtful, I could go on and on.", "symptoms": [], "label_id": 0, "id": "00000466"}
+{"text": "Add a plunger to your toiletry list!", "symptoms": [], "label_id": 0, "id": "00000467"}
+{"text": "I didnt read what subreddit I was on, meaning I had no idea what to expect.", "symptoms": [], "label_id": 0, "id": "00000468"}
+{"text": "Going forward it'll be better to have teams focusing on specific areas.", "symptoms": [], "label_id": 0, "id": "00000469"}
+{"text": "From the look of things, you're never going to get much higher than 50% unless you are the Soviet Union.", "symptoms": [], "label_id": 0, "id": "0000046A"}
+{"text": "He had to, or else he couldn't have convinced you to trust him up until you end up in his apartment.", "symptoms": [], "label_id": 0, "id": "0000046B"}
+{"text": "Is there some epidemic of plugs getting pulled out?", "symptoms": [], "label_id": 0, "id": "0000046C"}
+{"text": "I am looking for a group that will play with a newbie to D D. I have read the rules thoroughly and am looking for a group to test my skills with.", "symptoms": [], "label_id": 0, "id": "0000046D"}
+{"text": "What I don't understand is where your dryer is.", "symptoms": [], "label_id": 0, "id": "0000046E"}
+{"text": "I like the meme itself; I was trying to be funny but apparently, after lots of beers is not the best time to try that.", "symptoms": [], "label_id": 0, "id": "0000046F"}
+{"text": "Are the fans working now", "symptoms": [], "label_id": 0, "id": "00000470"}
+{"text": "Which do you think is an easier goal to accomplish, rounding up people and deporting them, or helping them become citizens?", "symptoms": [], "label_id": 0, "id": "00000471"}
+{"text": "Top marks for the dude who said, \"I'll make sure it doesn't fall\".", "symptoms": [], "label_id": 0, "id": "00000472"}
+{"text": "Maybe not.", "symptoms": [], "label_id": 0, "id": "00000473"}
+{"text": "I came over a dozen times again, just like the first time.", "symptoms": [], "label_id": 0, "id": "00000474"}
+{"text": "Thats the default flair, bruh", "symptoms": [], "label_id": 0, "id": "00000475"}
+{"text": "Its called pony in the settings.", "symptoms": [], "label_id": 0, "id": "00000476"}
+{"text": "Stateless is just without borders \n\nThe hell.", "symptoms": [], "label_id": 0, "id": "00000477"}
+{"text": "We have communities that come and go quickly (around major world events); rise and fall over the course of months (r/nba, r/gameofthrones); and communities that stay popular for years and years (r/iama, r/AskReddit).", "symptoms": [], "label_id": 0, "id": "00000478"}
+{"text": "However, for cities like Toronto, the LGBT community is pretty mad at the police for failing to act on numerous reports of a serial killer within the gay village so they don't want the police to march.", "symptoms": [], "label_id": 0, "id": "00000479"}
+{"text": "r/whyweretheyfilming", "symptoms": [], "label_id": 0, "id": "0000047A"}
+{"text": "I still have this album on repeat.", "symptoms": [], "label_id": 0, "id": "0000047B"}
+{"text": "He was a correctional officer.", "symptoms": [], "label_id": 0, "id": "0000047C"}
+{"text": "Thank you!", "symptoms": [], "label_id": 0, "id": "0000047D"}
+{"text": "I am giving my fourth quit attempt this year an earnest try, but confident is certainly not a word I would use to describe how I feel.", "symptoms": [], "label_id": 0, "id": "0000047E"}
+{"text": "See my above statement on that if you want.", "symptoms": [], "label_id": 0, "id": "0000047F"}
+{"text": "It can, but it does not have to", "symptoms": [], "label_id": 0, "id": "00000480"}
+{"text": "), and they've heard you loud and clear.", "symptoms": [], "label_id": 0, "id": "00000481"}
+{"text": "In keeping with that promise, weve published our [2015 transparency report](https://www.reddit.com/wiki/transparency/2015).", "symptoms": [], "label_id": 0, "id": "00000482"}
+{"text": "When is someone going to punch *this* guy in the face?", "symptoms": [], "label_id": 0, "id": "00000483"}
+{"text": "I heard it.", "symptoms": [], "label_id": 0, "id": "00000484"}
+{"text": "Potted yellow along the cushion almost the whole lenght of the table and from a pretty bad position to begin with, but I had a nice lead and decided to go for it anyway.", "symptoms": [], "label_id": 0, "id": "00000485"}
+{"text": "He reads them though so it doesnt bother me since I know hes busy.", "symptoms": [], "label_id": 0, "id": "00000486"}
+{"text": "Meanwhile we see from their behavior that they among some of the most emotional beings on the show- pride, arrogance, sarcasm, curiosity, mistrust, xenophobia, and even a sense of humor.", "symptoms": [], "label_id": 0, "id": "00000487"}
+{"text": "There is no other place, I checked.", "symptoms": [], "label_id": 0, "id": "00000488"}
+{"text": "You pig.", "symptoms": [], "label_id": 0, "id": "00000489"}
+{"text": "There's an unspoken rule that you keep AT LEAST 1 meter distance from strangers.", "symptoms": [], "label_id": 0, "id": "0000048A"}
+{"text": "Our vet told us fasting was unnecessary and that we should bring in some of his own food.", "symptoms": [], "label_id": 0, "id": "0000048B"}
+{"text": "I write extensive notes to myself, world-building as I go.", "symptoms": [], "label_id": 0, "id": "0000048C"}
+{"text": "If the card is dead but the drive might be good I forgot the name of the drive there but on many gaming or custom built computer  that will have it's own slot on the mother board for the drive not needing that card I just rec taking it to a repair shop if they charge you a arm and a leg don't pay it might cost a bit to to get it off I never had this problem or heard of this happening but this is what I think the best way of fixing it is", "symptoms": [], "label_id": 0, "id": "0000048D"}
+{"text": "Chest pain is no joke.", "symptoms": [], "label_id": 0, "id": "0000048E"}
+{"text": "Why can't the Picard bring him back to life?", "symptoms": [], "label_id": 0, "id": "0000048F"}
+{"text": "They're okay with poly as long as they feel they're a priority and don't feel threatened by your other relationships.", "symptoms": [], "label_id": 0, "id": "00000490"}
+{"text": "Starting now, anyone who mass-downvotes every link on a reddit will have their voting privileges removed.", "symptoms": [], "label_id": 0, "id": "00000491"}
+{"text": "I would have saved this for the Sober Saturday thread, but I have been kinda freaking out at work today.", "symptoms": [], "label_id": 0, "id": "00000492"}
+{"text": "Walking through my living room and being tickled mercilessly by some ghost creature.", "symptoms": [], "label_id": 0, "id": "00000493"}
+{"text": "Why is it that when women sleep with a ton of different men, people say they get looser, but if a woman sleeps with the same man more times than she's ever slept with someone else, no one says she gets looser?", "symptoms": [], "label_id": 0, "id": "00000494"}
+{"text": "I got them just fine in that big Rolodex in my skull.", "symptoms": [], "label_id": 0, "id": "00000495"}
+{"text": "The most extreme range I would agree with would be 81-93 or something like that.", "symptoms": [], "label_id": 0, "id": "00000496"}
+{"text": "Even 1s are non-existent at that modifier!", "symptoms": [], "label_id": 0, "id": "00000497"}
+{"text": "Would you say it's common for the officer to show or no?", "symptoms": [], "label_id": 0, "id": "00000498"}
+{"text": "It appears we have a paradox.", "symptoms": [], "label_id": 0, "id": "00000499"}
+{"text": "How many atheists out there kill religious people?", "symptoms": [], "label_id": 0, "id": "0000049A"}
+{"text": "i finally feel mostly understood and appreciated.", "symptoms": [], "label_id": 0, "id": "0000049B"}
+{"text": "If you believe that the human experience is ultimately negative\n\nNihilism isn't the belief that the human experience is ultimately negative.", "symptoms": [], "label_id": 0, "id": "0000049C"}
+{"text": "is a classic tactic among fascists and totalitarians.", "symptoms": [], "label_id": 0, "id": "0000049D"}
+{"text": "(Who knows... in a week it could be back to being a mess again!)", "symptoms": [], "label_id": 0, "id": "0000049E"}
+{"text": "Weird purple cylindrical thing with a switch on it.", "symptoms": [], "label_id": 0, "id": "0000049F"}
+{"text": "Lets see a video of you playing your drums blindfolded.", "symptoms": [], "label_id": 0, "id": "000004A0"}
+{"text": "this girl openly addimited she has no friends", "symptoms": [], "label_id": 0, "id": "000004A1"}
+{"text": "I'm a hard mime and that was great", "symptoms": [], "label_id": 0, "id": "000004A2"}
+{"text": "What did he even grab?", "symptoms": [], "label_id": 0, "id": "000004A3"}
+{"text": "He was just being a little diva not wanting to jump out\n\nEDIT: just looked back at the picture and holy moly it seems very small.", "symptoms": [], "label_id": 0, "id": "000004A4"}
+{"text": "On the other hand, it is very clear", "symptoms": [], "label_id": 0, "id": "000004A5"}
+{"text": "Must be the level of detail.", "symptoms": [], "label_id": 0, "id": "000004A6"}
+{"text": "Will definitely consider it.", "symptoms": [], "label_id": 0, "id": "000004A7"}
+{"text": "By waiting for workers to wake up and see capitalism isn't going to benefit them, and work together for communism.", "symptoms": [], "label_id": 0, "id": "000004A8"}
+{"text": "I do not hyperventilate just upright, also laying down.", "symptoms": [], "label_id": 0, "id": "000004A9"}

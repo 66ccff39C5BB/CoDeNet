@@ -1,0 +1,1026 @@
+{"text": "I hate you so much.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000554"}
+{"text": "I am a horrible person.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "00000555"}
+{"text": "It brought me to tears", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000556"}
+{"text": "I have never received a mark so low, and it has sent me into a spiral.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "00000557"}
+{"text": "Why am I so useless.", "symptoms": ["Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 1000000000010000000, "id": "00000558"}
+{"text": "God this week is awful.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000559"}
+{"text": "I think it will be hard to say it so calmly, but I won't know until I try.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "0000055A"}
+{"text": "I used to be really mean to people too, and i feel really bad about it, and I wish I could apologize to them.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 101011100000000000000, "id": "0000055B"}
+{"text": "I often hate the success of others", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Irritability"], "label_id": 111010100000000010000, "id": "0000055C"}
+{"text": "In my head, I feel that any reason that I come up with to live is trivial and unimportant, and that I'm basically living for nothing.", "symptoms": ["Pessimism", "Sense_of_failure", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 11100000001000000000, "id": "0000055D"}
+{"text": "My problem is that I am interested in people, but I just never know what to say, so I probably come off as being uninterested.", "symptoms": ["Social_withdrawal"], "label_id": 1000000000, "id": "0000055E"}
+{"text": "Final note: in the end, what makes you happy is most important.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000055F"}
+{"text": "Such a Failure in School", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101010100000010000000, "id": "00000560"}
+{"text": "It really freaks me out, too.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000561"}
+{"text": "That said, I still feel we made the right decision for us.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "00000562"}
+{"text": "Im not suicidal or homicidal or anything like that, but I'm just sick and tired of feeling this way.", "symptoms": ["Loss_of_Pleasure", "Agitation", "Social_withdrawal"], "label_id": 100000011000000000, "id": "00000563"}
+{"text": "That's true, they are probably pretty annoyed to be matched with someone as low as me, but it can't be helped I guess.", "symptoms": ["Sadness", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 100000100000010000000, "id": "00000564"}
+{"text": "I was crying while reading this post - I am so, so sorry that you are feeling this way.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000565"}
+{"text": "I see no reason to eliminate these fun flavors and experiences from my life.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000566"}
+{"text": "I feel like I will be disappointed.", "symptoms": ["Pessimism", "Sense_of_failure", "Sense_of_punishment"], "label_id": 11001000000000000000, "id": "00000567"}
+{"text": "Just let me grieve in peace :'(", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "00000568"}
+{"text": "It's a tough decision.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "00000569"}
+{"text": "That's true, they are probably pretty annoyed to be matched with someone as low as me, but it can't be helped I guess.", "symptoms": ["Sadness", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 100000100000010000000, "id": "0000056A"}
+{"text": "Idk how to deal with them and it's making me feel worse (though my therapist said it will get worse before it gets better).", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "0000056B"}
+{"text": "Feelimg tired all the time sucks, especially when you cant figure out how to stop it.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 100100000001001000110, "id": "0000056C"}
+{"text": "Seriously, she's the only person that can bring a smile to my face sometimes.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000056D"}
+{"text": "Am excited!", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "0000056E"}
+{"text": "It's pretty fucking fantastic.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000056F"}
+{"text": "I am so sorry to everyone that I may have hurt.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Self-incrimination"], "label_id": 100011110000000000000, "id": "00000570"}
+{"text": "But everything else is on track and I'm excited!", "symptoms": ["Loss_of_energy"], "label_id": 1000000, "id": "00000571"}
+{"text": "I feel so bad, I obviously am being so rude, but i cant help it.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Irritability"], "label_id": 101011100000000010000, "id": "00000572"}
+{"text": "It's actually a fantastic decision I made, and I'm really happy I'm doing it.", "symptoms": ["Loss_of_Pleasure", "Indecision"], "label_id": 100000000100000000, "id": "00000573"}
+{"text": "It used to bother me, but I started feeling more rested after I accepted it as normal for me at this point in my life.", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "00000574"}
+{"text": "It sucks though, always feeling ashamed and undeserving.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111010100000010000000, "id": "00000575"}
+{"text": "apologies for the extreme negativity everyone.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment"], "label_id": 111011000000000000000, "id": "00000576"}
+{"text": "This world sucks.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000577"}
+{"text": "Such a Failure in School", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101010100000010000000, "id": "00000578"}
+{"text": "And i also have depression and failing school so im stressed all the time and that does not help my sitsuation.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000579"}
+{"text": "If not, then I feel like I'm not using my time productively and feel really guilty about it.", "symptoms": ["Guilty_feelings", "Self-dislike"], "label_id": 10100000000000000, "id": "0000057A"}
+{"text": "I finally feel hope for my future, and to me, I consider that an achievement.", "symptoms": ["Pessimism", "Loss_of_Pleasure"], "label_id": 10100000000000000000, "id": "0000057B"}
+{"text": "Cause I know I don't really want to do it, and it will eventually pass.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "0000057C"}
+{"text": "I hate myself so much, and my evident stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "0000057D"}
+{"text": "I have no motivation for school, no motivation for anything.", "symptoms": ["Pessimism", "Social_withdrawal"], "label_id": 10000000001000000000, "id": "0000057E"}
+{"text": "I feel like a fucking loser.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "0000057F"}
+{"text": "I feel sick to my stomach - Im so worthless, I could never do that.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 111000000000010000000, "id": "00000580"}
+{"text": "Everyone makes mistakes, but it's a good sign to accept them and try and fix them.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "00000581"}
+{"text": "But I've definitely embarrassed myself more that enough times to know I'm not an average thinker.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "00000582"}
+{"text": "): its terrible when it feels like nothing works to get you out of a rut.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Indecision"], "label_id": 110100000001100000000, "id": "00000583"}
+{"text": "Im such a repulsive waste of life - unproductive, worthless, and with a future thats crumbling before it has even begun.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 111000000000010000000, "id": "00000584"}
+{"text": "It sucks though, always feeling ashamed and undeserving.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111010100000010000000, "id": "00000585"}
+{"text": "Because your body is telling you to\n\n**EAT MORE FOOD**.", "symptoms": ["Changes_in_appetite"], "label_id": 1000, "id": "00000586"}
+{"text": "I just shed a tear while typing this.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "00000587"}
+{"text": "Happy now.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000588"}
+{"text": "At the moment i dont have any good meds and i feel super awful and unmotivated.", "symptoms": ["Social_withdrawal"], "label_id": 1000000000, "id": "00000589"}
+{"text": "I don't know you but it makes me tear up thinking about it.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "0000058A"}
+{"text": "I hate myself so much, and my evident stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "0000058B"}
+{"text": "But the worst is if im in a crowded place i always feel like dying.", "symptoms": ["Sadness", "Social_withdrawal"], "label_id": 100000000001000000000, "id": "0000058C"}
+{"text": "I have the day of because of it, so I'm pretty happy.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000058D"}
+{"text": "Also i started smoking because i coudnt handle the stress that i had every day.", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "0000058E"}
+{"text": "We had a lot of fun together and enjoyed being around one another.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000058F"}
+{"text": "I know how horrible I am when I enter an anxious or depressive state.", "symptoms": ["Sadness", "Guilty_feelings", "Sense_of_punishment", "Self-dislike"], "label_id": 100011100000000000000, "id": "00000590"}
+{"text": "At one point I was stuck, and couldn't figure out what to do next.", "symptoms": ["Indecision", "Concentration_difficulty"], "label_id": 100000100, "id": "00000591"}
+{"text": "I cant even remember what it was like to be truly happy.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000592"}
+{"text": "Yeah and the wors part was that my face turned super red and when that happended i felt that i wanted to die on that spot.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000593"}
+{"text": "Can't sleep even when I'm super tired", "symptoms": ["Change_of_sleep", "Tiredness_or_fatigue"], "label_id": 100010, "id": "00000594"}
+{"text": "Absolutely loved it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000595"}
+{"text": "Thats why I hate myself so much.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "00000596"}
+{"text": "It somehow grounds me, even though it is quite sad.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "00000597"}
+{"text": "Im such a repulsive waste of life - unproductive, worthless, and with a future thats crumbling before it has even begun.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 111000000000010000000, "id": "00000598"}
+{"text": "And I hate every time they've used it.", "symptoms": ["Irritability"], "label_id": 10000, "id": "00000599"}
+{"text": "It's absolute hell.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "0000059A"}
+{"text": "After that, we weren't best friends anymore.", "symptoms": ["Social_withdrawal"], "label_id": 1000000000, "id": "0000059B"}
+{"text": "I personally found it really supportive.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "0000059C"}
+{"text": "THERE'S STILL HOPE!", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "0000059D"}
+{"text": "I know my thoughts get louder when I'm stressed, overwhelmed, hungry, angry, lonely, or tired.", "symptoms": ["Agitation", "Irritability", "Tiredness_or_fatigue"], "label_id": 10000010010, "id": "0000059E"}
+{"text": "Youll cry yourself to sleep", "symptoms": ["Crying"], "label_id": 100000000000, "id": "0000059F"}
+{"text": "I often hate the success of others", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Irritability"], "label_id": 111010100000000010000, "id": "000005A0"}
+{"text": "I'm convinced that being obese fucks all sorts of things up.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000005A1"}
+{"text": "Nothing I do is ever enough, is it?", "symptoms": ["Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 1000100000010000000, "id": "000005A2"}
+{"text": "(im not suicidal tho, and i feel sad and broken reading your message.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "000005A3"}
+{"text": "The longer you wait the harder things will get.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000005A4"}
+{"text": "My emotions are volatile and prone to anxiety and depression as well.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005A5"}
+{"text": "A lengthy slew of toxic thoughts", "symptoms": ["Sadness", "Self-dislike", "Agitation"], "label_id": 100000100010000000000, "id": "000005A6"}
+{"text": "Side note: being healthy makes me happy.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005A7"}
+{"text": "Urges flare up when things like that happen and we're sad and stressed and overwhelmed.", "symptoms": ["Sadness", "Crying", "Agitation", "Irritability"], "label_id": 100000000110000010000, "id": "000005A8"}
+{"text": "Im more emotional than before.", "symptoms": ["Crying"], "label_id": 100000000000, "id": "000005A9"}
+{"text": "I feel like I will also hurt people.", "symptoms": ["Sense_of_punishment"], "label_id": 1000000000000000, "id": "000005AA"}
+{"text": "Now I am even more \"into\" it and it has become such a fun side hustle.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005AB"}
+{"text": "Shame and disgust all the way.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005AC"}
+{"text": "I think I have depression. Stream of consciousness rant", "symptoms": ["Sadness", "Loss_of_Pleasure", "Agitation"], "label_id": 100100000010000000000, "id": "000005AD"}
+{"text": "Random, unavoidable death is not fun.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005AE"}
+{"text": "I would cry and cry because she wasn't what I had hoped and only added to my anxiety, and she and I never bonded.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005AF"}
+{"text": "Sometimes my mind is blown when I realize how complicated this shit is.", "symptoms": ["Indecision", "Concentration_difficulty"], "label_id": 100000100, "id": "000005B0"}
+{"text": "My goal in life is to optimize my \"happiness per dollar\".", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005B1"}
+{"text": "I feel sick to my stomach - Im so worthless, I could never do that.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Feelings_of_worthlessness"], "label_id": 111000000000010000000, "id": "000005B2"}
+{"text": "I have a terrible attention span.", "symptoms": ["Concentration_difficulty"], "label_id": 100, "id": "000005B3"}
+{"text": "Though I never suffered a big trauma, EMDR has been really helpful in my journey with anxiety and depression.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000005B4"}
+{"text": "I feel the same way - the thought of actually killing myself fills me with such anxiety.", "symptoms": ["Sadness", "Suicidal_ideas"], "label_id": 100000001000000000000, "id": "000005B5"}
+{"text": "Feelimg tired all the time sucks, especially when you cant figure out how to stop it.", "symptoms": ["Sadness", "Loss_of_Pleasure", "Social_withdrawal", "Loss_of_energy", "Concentration_difficulty", "Tiredness_or_fatigue"], "label_id": 100100000001001000110, "id": "000005B6"}
+{"text": "I havent experienced a situation as severe as yours, but I do have anxiety, depression and suicidal ideation.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000005B7"}
+{"text": "Nah, I'm actually mad at anybody.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000005B8"}
+{"text": "Now days I have terrible nightmares about dying cause I'm scared of how close I got but it's better than the alternative", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000005B9"}
+{"text": "It's so *me* and I'm in love with it!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005BA"}
+{"text": "Part of me still feels like I have no right to be depressed, but I'm now pretty sure that I have it.", "symptoms": ["Sadness", "Guilty_feelings", "Self-dislike"], "label_id": 100010100000000000000, "id": "000005BB"}
+{"text": "Im 15 as well, and I am also absolutely miserable.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike"], "label_id": 101000100000000000000, "id": "000005BC"}
+{"text": "It sucks though, always feeling ashamed and undeserving.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111010100000010000000, "id": "000005BD"}
+{"text": "Im not suicidal or homicidal or anything like that, but I'm just sick and tired of feeling this way.", "symptoms": ["Loss_of_Pleasure", "Agitation", "Social_withdrawal"], "label_id": 100000011000000000, "id": "000005BE"}
+{"text": "Sometimes I am lazy and don't do this, but I usually end up regretting it at some point in the day.", "symptoms": ["Guilty_feelings"], "label_id": 10000000000000000, "id": "000005BF"}
+{"text": "As you can imagine, this experience really upset me.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005C0"}
+{"text": "I know that it's really hard to do but making up your mind is honestly most of the battle.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "000005C1"}
+{"text": "That's so exciting!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005C2"}
+{"text": "We are depressed so we propably dont compliment ourselves enough.", "symptoms": ["Loss_of_Pleasure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 100100000010000000, "id": "000005C3"}
+{"text": "I have no future.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000005C4"}
+{"text": "I think that I will have little hope for a romantic relationship later in life.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000005C5"}
+{"text": "I cant even explain how much I hate myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 101000100100010000000, "id": "000005C6"}
+{"text": "So yea that was the best trip I've been on.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005C7"}
+{"text": "I cant stand myself.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Self-incrimination"], "label_id": 101000110000000000000, "id": "000005C8"}
+{"text": "Besides the fact that I have anxiety, mild depression and suicidal ideation, I am constantly stressed and appear downtrodden all day.", "symptoms": ["Sadness", "Pessimism", "Crying"], "label_id": 110000000100000000000, "id": "000005C9"}
+{"text": "I feel so absolutely disappointed in myself for almost wanting others to fail.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 111011100000010000000, "id": "000005CA"}
+{"text": "): its terrible when it feels like nothing works to get you out of a rut.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal", "Indecision"], "label_id": 110100000001100000000, "id": "000005CB"}
+{"text": "my whole future is ruined, and all the good marks I have received before are useless now.", "symptoms": ["Pessimism", "Feelings_of_worthlessness"], "label_id": 10000000000010000000, "id": "000005CC"}
+{"text": "In those days I usually feel lazier and don't want to do anything the whole day.", "symptoms": ["Social_withdrawal", "Tiredness_or_fatigue"], "label_id": 1000000010, "id": "000005CD"}
+{"text": "Yeah, mainly because Im tired all the time, no matter how much sleep I get.", "symptoms": ["Change_of_sleep", "Tiredness_or_fatigue"], "label_id": 100010, "id": "000005CE"}
+{"text": "I'm not afraid of death, as I said above you don't want to be.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000005CF"}
+{"text": "For me this is not great news.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005D0"}
+{"text": "It's a complicated thing that happens to peoples' heads from time to time, where we just lose all hope and meaning in the world.", "symptoms": ["Sadness", "Pessimism", "Loss_of_Pleasure", "Social_withdrawal"], "label_id": 110100000001000000000, "id": "000005D1"}
+{"text": "I deserve to die.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000005D2"}
+{"text": "I am so whiny, so disgustingly insensitive.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000005D3"}
+{"text": "\"* Because it was fun and I was happy to do it.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005D4"}
+{"text": "It just made me even more nervous.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000005D5"}
+{"text": "Since childhood, I've been sad, anxious, or sick.", "symptoms": ["Sadness", "Crying", "Agitation", "Loss_of_energy"], "label_id": 100000000110001000000, "id": "000005D6"}
+{"text": "It just makes me hate myself more.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 111001100000000000000, "id": "000005D7"}
+{"text": "I know that things will just get harder.", "symptoms": ["Pessimism", "Sense_of_punishment"], "label_id": 10001000000000000000, "id": "000005D8"}
+{"text": "The issue is, I know nothing will get better from here.", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000005D9"}
+{"text": "This is a great idea, but I could never do this because my memory sucks.", "symptoms": ["Concentration_difficulty"], "label_id": 100, "id": "000005DA"}
+{"text": "Its actually starting to get really frustrating, and I just feel really stupid.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Agitation", "Irritability"], "label_id": 101000100010000010000, "id": "000005DB"}
+{"text": "I dont even know who I am when I snap at people, and I feel so disgusting afterwards.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Irritability"], "label_id": 101000100000000010000, "id": "000005DC"}
+{"text": "Secondly, I know that depression sucks.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005DD"}
+{"text": "For the past few days, I have been completely exhausted.", "symptoms": ["Tiredness_or_fatigue"], "label_id": 10, "id": "000005DE"}
+{"text": "Im just an annoying, anxious high school student with low intelligence and no future.", "symptoms": ["Sense_of_failure"], "label_id": 1000000000000000000, "id": "000005DF"}
+{"text": "But it's still frustrating.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005E0"}
+{"text": "I'm not comparing, I'm just saying something that bothers me a little bit.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000005E1"}
+{"text": "My depression does manifest in my expression though - Im bad at hiding my feelings, which is something I hate about myself.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Self-dislike", "Crying", "Feelings_of_worthlessness"], "label_id": 111000100100010000000, "id": "000005E2"}
+{"text": "I will definitely enjoy them!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005E3"}
+{"text": "I was annoyed and frustrated and felt my life was slipping away.", "symptoms": ["Sadness", "Pessimism", "Irritability"], "label_id": 110000000000000010000, "id": "000005E4"}
+{"text": "I feel so bad, I obviously am being so rude, but i cant help it.", "symptoms": ["Sadness", "Sense_of_failure", "Guilty_feelings", "Sense_of_punishment", "Self-dislike", "Irritability"], "label_id": 101011100000000010000, "id": "000005E5"}
+{"text": "Can't sleep even when I'm super tired", "symptoms": ["Change_of_sleep", "Tiredness_or_fatigue"], "label_id": 100010, "id": "000005E6"}
+{"text": "cause real life SUCKS", "symptoms": ["Sadness", "Pessimism"], "label_id": 110000000000000000000, "id": "000005E7"}
+{"text": "Breaks my heart, wasn't even mad.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005E8"}
+{"text": "i hate myself so much, and i hate my obvious stupidity.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "000005E9"}
+{"text": "I do not know what to do with myself, and my anxiety is heightened with mild depression.", "symptoms": ["Sadness", "Indecision"], "label_id": 100000000000100000000, "id": "000005EA"}
+{"text": "I'm really conflicted about this.", "symptoms": ["Indecision"], "label_id": 100000000, "id": "000005EB"}
+{"text": "I was annoyed and frustrated and felt my life was slipping away.", "symptoms": ["Sadness", "Pessimism", "Irritability"], "label_id": 110000000000000010000, "id": "000005EC"}
+{"text": "I am so angry and disappointed with myself and my obvious lack of intelligence.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness", "Irritability"], "label_id": 101000100000010010000, "id": "000005ED"}
+{"text": "I am so swallowed by this anxiety, depression, and self-hatred.", "symptoms": ["Sadness", "Guilty_feelings", "Self-dislike"], "label_id": 100010100000000000000, "id": "000005EE"}
+{"text": "I think they just want the best because theyre worried that we arent happy, but it just comes across in a horrible way.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005EF"}
+{"text": "That was such an uplifting story.", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "000005F0"}
+{"text": "Youre going to make me cry.", "symptoms": ["Sadness", "Crying"], "label_id": 100000000100000000000, "id": "000005F1"}
+{"text": "I fucking hate this so much.", "symptoms": ["Irritability"], "label_id": 10000, "id": "000005F2"}
+{"text": "Again, I'm sorry, and I hope you understand my mistakes.", "symptoms": ["Guilty_feelings", "Self-incrimination"], "label_id": 10010000000000000, "id": "000005F3"}
+{"text": "I feel like a fucking loser.", "symptoms": ["Sadness", "Sense_of_failure", "Self-dislike", "Feelings_of_worthlessness"], "label_id": 101000100000010000000, "id": "000005F4"}
+{"text": "I was convinced no one would care if I was hurting myself or even if I killed myself so I didn't see a point in talking about it.", "symptoms": ["Suicidal_ideas"], "label_id": 1000000000000, "id": "000005F5"}
+{"text": "What if it doesn't go as planned?", "symptoms": ["Pessimism"], "label_id": 10000000000000000000, "id": "000005F6"}
+{"text": "I am so whiny, so disgustingly insensitive.", "symptoms": ["Sadness", "Sense_of_failure", "Sense_of_punishment", "Self-dislike"], "label_id": 101001100000000000000, "id": "000005F7"}
+{"text": "So yes im sorry my opinion is based on my feelings and experience, because i feel so uneasy if some random person comes and talks to me in crowded place.", "symptoms": ["Sadness"], "label_id": 100000000000000000000, "id": "000005F8"}
+{"text": "I snap at people or sometimes hit myself in the middle of a panic attack.", "symptoms": ["Agitation", "Irritability"], "label_id": 10000010000, "id": "000005F9"}
+{"text": "FUUUUUUUUUUUUUUUCKKKKKKK ASTROLOGY! FUCK!", "symptoms": ["Irritability"], "label_id": 10000, "id": "000005FA"}
+{"text": "To suddenly not be that person anymore completely sucked.", "symptoms": ["Sadness", "Self-dislike"], "label_id": 100000100000000000000, "id": "000005FB"}
+{"text": "Anything below perfection leave me as a disappointed, crying mess.", "symptoms": ["Sadness", "Pessimism", "Sense_of_failure", "Guilty_feelings", "Self-dislike", "Crying", "Irritability"], "label_id": 111010100100000010000, "id": "000005FC"}
+{"text": "Crowds are terrible, the noise is overwhelming, and it's chaos.", "symptoms": ["Agitation"], "label_id": 10000000000, "id": "000005FD"}
+{"text": "They dont know I am suicidal and depressed and they just think Im being rude.", "symptoms": ["Self-dislike"], "label_id": 100000000000000, "id": "000005FE"}
+{"text": "Other than the thousand general product improvements we'd like to make, the big problems on our mind are community discovery (it's hard for redditors to find new communities, let alone new users), and community growth (how do you attract new users to your up-and-coming community.", "symptoms": [], "label_id": 0, "id": "000005FF"}
+{"text": "$bid", "symptoms": [], "label_id": 0, "id": "00000600"}
+{"text": "So let me ask you...how do you expect to achieve communism, without the the use of force and violence?", "symptoms": [], "label_id": 0, "id": "00000601"}
+{"text": "I can lean forward and support myself easily and can alternate between rocking my hips and bouncing up and down depending on how much stamina I have.", "symptoms": [], "label_id": 0, "id": "00000602"}
+{"text": "I end up doing a good amount of his dishes and sometimes do his laundry because I know it's overwhelming for him.", "symptoms": [], "label_id": 0, "id": "00000603"}
+{"text": "we cornered daisy and as i was going to grab her she BOLTED, swear to god faster than i've ever seen even my cat run, right back into the park.", "symptoms": [], "label_id": 0, "id": "00000604"}
+{"text": "Hair victory!", "symptoms": [], "label_id": 0, "id": "00000605"}
+{"text": "That is one of my favorite records ever.", "symptoms": [], "label_id": 0, "id": "00000606"}
+{"text": "I'm glad to see you are prepared.", "symptoms": [], "label_id": 0, "id": "00000607"}
+{"text": "What exactly are they?", "symptoms": [], "label_id": 0, "id": "00000608"}
+{"text": "Don't become too ambitious though, I now have an overuse injury in my big toe", "symptoms": [], "label_id": 0, "id": "00000609"}
+{"text": "Guy started laying out paperwork on the kitchen countertop while I was still looking around and then urging me to get a signature down so we could discuss things further.", "symptoms": [], "label_id": 0, "id": "0000060A"}
+{"text": "NTA, your boyfriend is insecure and a poor communicator.", "symptoms": [], "label_id": 0, "id": "0000060B"}
+{"text": "Choosing not to drink is never a bad idea!", "symptoms": [], "label_id": 0, "id": "0000060C"}
+{"text": "A happy nihilist is still a nihilist.", "symptoms": [], "label_id": 0, "id": "0000060D"}
+{"text": "!x=0 or x^2 -3x+2x=0!", "symptoms": [], "label_id": 0, "id": "0000060E"}
+{"text": "All I want to do lately is talk about disney\n\nEdit: this was meant to be a reply.", "symptoms": [], "label_id": 0, "id": "0000060F"}
+{"text": "Said, who?", "symptoms": [], "label_id": 0, "id": "00000610"}
+{"text": "Some militaries, out desperation, resort to nuclear weapons.", "symptoms": [], "label_id": 0, "id": "00000611"}
+{"text": "Those PLUMP LIPS", "symptoms": [], "label_id": 0, "id": "00000612"}
+{"text": "Or vice versa!", "symptoms": [], "label_id": 0, "id": "00000613"}
+{"text": "I hear \"English\" more than \"Imperial\" in the US.", "symptoms": [], "label_id": 0, "id": "00000614"}
+{"text": "Nobody bothers to check what sub something is posted in.", "symptoms": [], "label_id": 0, "id": "00000615"}
+{"text": "I wear a sling with me at all times.", "symptoms": [], "label_id": 0, "id": "00000616"}
+{"text": "I feel the same way, but we haven't found a change so far (in code or age of frontpage posts).", "symptoms": [], "label_id": 0, "id": "00000617"}
+{"text": "I just have to remind him that the people who know him and love him know his worth, personally and intellectually.", "symptoms": [], "label_id": 0, "id": "00000618"}
+{"text": "this is the real story here!", "symptoms": [], "label_id": 0, "id": "00000619"}
+{"text": "1F381", "symptoms": [], "label_id": 0, "id": "0000061A"}
+{"text": "Ouch!!", "symptoms": [], "label_id": 0, "id": "0000061B"}
+{"text": "Just stay hydrated.", "symptoms": [], "label_id": 0, "id": "0000061C"}
+{"text": "I often wonder if Eddie's contributions offset the horrendous shit he's responsible for.", "symptoms": [], "label_id": 0, "id": "0000061D"}
+{"text": "INTJ flair\n\nYeah.", "symptoms": [], "label_id": 0, "id": "0000061E"}
+{"text": "Similar to NSFW but with a different warning and an explicit opt-in.", "symptoms": [], "label_id": 0, "id": "0000061F"}
+{"text": "reddit had better technology than Digg.", "symptoms": [], "label_id": 0, "id": "00000620"}
+{"text": "To be fair, this is what a competitive SSB player would say.", "symptoms": [], "label_id": 0, "id": "00000621"}
+{"text": "The color correction is one thing, but the beyond-lazy cropping/scans... holy hell.", "symptoms": [], "label_id": 0, "id": "00000622"}
+{"text": "He said Fine, forget it then and stormed off in a huff.", "symptoms": [], "label_id": 0, "id": "00000623"}
+{"text": "Those shitty earplugs?", "symptoms": [], "label_id": 0, "id": "00000624"}
+{"text": "What platform do you plan to have it on?", "symptoms": [], "label_id": 0, "id": "00000625"}
+{"text": "Thats the default flair, bruh", "symptoms": [], "label_id": 0, "id": "00000626"}
+{"text": "A nice pink glass buttplug on the TV stand.", "symptoms": [], "label_id": 0, "id": "00000627"}
+{"text": "UK and Europe are especially silly looking.", "symptoms": [], "label_id": 0, "id": "00000628"}
+{"text": "I can assure you it's not because I wanted to fit in with gay people or shove my sexuality down people's throats, although there may be one or two people who are like that.", "symptoms": [], "label_id": 0, "id": "00000629"}
+{"text": "No, what is it?", "symptoms": [], "label_id": 0, "id": "0000062A"}
+{"text": "Hi.", "symptoms": [], "label_id": 0, "id": "0000062B"}
+{"text": "Please, can mods pin a post sharing this video?", "symptoms": [], "label_id": 0, "id": "0000062C"}
+{"text": "I found this very productive.", "symptoms": [], "label_id": 0, "id": "0000062D"}
+{"text": "Yes.", "symptoms": [], "label_id": 0, "id": "0000062E"}
+{"text": "I get to work on challenging and meaningful things with great people.", "symptoms": [], "label_id": 0, "id": "0000062F"}
+{"text": "That's Poe's Law in a nutshell.", "symptoms": [], "label_id": 0, "id": "00000630"}
+{"text": "Imagine thinking the joker is right wing lmao", "symptoms": [], "label_id": 0, "id": "00000631"}
+{"text": "I am only willing to try maybe shrooms or acid, but even that's iffy.", "symptoms": [], "label_id": 0, "id": "00000632"}
+{"text": "I had a Acer aspire that  I thought it fried it's self just went dead no lights no charging lights at all but the fix was to take out the battery and the cmos battery and wait for around 10 sec then put it back together it might be your fix", "symptoms": [], "label_id": 0, "id": "00000633"}
+{"text": "This is a pretty innocuous med.", "symptoms": [], "label_id": 0, "id": "00000634"}
+{"text": "The m.reddit.com domain will go away, and we'll use www.reddit.com for both, relying on browsers / user preferences to show the correct site.", "symptoms": [], "label_id": 0, "id": "00000635"}
+{"text": "Cursed iHop", "symptoms": [], "label_id": 0, "id": "00000636"}
+{"text": "Same thing happened to me with the Enders Game movie, also.", "symptoms": [], "label_id": 0, "id": "00000637"}
+{"text": "Hi !", "symptoms": [], "label_id": 0, "id": "00000638"}
+{"text": "Don't worry pal, the process will be quick and painless.\"", "symptoms": [], "label_id": 0, "id": "00000639"}
+{"text": "We are hiring at the same time, of course, but I'm just getting warmed up.", "symptoms": [], "label_id": 0, "id": "0000063A"}
+{"text": "is a classic tactic among fascists and totalitarians.", "symptoms": [], "label_id": 0, "id": "0000063B"}
+{"text": "Where are all these young people that don't vote?", "symptoms": [], "label_id": 0, "id": "0000063C"}
+{"text": "Bands trying to emulate this often result in some horrible mixes.", "symptoms": [], "label_id": 0, "id": "0000063D"}
+{"text": "I think Nichelle Nichols is on deck.", "symptoms": [], "label_id": 0, "id": "0000063E"}
+{"text": "I'm sorry, I think I came into the wrong lecture hall.", "symptoms": [], "label_id": 0, "id": "0000063F"}
+{"text": "You can message me anytime about anything.", "symptoms": [], "label_id": 0, "id": "00000640"}
+{"text": "When they are a bit older, encourage them to find other kids with moms who have POTS.", "symptoms": [], "label_id": 0, "id": "00000641"}
+{"text": "Also I am Dutch so I get what you mean by hausartz, the correct english name would be GP (general practitioner), PCP (primary care physician) or family doctor.", "symptoms": [], "label_id": 0, "id": "00000642"}
+{"text": "I promised myself to bujo for one whole month before buying any more pens.", "symptoms": [], "label_id": 0, "id": "00000643"}
+{"text": "So the toy cuddle sessions will continue lol.", "symptoms": [], "label_id": 0, "id": "00000644"}
+{"text": "I found them an eyesore personally.", "symptoms": [], "label_id": 0, "id": "00000645"}
+{"text": "It's kind of fast-paced with a guitar and drum from what I can hear.", "symptoms": [], "label_id": 0, "id": "00000646"}
+{"text": "Is this why I still get carded??", "symptoms": [], "label_id": 0, "id": "00000647"}
+{"text": "If it wasn't, there would be little point.", "symptoms": [], "label_id": 0, "id": "00000648"}
+{"text": "That was my whole point.", "symptoms": [], "label_id": 0, "id": "00000649"}
+{"text": "It would seem to make sense that you should have one-way roads connecting the entrance/exit to your city, but since the two roads are 2 tiles apart, this leads to many needless intersections and traffic problems.", "symptoms": [], "label_id": 0, "id": "0000064A"}
+{"text": "Just throw them in the trash and get on with your prep.\"", "symptoms": [], "label_id": 0, "id": "0000064B"}
+{"text": "You are completely mind-blown by the generous cargo room and the all wheel drive, go anywhere capability of the Subaru Outback.", "symptoms": [], "label_id": 0, "id": "0000064C"}
+{"text": "I will, thanks for the suggestion!", "symptoms": [], "label_id": 0, "id": "0000064D"}
+{"text": "You misspelled ranger", "symptoms": [], "label_id": 0, "id": "0000064E"}
+{"text": "They kept score of everything and refused to work on their insecurity.", "symptoms": [], "label_id": 0, "id": "0000064F"}
+{"text": "Walking through my living room and being tickled mercilessly by some ghost creature.", "symptoms": [], "label_id": 0, "id": "00000650"}
+{"text": "They would only prescribe anti depressants because obviously I have anxiety as well (/s).", "symptoms": [], "label_id": 0, "id": "00000651"}
+{"text": "Guess my source was wrong", "symptoms": [], "label_id": 0, "id": "00000652"}
+{"text": "I'm looking forward to tackling this.", "symptoms": [], "label_id": 0, "id": "00000653"}
+{"text": "/ ... - .- -.-- .. -.", "symptoms": [], "label_id": 0, "id": "00000654"}
+{"text": "How dare they drag Norm MacDonald into this.", "symptoms": [], "label_id": 0, "id": "00000655"}
+{"text": "Also for the schools of magic and sins/virtues of ancient Thassilonia in pathfinder.", "symptoms": [], "label_id": 0, "id": "00000656"}
+{"text": "Fought rush hour traffic at his insistence to get to a place to have a fully comprehensive Session Zero.", "symptoms": [], "label_id": 0, "id": "00000657"}
+{"text": "Oh my, sounds like disaster", "symptoms": [], "label_id": 0, "id": "00000658"}
+{"text": "Here are some defintions you need to know:\n\nTotal revenue= selling price*quantity \n\nTotal cost=fixed costs+variable costs\n\nMarginal revenue is the derivative of the total revenue\n\nMarginal cost is the derivative of the total cost\n\nBreak-even: total cost=total revenue\n\nMaximum revenue: marginal revenue=0\n\nMaximum profit: marginal revenue=marginal costs\n\nCan you solve it now?", "symptoms": [], "label_id": 0, "id": "00000659"}
+{"text": "Try drinking more divided over the day.", "symptoms": [], "label_id": 0, "id": "0000065A"}
+{"text": "It's a 202 phone number and everything .", "symptoms": [], "label_id": 0, "id": "0000065B"}
+{"text": "You can get it in the chicagoland area.", "symptoms": [], "label_id": 0, "id": "0000065C"}
+{"text": "In grade 5, I got in trouble because I don't celebrate Christmas.", "symptoms": [], "label_id": 0, "id": "0000065D"}
+{"text": "Well you should check out the darkglass amps for sure.", "symptoms": [], "label_id": 0, "id": "0000065E"}
+{"text": "What if we dont want everyone to know we are active in certain subreddits especially NSFW ones?", "symptoms": [], "label_id": 0, "id": "0000065F"}
+{"text": "Ahh, it was a good run.", "symptoms": [], "label_id": 0, "id": "00000660"}
+{"text": "We're still on it.", "symptoms": [], "label_id": 0, "id": "00000661"}
+{"text": "No matter how many times Ive told him to knock that shit out.", "symptoms": [], "label_id": 0, "id": "00000662"}
+{"text": "I really want a rusty but I don't want to have any pedals I have to plug into the wall", "symptoms": [], "label_id": 0, "id": "00000663"}
+{"text": "We need to get to more of a [SOA](https://en.wikipedia.org/wiki/Service-oriented_architecture).", "symptoms": [], "label_id": 0, "id": "00000664"}
+{"text": "I am sitting at the dinner table and this legitimately made me laugh out loud.", "symptoms": [], "label_id": 0, "id": "00000665"}
+{"text": "DM had made it clear early on that somatic and verbal components need to be roleplayed, which is fine, but due to the panic I couldnt think of anything funny to say, so I said Deus Ex Dickina!.", "symptoms": [], "label_id": 0, "id": "00000666"}
+{"text": "Who said it and where is evidence of that?", "symptoms": [], "label_id": 0, "id": "00000667"}
+{"text": "Literally whenever you can.", "symptoms": [], "label_id": 0, "id": "00000668"}
+{"text": "My physical therapist started me on resistance band exercises too, it's great!", "symptoms": [], "label_id": 0, "id": "00000669"}
+{"text": "Left and right is something I have been struggling with since kindergarten (where we were supposed to learn it but I never really did)", "symptoms": [], "label_id": 0, "id": "0000066A"}
+{"text": "!FINAL ANSWER IN NEXT HINT!", "symptoms": [], "label_id": 0, "id": "0000066B"}
+{"text": "Pornhub", "symptoms": [], "label_id": 0, "id": "0000066C"}
+{"text": "Some parades are just boring and others are more fun.", "symptoms": [], "label_id": 0, "id": "0000066D"}
+{"text": "He grabs the handle and uses his hand to shut the door.", "symptoms": [], "label_id": 0, "id": "0000066E"}
+{"text": "I spoke to some of the people who played the adventure and its widely agreed that the whole thing was an absolute shambles.", "symptoms": [], "label_id": 0, "id": "0000066F"}
+{"text": "Just bought a pretty sizable fleet off of ebay to get into this(30 small ships 3 large), and I've been looking for storage solutions so this is great!", "symptoms": [], "label_id": 0, "id": "00000670"}
+{"text": "He referred me.", "symptoms": [], "label_id": 0, "id": "00000671"}
+{"text": "Gary said to the group.", "symptoms": [], "label_id": 0, "id": "00000672"}
+{"text": "I would never own one of these guys but I sell them and they are a favorite of mine to sell.", "symptoms": [], "label_id": 0, "id": "00000673"}
+{"text": "Since 2016 I don't feel as safe as I did in the prior two or three years but it's a lot better than it was in 2010. \n\nalso if u know someone thats homopobic (family member in my case), what can you do about it.", "symptoms": [], "label_id": 0, "id": "00000674"}
+{"text": "I really hope this is a joke.", "symptoms": [], "label_id": 0, "id": "00000675"}
+{"text": "We're both super affectionate so we touch each other a lot- always hugging or butt grabbing.", "symptoms": [], "label_id": 0, "id": "00000676"}
+{"text": "Do you have old saves of the session?", "symptoms": [], "label_id": 0, "id": "00000677"}
+{"text": "This is the worst Ive ever seen!", "symptoms": [], "label_id": 0, "id": "00000678"}
+{"text": "Our situation is unique because we aren't monogamous, so I do still receive oral from other partners.", "symptoms": [], "label_id": 0, "id": "00000679"}
+{"text": "As a poly woman, I seek that out when I'm matching with people.", "symptoms": [], "label_id": 0, "id": "0000067A"}
+{"text": "Nice makeup!", "symptoms": [], "label_id": 0, "id": "0000067B"}
+{"text": "Most doctors here are around that age though, no avoiding them (and they have been really good to me in the past)", "symptoms": [], "label_id": 0, "id": "0000067C"}
+{"text": "No real clue.", "symptoms": [], "label_id": 0, "id": "0000067D"}
+{"text": "Now I feel good.", "symptoms": [], "label_id": 0, "id": "0000067E"}
+{"text": "Much.", "symptoms": [], "label_id": 0, "id": "0000067F"}
+{"text": "It's a strange sort of relationship, complicated to explain but it works for us.", "symptoms": [], "label_id": 0, "id": "00000680"}
+{"text": "of course not.", "symptoms": [], "label_id": 0, "id": "00000681"}
+{"text": "This is really helpful and its great to know that my own dad doesnt understand", "symptoms": [], "label_id": 0, "id": "00000682"}
+{"text": "When George Lucas does this, people shit their pants.", "symptoms": [], "label_id": 0, "id": "00000683"}
+{"text": "What a shitshow this sub is becoming.", "symptoms": [], "label_id": 0, "id": "00000684"}
+{"text": "As the UK and USA have become more irreligious the quality of life has declined\n\nWhen the bourgeoisie revolutions happened, atheism and secularism became relevant characteristics of these.", "symptoms": [], "label_id": 0, "id": "00000685"}
+{"text": "she got trapped under a desk with a very easy route out, kept whining until i put a piece of popcorn down out of her reach and she went right out.", "symptoms": [], "label_id": 0, "id": "00000686"}
+{"text": "Incorporate them into the world!", "symptoms": [], "label_id": 0, "id": "00000687"}
+{"text": "Im sorry if this isnt the type of response youre looking for; Im not the best at the point-by-point debate thing people like to do on Reddit.", "symptoms": [], "label_id": 0, "id": "00000688"}
+{"text": "I thought Jess doesn't have an ept slot...\n\nEDIT: R2-D6!", "symptoms": [], "label_id": 0, "id": "00000689"}
+{"text": "In the drop down box there should be an unknown device listed.", "symptoms": [], "label_id": 0, "id": "0000068A"}
+{"text": "Which crime?", "symptoms": [], "label_id": 0, "id": "0000068B"}
+{"text": "Theres this one guy, his recaps only ever involve what his character is doing.", "symptoms": [], "label_id": 0, "id": "0000068C"}
+{"text": "Also people around tried to calm both sides down and de-escalate the fight.", "symptoms": [], "label_id": 0, "id": "0000068D"}
+{"text": "update: updated the my first reply above with more context.", "symptoms": [], "label_id": 0, "id": "0000068E"}
+{"text": "Mine freaks out the same way if I go a little too long between watering.", "symptoms": [], "label_id": 0, "id": "0000068F"}
+{"text": "Especially the leave in!", "symptoms": [], "label_id": 0, "id": "00000690"}
+{"text": "First things first: I dont see no [serious]\n\nSecond thing: Its a meme, which actually originates from a glitch in a civilisation game.", "symptoms": [], "label_id": 0, "id": "00000691"}
+{"text": "No other roles like ours call themselves engineers.", "symptoms": [], "label_id": 0, "id": "00000692"}
+{"text": "Kinda looks like an airline or some sort of European guitar from the 60s.", "symptoms": [], "label_id": 0, "id": "00000693"}
+{"text": "Cool knobs on that one there.", "symptoms": [], "label_id": 0, "id": "00000694"}
+{"text": "As far as I can tell, it basically only exists on the internet for people to rightfully mock.", "symptoms": [], "label_id": 0, "id": "00000695"}
+{"text": "This is a correct sum, yet your answer is negative.", "symptoms": [], "label_id": 0, "id": "00000696"}
+{"text": "These issues are frustrating for us as well.", "symptoms": [], "label_id": 0, "id": "00000697"}
+{"text": "Well be working with moderators to refine it while we work towards a full rollout.", "symptoms": [], "label_id": 0, "id": "00000698"}
+{"text": "This whole experience has been pretty painful.", "symptoms": [], "label_id": 0, "id": "00000699"}
+{"text": "The real question is why OP didnt respond with just go through the door or something like that.", "symptoms": [], "label_id": 0, "id": "0000069A"}
+{"text": "I was raised primarily dutch, but I do know frisian.", "symptoms": [], "label_id": 0, "id": "0000069B"}
+{"text": "Will definitely consider it.", "symptoms": [], "label_id": 0, "id": "0000069C"}
+{"text": "I'm head over heels in love with him and we haven't had any relationship problems because we communicate so well.", "symptoms": [], "label_id": 0, "id": "0000069D"}
+{"text": "You are total genuises", "symptoms": [], "label_id": 0, "id": "0000069E"}
+{"text": "Yeah man, you think I don't know that?", "symptoms": [], "label_id": 0, "id": "0000069F"}
+{"text": "2,040,514", "symptoms": [], "label_id": 0, "id": "000006A0"}
+{"text": "$10 is a good price for what it is.", "symptoms": [], "label_id": 0, "id": "000006A1"}
+{"text": "done", "symptoms": [], "label_id": 0, "id": "000006A2"}
+{"text": "Thanks for the answer", "symptoms": [], "label_id": 0, "id": "000006A3"}
+{"text": "This is a major red flag..", "symptoms": [], "label_id": 0, "id": "000006A4"}
+{"text": "Qi is a brittish tv-series, and they do a section called \"general ignorance\" which are full of these.", "symptoms": [], "label_id": 0, "id": "000006A5"}
+{"text": "My favorite show is Steven Universe and it means A LOT to me.I love to draw and work on a world that I created myself in my free time.", "symptoms": [], "label_id": 0, "id": "000006A6"}
+{"text": "I couldn't sit back and allow someone to be misled like that.", "symptoms": [], "label_id": 0, "id": "000006A7"}
+{"text": "Depends on weighting too.", "symptoms": [], "label_id": 0, "id": "000006A8"}
+{"text": "he fell asleep on my shoulder on a bus and it was really nice\n\nbut as of this wednesday he has a girlfriend.", "symptoms": [], "label_id": 0, "id": "000006A9"}
+{"text": "6.", "symptoms": [], "label_id": 0, "id": "000006AA"}
+{"text": "In Norway they have a brand called Bamse-mums which are comparable to marshmallow bears dipped in chocolate.", "symptoms": [], "label_id": 0, "id": "000006AB"}
+{"text": "I have issues and way too much fun.", "symptoms": [], "label_id": 0, "id": "000006AC"}
+{"text": "Looks like a watch chain to me, but I could definitely be wrong.", "symptoms": [], "label_id": 0, "id": "000006AD"}
+{"text": "I have a feeling it will be ok and Bret Hart in a movie will be worth it.", "symptoms": [], "label_id": 0, "id": "000006AE"}
+{"text": "You can't determine what's a genuine nihilist, so you can't either determine what's not a genuine nihilist.", "symptoms": [], "label_id": 0, "id": "000006AF"}
+{"text": "When he served it up, someone asked him where the skin was.", "symptoms": [], "label_id": 0, "id": "000006B0"}
+{"text": "The information isnt being used on an individual basis, and before it is, well give you a way to clear your history.", "symptoms": [], "label_id": 0, "id": "000006B1"}
+{"text": "But later on the Klingon ship they lapse back into their real language and then are surprised when they find out Riker can speak it.", "symptoms": [], "label_id": 0, "id": "000006B2"}
+{"text": "Meanwhile we see from their behavior that they among some of the most emotional beings on the show- pride, arrogance, sarcasm, curiosity, mistrust, xenophobia, and even a sense of humor.", "symptoms": [], "label_id": 0, "id": "000006B3"}
+{"text": "Literally just a few days ago I was talking to a friend about a girl I knew in a town we went to university in.", "symptoms": [], "label_id": 0, "id": "000006B4"}
+{"text": "E: forgot?", "symptoms": [], "label_id": 0, "id": "000006B5"}
+{"text": "*\n\nSubscribers aren't a factor in a reddit's popularity.", "symptoms": [], "label_id": 0, "id": "000006B6"}
+{"text": "Nipple play does nothing for me either.", "symptoms": [], "label_id": 0, "id": "000006B7"}
+{"text": "Horrible, actually, but I don't think you can win an argument by simply silencing the opposition.", "symptoms": [], "label_id": 0, "id": "000006B8"}
+{"text": "I don't think the idea is that more people should be in her situation, rather that she should be commended for her perserverance and resolve.", "symptoms": [], "label_id": 0, "id": "000006B9"}
+{"text": "I don't seem to be making much progress in the above build- I complete it all the way through about 1 out of 5 times.", "symptoms": [], "label_id": 0, "id": "000006BA"}
+{"text": "(X+3)^2 is the same as (x+3)*(x+3), not the same as x+3*x*3.", "symptoms": [], "label_id": 0, "id": "000006BB"}
+{"text": "If you have Do Not Track enabled, we will not load any third-party analytics.", "symptoms": [], "label_id": 0, "id": "000006BC"}
+{"text": "Ive even flown an airplane before (under supervision).", "symptoms": [], "label_id": 0, "id": "000006BD"}
+{"text": "You mentioning it probably was the reason they fired you.", "symptoms": [], "label_id": 0, "id": "000006BE"}
+{"text": "So glad that this worked out for you, man!", "symptoms": [], "label_id": 0, "id": "000006BF"}
+{"text": "I have a full house of mental hospital patients.", "symptoms": [], "label_id": 0, "id": "000006C0"}
+{"text": "It doesn't look right because it is a thing most people have not seen in real life.", "symptoms": [], "label_id": 0, "id": "000006C1"}
+{"text": "I had a serious crush on someone.", "symptoms": [], "label_id": 0, "id": "000006C2"}
+{"text": "Reporting helps, but the real solution involves investing in more automated tools.", "symptoms": [], "label_id": 0, "id": "000006C3"}
+{"text": "b) A two sided die.", "symptoms": [], "label_id": 0, "id": "000006C4"}
+{"text": "If you look about on eBay or Craigslist for a old gaming laptop like those thiccc ones and they go around $500-600 if you can get a little bit more budget you can pick one up with a i7 cpu navida gpu and around 8-16gb ram", "symptoms": [], "label_id": 0, "id": "000006C5"}
+{"text": "That's why \"anarcho-\"capitalists aren't anarchists, amongst other reasons.", "symptoms": [], "label_id": 0, "id": "000006C6"}
+{"text": "Argument has been going on ever since lol", "symptoms": [], "label_id": 0, "id": "000006C7"}
+{"text": "For men, I usually feel the same about anything being fine so long as it doesn't get in the way.", "symptoms": [], "label_id": 0, "id": "000006C8"}
+{"text": "u/powerlanguage, u/Eabryt just wants to help!", "symptoms": [], "label_id": 0, "id": "000006C9"}
+{"text": "I agree re charm.", "symptoms": [], "label_id": 0, "id": "000006CA"}
+{"text": "It may seem harsh to break up over something like this as this is your first relationship, but this is a pretty big indicator that he knows what your boundaries are and doesn't fully respect them.", "symptoms": [], "label_id": 0, "id": "000006CB"}
+{"text": "In some cases, they've asked to connect with one of us first and to meet the other after some time has passed.", "symptoms": [], "label_id": 0, "id": "000006CC"}
+{"text": "Where do you guys live that this yoga pants are by and large a good thing?", "symptoms": [], "label_id": 0, "id": "000006CD"}
+{"text": "It's been over a week and I still can not find it in their system.", "symptoms": [], "label_id": 0, "id": "000006CE"}
+{"text": "I'm sure luck played a huge role in my situation.", "symptoms": [], "label_id": 0, "id": "000006CF"}
+{"text": "Because they are mono tracks, unless recorded in stereo like a set of oveheads or something.", "symptoms": [], "label_id": 0, "id": "000006D0"}
+{"text": "But then MS usually doesn't come on until 20s/30s).", "symptoms": [], "label_id": 0, "id": "000006D1"}
+{"text": "Im very worried I am one of these.", "symptoms": [], "label_id": 0, "id": "000006D2"}
+{"text": "It was set up to deceive in this instance at least.", "symptoms": [], "label_id": 0, "id": "000006D3"}
+{"text": "How is this suspiciously specific?", "symptoms": [], "label_id": 0, "id": "000006D4"}
+{"text": "petio pra vc escrever direito", "symptoms": [], "label_id": 0, "id": "000006D5"}
+{"text": "don't help, there are medications that can alleviate some pots symptoms.", "symptoms": [], "label_id": 0, "id": "000006D6"}
+{"text": "Our Pyro was the first one to think we were unprepared, we only had a ringer for an engie, the demoman had family problems (nothing wrong with that, but he was the best player) meaning the captain wanted to not play.", "symptoms": [], "label_id": 0, "id": "000006D7"}
+{"text": "Some of us are on platforms that do not support video or audio.", "symptoms": [], "label_id": 0, "id": "000006D8"}
+{"text": "My last message sent: Yo so Caroline doesn't have any weed rn either soooooooooo I don't know what you wanna do today.", "symptoms": [], "label_id": 0, "id": "000006D9"}
+{"text": "4.", "symptoms": [], "label_id": 0, "id": "000006DA"}
+{"text": "Lol \nI use a spray bottle with one part leave in condish and 3 parts water.", "symptoms": [], "label_id": 0, "id": "000006DB"}
+{"text": "The quote isnt about loaded dice, but a girl is complaining that someone uploaded naked photos of her to the internet.", "symptoms": [], "label_id": 0, "id": "000006DC"}
+{"text": "Threw in a couple of random encounters and the threat of being vastly outnumbered in combat and potential capture if the challenge was failed.", "symptoms": [], "label_id": 0, "id": "000006DD"}
+{"text": "No, we'll don't ever share this sort of information directly with advertisers.", "symptoms": [], "label_id": 0, "id": "000006DE"}
+{"text": "Watching John Wick with my teenage boys... theyve somehow never seen it...", "symptoms": [], "label_id": 0, "id": "000006DF"}
+{"text": "hope everything works out for you.", "symptoms": [], "label_id": 0, "id": "000006E0"}
+{"text": "I already admitted that.", "symptoms": [], "label_id": 0, "id": "000006E1"}
+{"text": "[That's Numberwang!", "symptoms": [], "label_id": 0, "id": "000006E2"}
+{"text": "- .. -.", "symptoms": [], "label_id": 0, "id": "000006E3"}
+{"text": "I've been with my current girlfriend for 3 years and my mental illness has wrecked her.", "symptoms": [], "label_id": 0, "id": "000006E4"}
+{"text": "For fitness, physio is excellent.", "symptoms": [], "label_id": 0, "id": "000006E5"}
+{"text": "And refresh days are even shorter!", "symptoms": [], "label_id": 0, "id": "000006E6"}
+{"text": "Karma becomes the only currency in the world.", "symptoms": [], "label_id": 0, "id": "000006E7"}
+{"text": "Chest pain is no joke.", "symptoms": [], "label_id": 0, "id": "000006E8"}
+{"text": "Theyd wear the same outfits in different episodes but they wouldnt always be wearing exactly the same clothes.", "symptoms": [], "label_id": 0, "id": "000006E9"}
+{"text": "The rules exist to provide you with structure and solid expectations during the transition from exclusive to open.", "symptoms": [], "label_id": 0, "id": "000006EA"}
+{"text": "Are there any right now?", "symptoms": [], "label_id": 0, "id": "000006EB"}
+{"text": "Now that my personal experience can be relevant, I've been considering myself a nihilist for slightly more than a year.", "symptoms": [], "label_id": 0, "id": "000006EC"}
+{"text": "A knife", "symptoms": [], "label_id": 0, "id": "000006ED"}
+{"text": "How much would these items be?", "symptoms": [], "label_id": 0, "id": "000006EE"}
+{"text": "You aimed for centre-mass, because you're not an idiot.\"", "symptoms": [], "label_id": 0, "id": "000006EF"}
+{"text": "Great!", "symptoms": [], "label_id": 0, "id": "000006F0"}
+{"text": "*Toujours Pur* Sirius, **Toujours Pur**", "symptoms": [], "label_id": 0, "id": "000006F1"}
+{"text": "Any help?", "symptoms": [], "label_id": 0, "id": "000006F2"}
+{"text": "I used to own a guitar that had 2 hb, 1v, 1t and the middle position was just one coil of each humbucker.", "symptoms": [], "label_id": 0, "id": "000006F3"}
+{"text": "2,040,515\n\nsecond snipe wut", "symptoms": [], "label_id": 0, "id": "000006F4"}
+{"text": "Are vampires a fun addition to the game?", "symptoms": [], "label_id": 0, "id": "000006F5"}
+{"text": "You must swear in good faith that you will never associate with an Revolupun associated subreddit again, or prove that you are working as a mole against /r/the_revolupun.", "symptoms": [], "label_id": 0, "id": "000006F6"}
+{"text": "Dressing?", "symptoms": [], "label_id": 0, "id": "000006F7"}
+{"text": "Anyway... That was a tangent.", "symptoms": [], "label_id": 0, "id": "000006F8"}
+{"text": "One thing thats not about humans!", "symptoms": [], "label_id": 0, "id": "000006F9"}
+{"text": "I sounded like that as a young child, too.", "symptoms": [], "label_id": 0, "id": "000006FA"}
+{"text": "in the same night).", "symptoms": [], "label_id": 0, "id": "000006FB"}
+{"text": "Depends on your definition of \"optimistic nihilism\", nihilists aren't optimists, as they reject both pessimism and optimism, but a nihilist is someone who accepts the meaninglessness of life.", "symptoms": [], "label_id": 0, "id": "000006FC"}
+{"text": "So I have the task to remove some batteries from a portable lamp.", "symptoms": [], "label_id": 0, "id": "000006FD"}
+{"text": "Seems like you need to talk to your parents about the workload a student has nowadays", "symptoms": [], "label_id": 0, "id": "000006FE"}
+{"text": "I squished that in also!", "symptoms": [], "label_id": 0, "id": "000006FF"}
+{"text": "Thanks!", "symptoms": [], "label_id": 0, "id": "00000700"}
+{"text": "Did he touch some kids or something?", "symptoms": [], "label_id": 0, "id": "00000701"}
+{"text": "I also hate flat stomachs.", "symptoms": [], "label_id": 0, "id": "00000702"}
+{"text": "My dad loved me the exact amount equal for 2 parents.", "symptoms": [], "label_id": 0, "id": "00000703"}
+{"text": "If theyre all having fun, then who cares.", "symptoms": [], "label_id": 0, "id": "00000704"}
+{"text": "Also drink water.", "symptoms": [], "label_id": 0, "id": "00000705"}
+{"text": "Any tip is better than no tip.", "symptoms": [], "label_id": 0, "id": "00000706"}
+{"text": "We talk a lot about his sexual encounters and even joke about them.", "symptoms": [], "label_id": 0, "id": "00000707"}
+{"text": "Im talking like 9, 10 PM.", "symptoms": [], "label_id": 0, "id": "00000708"}
+{"text": "I think I may have some information about one of your most wanted...", "symptoms": [], "label_id": 0, "id": "00000709"}
+{"text": "Ive seen this gif before but I dont get the joke", "symptoms": [], "label_id": 0, "id": "0000070A"}
+{"text": "This is a one way road.", "symptoms": [], "label_id": 0, "id": "0000070B"}
+{"text": "I was confused for a minute.", "symptoms": [], "label_id": 0, "id": "0000070C"}
+{"text": "I love you all, in a mostly platonic way.", "symptoms": [], "label_id": 0, "id": "0000070D"}
+{"text": "#hairgoals", "symptoms": [], "label_id": 0, "id": "0000070E"}
+{"text": "Your mom is dead.", "symptoms": [], "label_id": 0, "id": "0000070F"}
+{"text": "Because they mostly deal with people that couldnt understand what they are thinking or couldnt be bothered to care about it.", "symptoms": [], "label_id": 0, "id": "00000710"}
+{"text": "Castlevania 2?", "symptoms": [], "label_id": 0, "id": "00000711"}
+{"text": "h o m e s t u c k", "symptoms": [], "label_id": 0, "id": "00000712"}
+{"text": "Dis amazing", "symptoms": [], "label_id": 0, "id": "00000713"}
+{"text": "We do live in a society", "symptoms": [], "label_id": 0, "id": "00000714"}
+{"text": "Notice they are both valid solutions, did you input them both at the same time?", "symptoms": [], "label_id": 0, "id": "00000715"}
+{"text": "It is asking you the vaules of a variable given an interval of the other variable", "symptoms": [], "label_id": 0, "id": "00000716"}
+{"text": "Just more to keep track of.", "symptoms": [], "label_id": 0, "id": "00000717"}
+{"text": "Then what?", "symptoms": [], "label_id": 0, "id": "00000718"}
+{"text": "Edit-a word", "symptoms": [], "label_id": 0, "id": "00000719"}
+{"text": "I have a small house with the bare necessities filled with erratic sims.", "symptoms": [], "label_id": 0, "id": "0000071A"}
+{"text": "!That comes down to approximately 5,14, which is 5 hours and 8 minutes!", "symptoms": [], "label_id": 0, "id": "0000071B"}
+{"text": "Why does this happen?", "symptoms": [], "label_id": 0, "id": "0000071C"}
+{"text": "I've had to do that as part of an exam before.", "symptoms": [], "label_id": 0, "id": "0000071D"}
+{"text": "Wow I could have written this about my partner, who is coincidentally also ridiculously tall (6'5\" to my 5'2\")\n\n Always happy to hear that other people have equally amazing relationships.", "symptoms": [], "label_id": 0, "id": "0000071E"}
+{"text": "Also, this tool has obviously never worked a real day in his life.", "symptoms": [], "label_id": 0, "id": "0000071F"}
+{"text": "All before leaving the shower.", "symptoms": [], "label_id": 0, "id": "00000720"}
+{"text": "It is used if toxins are released in the air.", "symptoms": [], "label_id": 0, "id": "00000721"}
+{"text": "my friend has one for her gsd/collie mix (border collie is what the breeder said but might be rough collie, we're not sure) and it works great.", "symptoms": [], "label_id": 0, "id": "00000722"}
+{"text": "As I was reading to myself I thought I wasnt seeing it.", "symptoms": [], "label_id": 0, "id": "00000723"}
+{"text": "I think we have an intuitive sense of what this means (e.g.", "symptoms": [], "label_id": 0, "id": "00000724"}
+{"text": "That's why we're so excited to rewrite desktop web.", "symptoms": [], "label_id": 0, "id": "00000725"}
+{"text": "each is about 2 inches long.", "symptoms": [], "label_id": 0, "id": "00000726"}
+{"text": "Plopped for about 10 minutes... then diffused until 80% dry.", "symptoms": [], "label_id": 0, "id": "00000727"}
+{"text": "Twenty one pilots", "symptoms": [], "label_id": 0, "id": "00000728"}
+{"text": "This is just cheating.", "symptoms": [], "label_id": 0, "id": "00000729"}
+{"text": "You don't have to lie and cheat to explore connections and get laid.", "symptoms": [], "label_id": 0, "id": "0000072A"}
+{"text": "It's very nostalgic for me.", "symptoms": [], "label_id": 0, "id": "0000072B"}
+{"text": "Will report that as a bug.", "symptoms": [], "label_id": 0, "id": "0000072C"}
+{"text": "A version of these: \n\nhttps://www.merrell.com/US/en/moab-2-mid-waterproof-wide-width/27934W.html?dwvar_27934W_color=J06058W#cgid=women-footwear-boots start=1\n\nThey hold up super well, keep your ankle supported, and have great grip.. at least on metal, which is what we install.", "symptoms": [], "label_id": 0, "id": "0000072D"}
+{"text": "I am looking for a group that will play with a newbie to D D. I have read the rules thoroughly and am looking for a group to test my skills with.", "symptoms": [], "label_id": 0, "id": "0000072E"}
+{"text": "The distance between any A and the C right above it is two and a half steps- 150 cents- no matter what octave.", "symptoms": [], "label_id": 0, "id": "0000072F"}
+{"text": "There was only about a 2 week window where things were stable enough that we could meet.", "symptoms": [], "label_id": 0, "id": "00000730"}
+{"text": "Are the fans working now", "symptoms": [], "label_id": 0, "id": "00000731"}
+{"text": "I haven't quite gotten over my dear of rejection enough to initiate more frequently, but I'm comfortable asking him if he's okay with me using the vibrator before bed and he never says no.", "symptoms": [], "label_id": 0, "id": "00000732"}
+{"text": "Next time we will get involved sooner to make sure things don't go off the rails.", "symptoms": [], "label_id": 0, "id": "00000733"}
+{"text": "This isn't stereo, is it?", "symptoms": [], "label_id": 0, "id": "00000734"}
+{"text": "\\u0425 \\u0430 \\u0445 \\u0430 \\u0445 \\u0430 \\u002e \\u043d \\u0438 \\u043a \\u043e \\u0433 \\u0434 \\u0430 \\u043d \\u0435 \\u043f \\u043e \\u0439 \\u043c \\u0430 \\u0442 \\u044c \\u043c \\u0435 \\u043d \\u044f \\u043c \\u0435 \\u043d \\u044f \\u043d \\u0435 \\u0442", "symptoms": [], "label_id": 0, "id": "00000735"}
+{"text": "What is this list based on?", "symptoms": [], "label_id": 0, "id": "00000736"}
+{"text": "Thank you!", "symptoms": [], "label_id": 0, "id": "00000737"}
+{"text": "Not sure.", "symptoms": [], "label_id": 0, "id": "00000738"}
+{"text": "3.", "symptoms": [], "label_id": 0, "id": "00000739"}
+{"text": "Look up on you tube Squish to Condish...", "symptoms": [], "label_id": 0, "id": "0000073A"}
+{"text": "Edited to add: this is what privilege looks like.", "symptoms": [], "label_id": 0, "id": "0000073B"}
+{"text": "Its more like herpes; weve given it to someone else but we still have it.", "symptoms": [], "label_id": 0, "id": "0000073C"}
+{"text": "I do not know how to fix this anymore", "symptoms": [], "label_id": 0, "id": "0000073D"}
+{"text": "I did a master to Spotifys specs and it was too quiet compared to other artists.", "symptoms": [], "label_id": 0, "id": "0000073E"}
+{"text": "When my cat is finished zooming around, he flops down on the corner of the carpet under the dinning room table, wraps his body around the table leg, and kangaroo kicks his face with his hind legs.", "symptoms": [], "label_id": 0, "id": "0000073F"}
+{"text": "I just felt so stupid for not knowing why dividing did not work.", "symptoms": [], "label_id": 0, "id": "00000740"}
+{"text": "I can't tell, probably because I can't read the original, but I'm pretty sure this is satire.", "symptoms": [], "label_id": 0, "id": "00000741"}
+{"text": "I so far love all the factions.", "symptoms": [], "label_id": 0, "id": "00000742"}
+{"text": "The back of the ticket and any website has not been helpful.", "symptoms": [], "label_id": 0, "id": "00000743"}
+{"text": "I'm no supportive of china, and I know it's not socialist in any way - but fascist?", "symptoms": [], "label_id": 0, "id": "00000744"}
+{"text": "Hello.", "symptoms": [], "label_id": 0, "id": "00000745"}
+{"text": "GeNeRaTiOn ZoDiAc", "symptoms": [], "label_id": 0, "id": "00000746"}
+{"text": "For the most part, yes.", "symptoms": [], "label_id": 0, "id": "00000747"}
+{"text": "https://discord.gg/Z6s7ndk", "symptoms": [], "label_id": 0, "id": "00000748"}
+{"text": "It was also shot with the same cameras, lighting, film stock, and processing.", "symptoms": [], "label_id": 0, "id": "00000749"}
+{"text": "acknowledged.", "symptoms": [], "label_id": 0, "id": "0000074A"}
+{"text": "As someone else said, that's a more misanthropic's belief than a nihilist's.", "symptoms": [], "label_id": 0, "id": "0000074B"}
+{"text": "Thanks.", "symptoms": [], "label_id": 0, "id": "0000074C"}
+{"text": "I only have a refrigerator and a microwave.", "symptoms": [], "label_id": 0, "id": "0000074D"}
+{"text": "I personally like all his stuff best on harpsichord or organ but it's somewhat difficult to hunt that stuff down.", "symptoms": [], "label_id": 0, "id": "0000074E"}
+{"text": "Curly Girl... its a book by Lorraine Massey... basically the Bible for curly hair... or google curly hair method and watch the videos!", "symptoms": [], "label_id": 0, "id": "0000074F"}
+{"text": "There was a ghost whose would hurt my family if I said his name.", "symptoms": [], "label_id": 0, "id": "00000750"}
+{"text": "Then, in the moment, you can ask her to change positions, or back off of her and pull her on top of you.", "symptoms": [], "label_id": 0, "id": "00000751"}
+{"text": "A good idea might might be to have a conversation with her about what both of your intentions are.", "symptoms": [], "label_id": 0, "id": "00000752"}
+{"text": "No pencils or manuscript.", "symptoms": [], "label_id": 0, "id": "00000753"}
+{"text": "Today- the only thing I am going to do is not drink.", "symptoms": [], "label_id": 0, "id": "00000754"}
+{"text": "I cant wait to see a year from now!", "symptoms": [], "label_id": 0, "id": "00000755"}
+{"text": "You would be rewarding your in-laws bigoted views and telling your brother that his marriage is less valid than yours by default.", "symptoms": [], "label_id": 0, "id": "00000756"}
+{"text": "We dont grow zucchinis on my farm... so I cant be sure, but it could be bad pollination or a disease.", "symptoms": [], "label_id": 0, "id": "00000757"}
+{"text": "Do you really want these things?", "symptoms": [], "label_id": 0, "id": "00000758"}
+{"text": "That rule is fine for hammers but not for stuff that plugs into the wall or blades.", "symptoms": [], "label_id": 0, "id": "00000759"}
+{"text": "I generally don't mark shitposting as red.", "symptoms": [], "label_id": 0, "id": "0000075A"}
+{"text": "But how do you deal with the idea your parents will reject your claim and say its a phase?", "symptoms": [], "label_id": 0, "id": "0000075B"}
+{"text": "Feel free to join!", "symptoms": [], "label_id": 0, "id": "0000075C"}
+{"text": "is this sub specifically for teens or is it just for anyone?", "symptoms": [], "label_id": 0, "id": "0000075D"}
+{"text": "It was inspiring to witness [organic takeovers](https://www.reddit.com/r/blog/comments/7j8fkt/an_analysis_of_net_neutrality_activism_on_reddit/) of the front page \\(twice\\), read touching [stories](https://www.reddit.com/r/blog/comments/6mtgtp/we_need_your_voice_as_we_continue_the_fight_for/) about how net neutrality matters in users everyday lives, see bills about net neutrality [discussed on the front page](https://www.reddit.com/r/technology/comments/7j6kn4/congress_has_set_out_a_bill_to_stop_the_fcc/) \\(with over 100,000 upvotes and cross-posts to over 100 communities\\), and watch redditors exercise their voices as citizens in the [hundreds of thousands of calls](https://thenextweb.com/insider/2017/11/22/reddit-net-neutrality-fcc-protest/) they drove to Congress.", "symptoms": [], "label_id": 0, "id": "0000075E"}
+{"text": "You can say that about literally anything.", "symptoms": [], "label_id": 0, "id": "0000075F"}
+{"text": "It's made a large crack down the back that id like to stop.", "symptoms": [], "label_id": 0, "id": "00000760"}
+{"text": "I don't know how this is related to the topic and I don't either understand what you're trying to say here.", "symptoms": [], "label_id": 0, "id": "00000761"}
+{"text": "When we parted ways, we didn't even kiss.", "symptoms": [], "label_id": 0, "id": "00000762"}
+{"text": "Many years ago one of my friends in college here in the UK had a few of us round his house while we were ditching classes.", "symptoms": [], "label_id": 0, "id": "00000763"}
+{"text": "As a person with curly hair, I can appreciate a randomness to it, but if I was going to be on a magazine cover I would want to look like i was on a magazine cover.", "symptoms": [], "label_id": 0, "id": "00000764"}
+{"text": "Fatigue is lowest in the morning, brain fog is least while laying down.", "symptoms": [], "label_id": 0, "id": "00000765"}
+{"text": "Well at my school we had like 1h30 once a year about sex ed...", "symptoms": [], "label_id": 0, "id": "00000766"}
+{"text": "Reality is:\n\n1.", "symptoms": [], "label_id": 0, "id": "00000767"}
+{"text": "If this is something you want to try to be okay with, you both need to sit down and do research on setting rules and boundaries in nonmonogamous relationships.", "symptoms": [], "label_id": 0, "id": "00000768"}
+{"text": "Clearly a troll question.", "symptoms": [], "label_id": 0, "id": "00000769"}
+{"text": "My speculation is Mueller is filing federal charges against people who can also be charged with state crimes.", "symptoms": [], "label_id": 0, "id": "0000076A"}
+{"text": "My bpd is screaming in my head.", "symptoms": [], "label_id": 0, "id": "0000076B"}
+{"text": "That demand goes completely against the rules and boundaries that the relationship was built on and that their partner consented to.", "symptoms": [], "label_id": 0, "id": "0000076C"}
+{"text": "Someone tell me who this is", "symptoms": [], "label_id": 0, "id": "0000076D"}
+{"text": "Health, Happiness, Prosperity, War TIME!", "symptoms": [], "label_id": 0, "id": "0000076E"}
+{"text": "Damn I better start practicing that Chaconne.", "symptoms": [], "label_id": 0, "id": "0000076F"}
+{"text": "What's the deal with that?", "symptoms": [], "label_id": 0, "id": "00000770"}
+{"text": "You seem to be the only one who has a problem with it.", "symptoms": [], "label_id": 0, "id": "00000771"}
+{"text": "That sweet sweet 20 points of Karma?", "symptoms": [], "label_id": 0, "id": "00000772"}
+{"text": "Dont get me wrong, I love some mids, but tones that are more mids than not are hard to make work.", "symptoms": [], "label_id": 0, "id": "00000773"}
+{"text": "I tried for over 2 years myself.", "symptoms": [], "label_id": 0, "id": "00000774"}
+{"text": "Or, find an amp sim or something like that.", "symptoms": [], "label_id": 0, "id": "00000775"}
+{"text": "Or it's taking into account situations where people are driving under the speed limit but there is still a pace of traffic.", "symptoms": [], "label_id": 0, "id": "00000776"}
+{"text": "So happy to have my curls back!", "symptoms": [], "label_id": 0, "id": "00000777"}
+{"text": "R/miniladdd", "symptoms": [], "label_id": 0, "id": "00000778"}
+{"text": "the park is one block away from our house and that street leads there.", "symptoms": [], "label_id": 0, "id": "00000779"}
+{"text": "I've been super curious about \"queer.\"", "symptoms": [], "label_id": 0, "id": "0000077A"}
+{"text": "Finding the spot down there to cut with the kick or bass makes the stem suddenly have all the low end you were missing.", "symptoms": [], "label_id": 0, "id": "0000077B"}
+{"text": "Wow that looks really manoeuvrable...", "symptoms": [], "label_id": 0, "id": "0000077C"}
+{"text": "However anatomy in ancient humans is barely comparable to us, so it would be a hard comparison.", "symptoms": [], "label_id": 0, "id": "0000077D"}
+{"text": "I then got yelled on for getting hurt because I should have been wearing gloves (although we only got 1 pair per partner and my partner took them, and they had no more.", "symptoms": [], "label_id": 0, "id": "0000077E"}
+{"text": "I'm not OP but for me, it's that I didn't grow up in an area with many openly gay people.", "symptoms": [], "label_id": 0, "id": "0000077F"}
+{"text": "There is no other place, I checked.", "symptoms": [], "label_id": 0, "id": "00000780"}
+{"text": "This is absolutely adorable.", "symptoms": [], "label_id": 0, "id": "00000781"}
+{"text": "Would definitely not have stuck my face against it if a kid was slapping the pins back down on the other side", "symptoms": [], "label_id": 0, "id": "00000782"}
+{"text": "www.amazon.ca/Noctua-NH-U9S-Premium-Cooler-NF-A9/dp/B00TBHYYFK/ref=mp_s_a_1_2?ie=UTF8 qid=1548227517 sr=8-2 pi=AC_SX236_SY340_FMwebp_QL65 keywords=lga+1151+cpu+cooler dpPl=1 dpID=41QNWa1r4mL ref=plSrch\n\n\nThis might work find for u it a bit pricey but Ik someone who runs this cooler on a over clocked i7 at max load np and very cool temps (I don't know the temps but he said there very good) I don't recommend a water cooler as it's a pain in the ass as does not do that well\n\n\nEdit grammar it's like 11 at night running on about 4 hours sleep", "symptoms": [], "label_id": 0, "id": "00000783"}
+{"text": "I've gotten in more fights than I'd like over how to spell and/or pronounce my name.", "symptoms": [], "label_id": 0, "id": "00000784"}
+{"text": "So, while the algo is the same, the content very well might be aging differently from what you've been used to (we haven't measured it yet).", "symptoms": [], "label_id": 0, "id": "00000785"}
+{"text": "Their second job is to enforce the [Content Policy](https://www.reddit.com/help/contentpolicy).", "symptoms": [], "label_id": 0, "id": "00000786"}
+{"text": "Long shift at work, Uncomfortable +2.", "symptoms": [], "label_id": 0, "id": "00000787"}
+{"text": "We're also treading carefully.", "symptoms": [], "label_id": 0, "id": "00000788"}
+{"text": "Anything for Spy/action, cthulhu mythos, superhero, star trek, or really anything.", "symptoms": [], "label_id": 0, "id": "00000789"}
+{"text": "Overall: Very Uncomfortable", "symptoms": [], "label_id": 0, "id": "0000078A"}
+{"text": "The biggest mistake Digg made was they couldn't undo the change, or didn't want to, or just didn't.", "symptoms": [], "label_id": 0, "id": "0000078B"}
+{"text": "Dude, I feel ya.", "symptoms": [], "label_id": 0, "id": "0000078C"}
+{"text": "I love this label more than any other.", "symptoms": [], "label_id": 0, "id": "0000078D"}
+{"text": "Super excited for our magic bands to come in the mail.", "symptoms": [], "label_id": 0, "id": "0000078E"}
+{"text": "Unlike you, work for me doesn't consist of screwing around on Reddit all day.", "symptoms": [], "label_id": 0, "id": "0000078F"}
+{"text": "My cat LOVES belly rubs.", "symptoms": [], "label_id": 0, "id": "00000790"}
+{"text": "Homeopathy is free here", "symptoms": [], "label_id": 0, "id": "00000791"}
+{"text": "*Kyo'an*\n\n**Tye'algend tikyo'otokoln'li inkin kyo'ezem'tri.", "symptoms": [], "label_id": 0, "id": "00000792"}
+{"text": "Our goal is to provide information about the number and types of requests for user account information and removal of content that we receive, and how often we are legally required to respond.", "symptoms": [], "label_id": 0, "id": "00000793"}
+{"text": "Right, we only see what's given to us.", "symptoms": [], "label_id": 0, "id": "00000794"}
+{"text": "This does this in text input boxes and when you try and right click on highlighted text elsewhere.", "symptoms": [], "label_id": 0, "id": "00000795"}
+{"text": "try re seating the ram", "symptoms": [], "label_id": 0, "id": "00000796"}
+{"text": "But semantics aren't funny.", "symptoms": [], "label_id": 0, "id": "00000797"}
+{"text": "Part of being poly is open communication, honesty, and transparency.", "symptoms": [], "label_id": 0, "id": "00000798"}
+{"text": "A smaller problem, but still a problem.", "symptoms": [], "label_id": 0, "id": "00000799"}
+{"text": "A straight-up, \"you are banned because of X\" is the first thing we need.", "symptoms": [], "label_id": 0, "id": "0000079A"}
+{"text": "Its the debut episode though.", "symptoms": [], "label_id": 0, "id": "0000079B"}
+{"text": "where are these all coming from?", "symptoms": [], "label_id": 0, "id": "0000079C"}
+{"text": "Okay, thank you for informing me.", "symptoms": [], "label_id": 0, "id": "0000079D"}
+{"text": "I cant wait for my bookends!", "symptoms": [], "label_id": 0, "id": "0000079E"}
+{"text": "Well good luck to you guys!", "symptoms": [], "label_id": 0, "id": "0000079F"}
+{"text": "When voltages get really high, they tend to arc through the air, so he wouldve been unlikely to be able to fully grab the wire before the initial spark", "symptoms": [], "label_id": 0, "id": "000007A0"}
+{"text": "...what?", "symptoms": [], "label_id": 0, "id": "000007A1"}
+{"text": "Loving it.", "symptoms": [], "label_id": 0, "id": "000007A2"}
+{"text": "She keeps her room locked and she's always home.", "symptoms": [], "label_id": 0, "id": "000007A3"}
+{"text": "Thats all that matters.", "symptoms": [], "label_id": 0, "id": "000007A4"}
+{"text": "It doesn't promise perfection or a paradise, just a better system and more egalitarian.", "symptoms": [], "label_id": 0, "id": "000007A5"}
+{"text": "It's not worth overlooking the bad to keep the good.", "symptoms": [], "label_id": 0, "id": "000007A6"}
+{"text": "BU ended up being cheaper for me with scholarships than anywhere else so i can't really transfer unfortunately :/", "symptoms": [], "label_id": 0, "id": "000007A7"}
+{"text": "National socialism isn't fascism, and fascism isn't national socialism.", "symptoms": [], "label_id": 0, "id": "000007A8"}
+{"text": "), and they've heard you loud and clear.", "symptoms": [], "label_id": 0, "id": "000007A9"}
+{"text": "I moved a lot growing up and I often forget my address and postal code.", "symptoms": [], "label_id": 0, "id": "000007AA"}
+{"text": "That makes them winners.", "symptoms": [], "label_id": 0, "id": "000007AB"}
+{"text": "2,038,741", "symptoms": [], "label_id": 0, "id": "000007AC"}
+{"text": "It can, but it does not have to", "symptoms": [], "label_id": 0, "id": "000007AD"}
+{"text": "I know thats what my boyfriend and I do.", "symptoms": [], "label_id": 0, "id": "000007AE"}
+{"text": "When theirs go up, ours go down?", "symptoms": [], "label_id": 0, "id": "000007AF"}
+{"text": "But I know I dont like it.", "symptoms": [], "label_id": 0, "id": "000007B0"}
+{"text": "Great combo there and it looks very pretty.", "symptoms": [], "label_id": 0, "id": "000007B1"}
+{"text": "I would have saved this for the Sober Saturday thread, but I have been kinda freaking out at work today.", "symptoms": [], "label_id": 0, "id": "000007B2"}
+{"text": "It's a speed limit not a speed mandate.", "symptoms": [], "label_id": 0, "id": "000007B3"}
+{"text": "i know you said most, but im just thinking about how i know three separate people who got thrown in jail in three separate states for having a literally joint butt in their car.", "symptoms": [], "label_id": 0, "id": "000007B4"}
+{"text": "No cure for it though, just fighting symptoms", "symptoms": [], "label_id": 0, "id": "000007B5"}
+{"text": "Do you think anarchists oppose hierarchies like family?", "symptoms": [], "label_id": 0, "id": "000007B6"}
+{"text": "Pretty good food", "symptoms": [], "label_id": 0, "id": "000007B7"}
+{"text": "Turns out he'd never broken up with her and she found out when I changed my relationship status and he didnt untag himself fast enough.", "symptoms": [], "label_id": 0, "id": "000007B8"}
+{"text": "As well as spinal problems, sausage dogs are prone to death after sex.", "symptoms": [], "label_id": 0, "id": "000007B9"}
+{"text": "It takes way longer than showering but because it causes so much less pain, it is less exhausting to me", "symptoms": [], "label_id": 0, "id": "000007BA"}
+{"text": "Yeah maybe.", "symptoms": [], "label_id": 0, "id": "000007BB"}
+{"text": "Wow!", "symptoms": [], "label_id": 0, "id": "000007BC"}
+{"text": "We dont have anything newer than 1980 on the farm!", "symptoms": [], "label_id": 0, "id": "000007BD"}
+{"text": "We collect information about how all visitors browse the site to make reddit better.", "symptoms": [], "label_id": 0, "id": "000007BE"}
+{"text": "They are all on the same team, the net is to their right", "symptoms": [], "label_id": 0, "id": "000007BF"}
+{"text": "My quilter does not and I find it makes these outputs rather unusable.", "symptoms": [], "label_id": 0, "id": "000007C0"}
+{"text": "do tragus piercing get in the way of using headphones?", "symptoms": [], "label_id": 0, "id": "000007C1"}
+{"text": "New frontpage alogrithm is a major initiative of ours right now.", "symptoms": [], "label_id": 0, "id": "000007C2"}
+{"text": "I felt like I was crazy, like I was always doing something wrong or like I was unattractive.", "symptoms": [], "label_id": 0, "id": "000007C3"}
+{"text": "Im going to use the basic system as a guide and set it up in a way that I think will work for me.", "symptoms": [], "label_id": 0, "id": "000007C4"}
+{"text": "I once forgot to eat for 2 days straight, I now use alarms that remind me to eat.", "symptoms": [], "label_id": 0, "id": "000007C5"}
+{"text": "Easily", "symptoms": [], "label_id": 0, "id": "000007C6"}
+{"text": "I would suggest just smoking lightly and checking how you feel every few minutes.", "symptoms": [], "label_id": 0, "id": "000007C7"}
+{"text": "If your healthcare premiums or costs have gone down you are in the extreme minority in this country.", "symptoms": [], "label_id": 0, "id": "000007C8"}
+{"text": "She was totally into me, wasn't she?\"", "symptoms": [], "label_id": 0, "id": "000007C9"}
+{"text": "Only thing that ever comes up is slightly high cholesterol.", "symptoms": [], "label_id": 0, "id": "000007CA"}
+{"text": "Just throwing some thoughts out there\n\nMaybe differentiate between the open areas?", "symptoms": [], "label_id": 0, "id": "000007CB"}
+{"text": "I was once talking to my mum (who was out driving alone) and then she put away her phone, forgetting to hang up.", "symptoms": [], "label_id": 0, "id": "000007CC"}
+{"text": "I tried so many different things and it persisted.", "symptoms": [], "label_id": 0, "id": "000007CD"}
+{"text": "I've been questioning this a lot lately.", "symptoms": [], "label_id": 0, "id": "000007CE"}
+{"text": "I got a black eye from a friend wii tennis-ing my eye.", "symptoms": [], "label_id": 0, "id": "000007CF"}
+{"text": "The vertex form is f(x)=n(x-h)^(2)+k where (h, k) is the vertex.", "symptoms": [], "label_id": 0, "id": "000007D0"}
+{"text": "Second, it's a reasonable request.", "symptoms": [], "label_id": 0, "id": "000007D1"}
+{"text": "Homing missiles on the Inquisitor are a bit unnecessary as you already have a pretty strong attack from  range 2-3.", "symptoms": [], "label_id": 0, "id": "000007D2"}
+{"text": "Instead of swipe to collapse, there is a little button in the lower right to skip to the next thread.", "symptoms": [], "label_id": 0, "id": "000007D3"}
+{"text": "Nikon 320O iso: 100,  1/500, f/4.5, 26mm", "symptoms": [], "label_id": 0, "id": "000007D4"}
+{"text": "Ultimately, feeling those things without strings attached for the first time helped me cope and recognize that I had been beaten down emotionally for a long time.", "symptoms": [], "label_id": 0, "id": "000007D5"}
+{"text": "Just watch some you tube videos stalk some curly girls on Instagram and then do this thing!!", "symptoms": [], "label_id": 0, "id": "000007D6"}
+{"text": "When something gets banned the mods often attempt to recreate the same communities, which we try and stay on top of, so it's an ongoing process today.", "symptoms": [], "label_id": 0, "id": "000007D7"}
+{"text": "http://imgur.com/tuNZkfx", "symptoms": [], "label_id": 0, "id": "000007D8"}
+{"text": "Alternatively, you also know 3 points.", "symptoms": [], "label_id": 0, "id": "000007D9"}
+{"text": "Come 900 however, the reminder hits and the event is back at 930 all of a sudden.", "symptoms": [], "label_id": 0, "id": "000007DA"}
+{"text": "Thats what Im doing!", "symptoms": [], "label_id": 0, "id": "000007DB"}
+{"text": "if you were in school *and you could comprehend what was happening* on 9/11.", "symptoms": [], "label_id": 0, "id": "000007DC"}
+{"text": "He covers me when we eat out pretty often because he knows I'm trying to save money.", "symptoms": [], "label_id": 0, "id": "000007DD"}
+{"text": "These are good points.", "symptoms": [], "label_id": 0, "id": "000007DE"}
+{"text": "Is this the same night of his win, or is it a superstars taping later that week?", "symptoms": [], "label_id": 0, "id": "000007DF"}
+{"text": "Oh yeah, I know, some of them dual-wield scimitars!", "symptoms": [], "label_id": 0, "id": "000007E0"}
+{"text": "Second!", "symptoms": [], "label_id": 0, "id": "000007E1"}
+{"text": "not Y E T", "symptoms": [], "label_id": 0, "id": "000007E2"}
+{"text": "First take out all the powers, then make one fraction out of the numerator/denominator.", "symptoms": [], "label_id": 0, "id": "000007E3"}
+{"text": "I think it's a combination of largely white poor people not realizing or admitting they're poor and left wing (or what's perceived to be left wing) politics being associated with upper class college kids.", "symptoms": [], "label_id": 0, "id": "000007E4"}
+{"text": "But when we consider Einsteins laws of relativity, we realize that from their perspective theyre right side up, which means to them (and only them) WE are the ones being upside down.", "symptoms": [], "label_id": 0, "id": "000007E5"}
+{"text": "Huh, you're the one constantly taking the conversation to another different topic, not me.", "symptoms": [], "label_id": 0, "id": "000007E6"}
+{"text": "Cat will sit in front of cage, rabbit sits the same way.", "symptoms": [], "label_id": 0, "id": "000007E7"}
+{"text": "You must be referring to Andy.", "symptoms": [], "label_id": 0, "id": "000007E8"}
+{"text": "So think about that before you buy a $150 flight case.", "symptoms": [], "label_id": 0, "id": "000007E9"}
+{"text": "More than 50% of the uploads are to us now.", "symptoms": [], "label_id": 0, "id": "000007EA"}
+{"text": "Our PR team is always lecturing me to be a little less Joe Biden.", "symptoms": [], "label_id": 0, "id": "000007EB"}
+{"text": "I... uhhh... dont know?", "symptoms": [], "label_id": 0, "id": "000007EC"}
+{"text": "I just like the bright blue of her eyes... :)", "symptoms": [], "label_id": 0, "id": "000007ED"}
+{"text": "https://discord.gg/Z6s7ndk", "symptoms": [], "label_id": 0, "id": "000007EE"}
+{"text": "Use turn signals, headlights at night (I forget sometimes), dont lock your keys in your car or keep the lights on.", "symptoms": [], "label_id": 0, "id": "000007EF"}
+{"text": "I got a new job to get away from that coworker.", "symptoms": [], "label_id": 0, "id": "000007F0"}
+{"text": "No balls", "symptoms": [], "label_id": 0, "id": "000007F1"}
+{"text": "I don't think that's very fair roleplaying.", "symptoms": [], "label_id": 0, "id": "000007F2"}
+{"text": "Thanks for the answer", "symptoms": [], "label_id": 0, "id": "000007F3"}
+{"text": "Yeah, need them n-3 meats/eggs/fish.", "symptoms": [], "label_id": 0, "id": "000007F4"}
+{"text": "Both our [iPhone](https://itunes.apple.com/us/app/reddit-the-official-app/id1064216828?mt=8) and [Android](https://play.google.com/store/apps/details?id=com.reddit.frontpage hl=en) apps have had [multiple releases](https://www.reddit.com/r/redditmobile), and were proud at how well they are progressing.", "symptoms": [], "label_id": 0, "id": "000007F5"}
+{"text": "What really ruins the surprise is when this kind of shit happens.", "symptoms": [], "label_id": 0, "id": "000007F6"}
+{"text": "It's so heavy at first, but as time passes without that anxiety being triggered, you'll have a clearer picture of how this person mistreated you.", "symptoms": [], "label_id": 0, "id": "000007F7"}
+{"text": "Were you able to comprehend what was happening on 9/11?", "symptoms": [], "label_id": 0, "id": "000007F8"}
+{"text": "if i was in toronto, id take this in a heartbeat.", "symptoms": [], "label_id": 0, "id": "000007F9"}
+{"text": "It's been over a week and I still can not find it in their system.", "symptoms": [], "label_id": 0, "id": "000007FA"}
+{"text": "I then got yelled on for getting hurt because I should have been wearing gloves (although we only got 1 pair per partner and my partner took them, and they had no more.", "symptoms": [], "label_id": 0, "id": "000007FB"}
+{"text": "Is this part of a question where you have to calculate the intercepts between this line and a parabola maybe?", "symptoms": [], "label_id": 0, "id": "000007FC"}
+{"text": "That its not my fault.", "symptoms": [], "label_id": 0, "id": "000007FD"}
+{"text": "I can hear people talk, and I just cannot process what they say.", "symptoms": [], "label_id": 0, "id": "000007FE"}
+{"text": "Can you figure out the rest from there?", "symptoms": [], "label_id": 0, "id": "000007FF"}
+{"text": "Somehow, he decided I was in the wrong because I said \"fuck\" too many times and that calling him a homophobe was taking things too far.", "symptoms": [], "label_id": 0, "id": "00000800"}
+{"text": "Choosing not to drink is never a bad idea!", "symptoms": [], "label_id": 0, "id": "00000801"}
+{"text": "It's not that Italians and Ashkenazi Jews started getting super pale but that people collectively decided Italians and Ashkenazi Jews meet the standards of whiteness.", "symptoms": [], "label_id": 0, "id": "00000802"}
+{"text": "joke's on you transgender people aren't allowed in the military", "symptoms": [], "label_id": 0, "id": "00000803"}
+{"text": "I always wanted to have an electronic drum kit designed by a drummer.", "symptoms": [], "label_id": 0, "id": "00000804"}
+{"text": "I'm gonna guess the first one is 1971 and the last one is 2009.", "symptoms": [], "label_id": 0, "id": "00000805"}
+{"text": "This isn't stereo, is it?", "symptoms": [], "label_id": 0, "id": "00000806"}
+{"text": "Lol \nI use a spray bottle with one part leave in condish and 3 parts water.", "symptoms": [], "label_id": 0, "id": "00000807"}
+{"text": "Im good to go now if you are?", "symptoms": [], "label_id": 0, "id": "00000808"}
+{"text": "Handstand forward roll is a relatively easy B skill and can easily be connected to a cartwheel, handstand or walkover", "symptoms": [], "label_id": 0, "id": "00000809"}
+{"text": "What can I do?", "symptoms": [], "label_id": 0, "id": "0000080A"}
+{"text": "He eats hay and feed (those brown little sticks), but internet recommends 100g of veggies a day.", "symptoms": [], "label_id": 0, "id": "0000080B"}
+{"text": "Who will send bureaucrats?", "symptoms": [], "label_id": 0, "id": "0000080C"}
+{"text": "While many of these changes were mainly centered on the economy, all of these new anarchist movements or ideologies wanted the same, the abolition of hierarchies.", "symptoms": [], "label_id": 0, "id": "0000080D"}
+{"text": "Is this why I still get carded??", "symptoms": [], "label_id": 0, "id": "0000080E"}
+{"text": "It might be one of those misattributed things like \"You miss 100% of the shots you don't take\" -Albert Einstein", "symptoms": [], "label_id": 0, "id": "0000080F"}
+{"text": "You can't determine what's a genuine nihilist, so you can't either determine what's not a genuine nihilist.", "symptoms": [], "label_id": 0, "id": "00000810"}
+{"text": "You should talk to your friend about how you feel, but recognize that there's a good chance that nothing will come of it.", "symptoms": [], "label_id": 0, "id": "00000811"}
+{"text": "I wish they would issue real soundtracks like the original trilogy, not this for sale at the counter of a barns and noble jewel case 55 minutes bullshit.", "symptoms": [], "label_id": 0, "id": "00000812"}
+{"text": "Now ask how often people change their sheets.", "symptoms": [], "label_id": 0, "id": "00000813"}
+{"text": "\"Dude, I got the paper!\"", "symptoms": [], "label_id": 0, "id": "00000814"}
+{"text": "Instead of referring to distances in metres, they would use legs.", "symptoms": [], "label_id": 0, "id": "00000815"}
+{"text": "Wow!", "symptoms": [], "label_id": 0, "id": "00000816"}
+{"text": "I was traded here from /r/motorcitykitties just a while ago too.", "symptoms": [], "label_id": 0, "id": "00000817"}
+{"text": "*Points at it with a stick.", "symptoms": [], "label_id": 0, "id": "00000818"}
+{"text": "It's the only way that works, that's why.", "symptoms": [], "label_id": 0, "id": "00000819"}
+{"text": "[dan le sac vs Scroobius Pip - You Will See Me](https://youtu.be/j0gNWUMl8t0)", "symptoms": [], "label_id": 0, "id": "0000081A"}
+{"text": "It really depends on the context.", "symptoms": [], "label_id": 0, "id": "0000081B"}
+{"text": "The worst part is it becomes so ingrained and is such a universal experience for women, that when it DOESNT happen a lot of women feel embarrassed/ashamed/distressed too.", "symptoms": [], "label_id": 0, "id": "0000081C"}
+{"text": "I promised myself to bujo for one whole month before buying any more pens.", "symptoms": [], "label_id": 0, "id": "0000081D"}
+{"text": "But how do you deal with the idea your parents will reject your claim and say its a phase?", "symptoms": [], "label_id": 0, "id": "0000081E"}
+{"text": "81 Afghanistan", "symptoms": [], "label_id": 0, "id": "0000081F"}
+{"text": "People keep telling me that I have to make friends and get a group, but I don't feel like I need people in my life.", "symptoms": [], "label_id": 0, "id": "00000820"}
+{"text": "But humidity and your wash day products makes a lot of difference also.", "symptoms": [], "label_id": 0, "id": "00000821"}
+{"text": "Musicians of some skill will do this unknowingly a lot of the time, and truly great masters can decide just how they are going to tune each pitch.", "symptoms": [], "label_id": 0, "id": "00000822"}
+{"text": "It actually goes in full cycles of 90 minutes, but you only arrive in deep sleep about 30 minutes after falling asleep", "symptoms": [], "label_id": 0, "id": "00000823"}
+{"text": "Plus it's bound like a book and is not in a shitty plastic CD case.", "symptoms": [], "label_id": 0, "id": "00000824"}
+{"text": "Get your shit together.\"", "symptoms": [], "label_id": 0, "id": "00000825"}
+{"text": "This is a major red flag..", "symptoms": [], "label_id": 0, "id": "00000826"}
+{"text": "However, the people making this music are heavily influenced by traditions that use tuning systems and modes outside equal tempered, diatonic western music.", "symptoms": [], "label_id": 0, "id": "00000827"}
+{"text": "The real question is why OP didnt respond with just go through the door or something like that.", "symptoms": [], "label_id": 0, "id": "00000828"}
+{"text": "We understand moving to OAuth2 can take time, so we are giving developers until March 17th to make this change.", "symptoms": [], "label_id": 0, "id": "00000829"}
+{"text": "Our changes are community agnostic.", "symptoms": [], "label_id": 0, "id": "0000082A"}
+{"text": "!x^3 -3x^2 +2x=0!", "symptoms": [], "label_id": 0, "id": "0000082B"}
+{"text": "An example would be following someone from subreddit to subreddit repeatedly and saying youre an idiot when they arent engaging you or instigating anything.", "symptoms": [], "label_id": 0, "id": "0000082C"}
+{"text": "What did he even grab?", "symptoms": [], "label_id": 0, "id": "0000082D"}
+{"text": "It's only been a couple weeks since my return, but we've got a lot going on.", "symptoms": [], "label_id": 0, "id": "0000082E"}
+{"text": "My vote is also for internal ribbon cable.", "symptoms": [], "label_id": 0, "id": "0000082F"}
+{"text": "You don't understand sexism, then.", "symptoms": [], "label_id": 0, "id": "00000830"}
+{"text": "Link?", "symptoms": [], "label_id": 0, "id": "00000831"}
+{"text": "The different party's themes are Sports games (including racing), \"Combat\" games (by which I assume they mean both fighting and general action games), Classic games, Fantasy games, Rock band/music (probably have this one covered), and \"Mario Party.\"", "symptoms": [], "label_id": 0, "id": "00000832"}
+{"text": "its just how the meal swipes convert into dining points.", "symptoms": [], "label_id": 0, "id": "00000833"}
+{"text": "It was not intentional.", "symptoms": [], "label_id": 0, "id": "00000834"}
+{"text": "I agree, and disagree at the same time.", "symptoms": [], "label_id": 0, "id": "00000835"}
+{"text": "There was only about a 2 week window where things were stable enough that we could meet.", "symptoms": [], "label_id": 0, "id": "00000836"}
+{"text": "What exactly are the identifying factors according to this book, and how are they not racist?", "symptoms": [], "label_id": 0, "id": "00000837"}
+{"text": "I'm planning on ringing out both, but I'm also open to the idea of a program that sends frequencies and detects what sort of levels graphics should be set at to avoid feedback.", "symptoms": [], "label_id": 0, "id": "00000838"}
+{"text": "Pretty close!!", "symptoms": [], "label_id": 0, "id": "00000839"}
+{"text": "Your bills should be split so that you work an equal amount of hours to pay them, meaning he should pay 3.5x what you do.", "symptoms": [], "label_id": 0, "id": "0000083A"}
+{"text": "New mod mail is built on this stack as well.", "symptoms": [], "label_id": 0, "id": "0000083B"}
+{"text": "Unfortunately there is no genetic testing for the diseases that seem to run in the family, at least not yet.", "symptoms": [], "label_id": 0, "id": "0000083C"}
+{"text": "ocasionally yes, but i don't fantasize anything while doing it", "symptoms": [], "label_id": 0, "id": "0000083D"}
+{"text": "it's a dog bowl but with some shapes inside so the dog can't just stick its face in and eat the whole thing in two seconds.", "symptoms": [], "label_id": 0, "id": "0000083E"}
+{"text": "What do you think?", "symptoms": [], "label_id": 0, "id": "0000083F"}
+{"text": "So, pretty often, I'll take the vibrator to bed and use it while he holds me and kisses me.", "symptoms": [], "label_id": 0, "id": "00000840"}
+{"text": "when will you guys learn i don't let in robins", "symptoms": [], "label_id": 0, "id": "00000841"}
+{"text": "Theyd made me promise beforehand not to go easy on them and not to fudge anything.", "symptoms": [], "label_id": 0, "id": "00000842"}
+{"text": "If the card is dead but the drive might be good I forgot the name of the drive there but on many gaming or custom built computer  that will have it's own slot on the mother board for the drive not needing that card I just rec taking it to a repair shop if they charge you a arm and a leg don't pay it might cost a bit to to get it off I never had this problem or heard of this happening but this is what I think the best way of fixing it is", "symptoms": [], "label_id": 0, "id": "00000843"}
+{"text": "Thank you for sharing your knowledge on medication though!", "symptoms": [], "label_id": 0, "id": "00000844"}
+{"text": "You misspelled ranger", "symptoms": [], "label_id": 0, "id": "00000845"}
+{"text": "wat", "symptoms": [], "label_id": 0, "id": "00000846"}
+{"text": "Do you have old saves of the session?", "symptoms": [], "label_id": 0, "id": "00000847"}
+{"text": "He has the perfect combination of qualities we want in a CTO: [He has impressive technical chops](http://www.infoq.com/presentations/Pinterest); experience growing a team through many phases (taking Pinterest from 2 to 300 engineers); very thoughtful opinions on company culture (but dont ask him about them unless youve got some time); and a long history on Reddit (he may replace his brother [Zach](https://www.reddit.com/u/mrweiner) as the most significant Weiner).", "symptoms": [], "label_id": 0, "id": "00000848"}
+{"text": "Why is it that when women sleep with a ton of different men, people say they get looser, but if a woman sleeps with the same man more times than she's ever slept with someone else, no one says she gets looser?", "symptoms": [], "label_id": 0, "id": "00000849"}
+{"text": "I dont have any contact with my family.", "symptoms": [], "label_id": 0, "id": "0000084A"}
+{"text": "Thank you for your answer!", "symptoms": [], "label_id": 0, "id": "0000084B"}
+{"text": "Roll a d10 and whoever is closest to 10?", "symptoms": [], "label_id": 0, "id": "0000084C"}
+{"text": "Definitely sticking to the products I know work for some time to come!", "symptoms": [], "label_id": 0, "id": "0000084D"}
+{"text": "the dysphoria part absolutely sucks but like... this is the first time i've actually had friends irl and i don't think i'd give up not being the weird kid who doesn't fit in with anyone to be cis... i love my friends\nbasically being trans itself kinda sucks but i'd be a different person if i was cis and i don't want that", "symptoms": [], "label_id": 0, "id": "0000084E"}
+{"text": "I always do.", "symptoms": [], "label_id": 0, "id": "0000084F"}
+{"text": "Carried a skateboard literally everywhere even though I could pretty much only roll around on it.", "symptoms": [], "label_id": 0, "id": "00000850"}
+{"text": "Dude is there a Culvers?", "symptoms": [], "label_id": 0, "id": "00000851"}
+{"text": "- .. -.", "symptoms": [], "label_id": 0, "id": "00000852"}
+{"text": "Oh no, but wait, does it reverse the shrinking as well?", "symptoms": [], "label_id": 0, "id": "00000853"}
+{"text": "More free index card flags!", "symptoms": [], "label_id": 0, "id": "00000854"}
+{"text": "If that's true, you can tell me what (I think) Paul Heyman is thinking on the far left side.", "symptoms": [], "label_id": 0, "id": "00000855"}
+{"text": "Is the official one great quality or are there better options out there both for looks and grip?", "symptoms": [], "label_id": 0, "id": "00000856"}
+{"text": "Yes, no one was saying this shit twenty, even thirty years ago.", "symptoms": [], "label_id": 0, "id": "00000857"}
+{"text": "Look up on you tube Squish to Condish...", "symptoms": [], "label_id": 0, "id": "00000858"}
+{"text": "I'm hoping it'll get better and better the more we see each other", "symptoms": [], "label_id": 0, "id": "00000859"}
+{"text": "Lebowski!", "symptoms": [], "label_id": 0, "id": "0000085A"}
+{"text": "But they LOVE Israel.", "symptoms": [], "label_id": 0, "id": "0000085B"}
+{"text": "We had to tweak this slightly with the rise in\npopularity of the [nsfw](http://www.reddit.com/r/nsfw) reddit and put some reddits behind an \"are\nyou over 18?\"", "symptoms": [], "label_id": 0, "id": "0000085C"}
+{"text": "You don't have to lie and cheat to explore connections and get laid.", "symptoms": [], "label_id": 0, "id": "0000085D"}
+{"text": "I have a feeling it will be ok and Bret Hart in a movie will be worth it.", "symptoms": [], "label_id": 0, "id": "0000085E"}
+{"text": "/noen nako kalal o lakon ka deo asenal o laken alo le akol./\n\n\"People fear taking a new step and uttering a new word the most.\"", "symptoms": [], "label_id": 0, "id": "0000085F"}
+{"text": "The Turkish government is criticised by any media who's able to have a little bit of empathy, and we do know about the Middle East, because Kurds are friends and they have been interviewed multiple times.", "symptoms": [], "label_id": 0, "id": "00000860"}
+{"text": "A 6 month old should have 200ml of milk three to four times a day, with some water on the side!", "symptoms": [], "label_id": 0, "id": "00000861"}
+{"text": "The supermajority's popular support is for the revolution, not for anything else.", "symptoms": [], "label_id": 0, "id": "00000862"}
+{"text": "This is a totally reasonable compromise when one partner wants way more pizza than the other.", "symptoms": [], "label_id": 0, "id": "00000863"}
+{"text": "Everything is recorded and judged.", "symptoms": [], "label_id": 0, "id": "00000864"}
+{"text": "What platform do you plan to have it on?", "symptoms": [], "label_id": 0, "id": "00000865"}
+{"text": "I'm 4'11.", "symptoms": [], "label_id": 0, "id": "00000866"}
+{"text": "Sugary and fatty maybe.", "symptoms": [], "label_id": 0, "id": "00000867"}
+{"text": "Dont take shit from a man, theres someone out there who wont make fun of you.", "symptoms": [], "label_id": 0, "id": "00000868"}
+{"text": "Holy shit I wasn't expecting the sex to be so fucking good.", "symptoms": [], "label_id": 0, "id": "00000869"}
+{"text": "What is this list based on?", "symptoms": [], "label_id": 0, "id": "0000086A"}
+{"text": "This is a pretty innocuous med.", "symptoms": [], "label_id": 0, "id": "0000086B"}
+{"text": "Thank you for your explanation!", "symptoms": [], "label_id": 0, "id": "0000086C"}
+{"text": "Thats the most amazing thing about this place is that its all just people who feel each others pain.", "symptoms": [], "label_id": 0, "id": "0000086D"}
+{"text": "I have read a summary but I want something a little more than that", "symptoms": [], "label_id": 0, "id": "0000086E"}
+{"text": "Also, it will rarely *stay* like this- these are modeling shots after all.", "symptoms": [], "label_id": 0, "id": "0000086F"}
+{"text": "Will report that as a bug.", "symptoms": [], "label_id": 0, "id": "00000870"}
+{"text": "3) No comment.", "symptoms": [], "label_id": 0, "id": "00000871"}
+{"text": "It dumbfounded me how Jack was always one step ahead of the game.", "symptoms": [], "label_id": 0, "id": "00000872"}
+{"text": "I was told the Abilify could take the edge of the extreme anger and aggression I feel.", "symptoms": [], "label_id": 0, "id": "00000873"}
+{"text": "Hell probably go for a walk now!", "symptoms": [], "label_id": 0, "id": "00000874"}
+{"text": "the fact that i have to move back to boston in less than a week to do my sophomore year of college.", "symptoms": [], "label_id": 0, "id": "00000875"}
+{"text": "\"First, how shatter-proof will the glass be?", "symptoms": [], "label_id": 0, "id": "00000876"}
+{"text": "lol i was wearing a jean jacket today", "symptoms": [], "label_id": 0, "id": "00000877"}
+{"text": "Right.", "symptoms": [], "label_id": 0, "id": "00000878"}
+{"text": "But which voice is true and which one isnt, probably doesnt really matter unless theyre both telling you different things.", "symptoms": [], "label_id": 0, "id": "00000879"}
+{"text": "More stoic than devastated.", "symptoms": [], "label_id": 0, "id": "0000087A"}
+{"text": "I sounded like that as a young child, too.", "symptoms": [], "label_id": 0, "id": "0000087B"}
+{"text": "Could be having a satire stroke.", "symptoms": [], "label_id": 0, "id": "0000087C"}
+{"text": "Shell Shenanigans: (F4A1-0000-036A-9C36)[https://supermariomakerbookmark.nintendo.net/courses/F4A1-0000-036A-9C36]\n\nSMW theme, expert difficulty.", "symptoms": [], "label_id": 0, "id": "0000087D"}
+{"text": "Please do this.", "symptoms": [], "label_id": 0, "id": "0000087E"}
+{"text": "Way to go!", "symptoms": [], "label_id": 0, "id": "0000087F"}
+{"text": "Well now I need to know!", "symptoms": [], "label_id": 0, "id": "00000880"}
+{"text": "Winner of the series gets to choose the other person's flair.", "symptoms": [], "label_id": 0, "id": "00000881"}
+{"text": "It's not a woman's job to teach men how to be decent human beings.", "symptoms": [], "label_id": 0, "id": "00000882"}
+{"text": "Attention was sneezing or coughing.", "symptoms": [], "label_id": 0, "id": "00000883"}
+{"text": "Back it up just a little bit... did he do it?", "symptoms": [], "label_id": 0, "id": "00000884"}
+{"text": "Cause once you read Ender, then you love Ender,  and you never want to stop reading about him.)", "symptoms": [], "label_id": 0, "id": "00000885"}
+{"text": "Oh I also let townies in and starve them in their own little rooms.", "symptoms": [], "label_id": 0, "id": "00000886"}
+{"text": "Probably would come out around the same price as this thing AND he would come up with some funny sunn o)) pun to name it and custom paint it.", "symptoms": [], "label_id": 0, "id": "00000887"}
+{"text": "All that \"audition\" video told us was this series is going to have the same uninspired, cookie-cutter, hollywood action movie tripe that is everywhere and in everything (and especially every trailer) for the past decade or so.", "symptoms": [], "label_id": 0, "id": "00000888"}
+{"text": "It sucks how far behind the lack of support can put you, but you're not alone.", "symptoms": [], "label_id": 0, "id": "00000889"}
+{"text": "That did the trick.", "symptoms": [], "label_id": 0, "id": "0000088A"}
+{"text": "Now you have your answer.", "symptoms": [], "label_id": 0, "id": "0000088B"}
+{"text": "Only thing I am is a special needs nobody", "symptoms": [], "label_id": 0, "id": "0000088C"}
+{"text": "Vin Diesel lookin like Vin Regular Unleaded May Contain Up To 10% Ethanol.", "symptoms": [], "label_id": 0, "id": "0000088D"}
+{"text": "I would love to see an episode of DS9 set in Deadwood a la \"Far Beyond the Stars\" and a Star Trek setting of a Deadwood episode.", "symptoms": [], "label_id": 0, "id": "0000088E"}
+{"text": "Thanks for sharing!", "symptoms": [], "label_id": 0, "id": "0000088F"}
+{"text": "This is a myth, which btw is mentioned in op's source", "symptoms": [], "label_id": 0, "id": "00000890"}
+{"text": "I could eat...", "symptoms": [], "label_id": 0, "id": "00000891"}
+{"text": "Identify gaps in your knowledge\n4. Review and simplify\n\nIts essentially the ELI5 concept, really.", "symptoms": [], "label_id": 0, "id": "00000892"}
+{"text": "Unfortunately not.", "symptoms": [], "label_id": 0, "id": "00000893"}
+{"text": "I'm sad to say that although we invested quite a bit, my favorite feature [didn't work out](https://www.reddit.com/r/ModSupport/comments/42o57u/modmailtoemail_beta_closing/).", "symptoms": [], "label_id": 0, "id": "00000894"}
+{"text": "If I do find something, I will be sure to inform you.", "symptoms": [], "label_id": 0, "id": "00000895"}
+{"text": "McCoy vocalizes his contempt for this paradox on more than one occasion.", "symptoms": [], "label_id": 0, "id": "00000896"}
+{"text": "Oh, an increase of 3 dB doubles the volume?", "symptoms": [], "label_id": 0, "id": "00000897"}
+{"text": "aquaphonr lip care- not the regular aquaphor, but the special little lip one.", "symptoms": [], "label_id": 0, "id": "00000898"}
+{"text": "Yeah, the CNT-FAI revolution was a largely failed strategy.", "symptoms": [], "label_id": 0, "id": "00000899"}
+{"text": "I've seen it quite recently.", "symptoms": [], "label_id": 0, "id": "0000089A"}
+{"text": "Are there any right now?", "symptoms": [], "label_id": 0, "id": "0000089B"}
+{"text": "The fact that Obi Wan turns a blind eye to Anakin forming attachments is an interesting development in this context.", "symptoms": [], "label_id": 0, "id": "0000089C"}
+{"text": "It would be so beautiful.", "symptoms": [], "label_id": 0, "id": "0000089D"}
+{"text": "Some of us are on platforms that do not support video or audio.", "symptoms": [], "label_id": 0, "id": "0000089E"}
+{"text": "Another reference, because I like references.", "symptoms": [], "label_id": 0, "id": "0000089F"}
+{"text": "Seems pretty silly Lucasfilm doesn't have rights to the music that's in its own films.", "symptoms": [], "label_id": 0, "id": "000008A0"}
+{"text": "You've all been worthy opponents.\"", "symptoms": [], "label_id": 0, "id": "000008A1"}
+{"text": "Real stuff here, this could work.", "symptoms": [], "label_id": 0, "id": "000008A2"}
+{"text": "1947\n\nThis version seems to be the basis for a majority of the recordings (on Spotify at least)\n\n1967\n\nThe final \"definitive\" version of Stravinsky's autograph.", "symptoms": [], "label_id": 0, "id": "000008A3"}
+{"text": "The daughter was filled with angst and got turned into a vampire.", "symptoms": [], "label_id": 0, "id": "000008A4"}
+{"text": "I just felt so stupid for not knowing why dividing did not work.", "symptoms": [], "label_id": 0, "id": "000008A5"}
+{"text": "Don't we all :-) but for real maybe they just thought it was crap.", "symptoms": [], "label_id": 0, "id": "000008A6"}
+{"text": "This frustrated me to no end.", "symptoms": [], "label_id": 0, "id": "000008A7"}
+{"text": "The Thought Meme Theory (unproven): The theory that memes can have humor that requires thought which means it will stay at its peak for a long time, as it takes time and effort to understand and create it.", "symptoms": [], "label_id": 0, "id": "000008A8"}
+{"text": "Also, this tool has obviously never worked a real day in his life.", "symptoms": [], "label_id": 0, "id": "000008A9"}
+{"text": "I guess he should so we can offset the morass of moral repugnance the rest are.", "symptoms": [], "label_id": 0, "id": "000008AA"}
+{"text": "And dont judge.", "symptoms": [], "label_id": 0, "id": "000008AB"}
+{"text": "And you know us INFJ do not expose our vulnerabilities to just anyone.", "symptoms": [], "label_id": 0, "id": "000008AC"}
+{"text": "That is a hard thing to find in a big gym.", "symptoms": [], "label_id": 0, "id": "000008AD"}
+{"text": "update: updated the my first reply above with more context.", "symptoms": [], "label_id": 0, "id": "000008AE"}
+{"text": "she got trapped under a desk with a very easy route out, kept whining until i put a piece of popcorn down out of her reach and she went right out.", "symptoms": [], "label_id": 0, "id": "000008AF"}
+{"text": "done", "symptoms": [], "label_id": 0, "id": "000008B0"}
+{"text": "I say the chickens should form their own group.", "symptoms": [], "label_id": 0, "id": "000008B1"}
+{"text": "I know the gazebo story but I wouldnt have picked up on that as a reference.", "symptoms": [], "label_id": 0, "id": "000008B2"}
+{"text": "PS - Cookies will behave strangely.", "symptoms": [], "label_id": 0, "id": "000008B3"}
+{"text": "The words or sounds are simply a conduit for the magic and it doesnt actually matter whats said unless specifically mentioned In the spell description (or in the case of somatic, what gestures are used).", "symptoms": [], "label_id": 0, "id": "000008B4"}
+{"text": "Those of us with hair don't have those.", "symptoms": [], "label_id": 0, "id": "000008B5"}
+{"text": "Mastresses really says more about this whole thing than I ever could.", "symptoms": [], "label_id": 0, "id": "000008B6"}
+{"text": "So good.", "symptoms": [], "label_id": 0, "id": "000008B7"}
+{"text": "This is a correct sum, yet your answer is negative.", "symptoms": [], "label_id": 0, "id": "000008B8"}
+{"text": "A through E were certain pen clicks.", "symptoms": [], "label_id": 0, "id": "000008B9"}
+{"text": "the internet because it my only place where i go to not be alone and it keeps me off my thoughts its the only thing  know.", "symptoms": [], "label_id": 0, "id": "000008BA"}
+{"text": "https://imgur.com/gallery/Y2n9pCK\n\nFill in the 2 given points, find the solutions, sketch and give the final answer.", "symptoms": [], "label_id": 0, "id": "000008BB"}
+{"text": "So I have a test this coming Thursday in which I will have to write an essay with a certain structure (intro, 2 arguments pro, 1 argument con plus refutation and outro).", "symptoms": [], "label_id": 0, "id": "000008BC"}
+{"text": "bork bork.", "symptoms": [], "label_id": 0, "id": "000008BD"}
+{"text": "Carried a skateboard literally everywhere even though I could pretty much only roll around on it.", "symptoms": [], "label_id": 0, "id": "000008BE"}
+{"text": "You were to young to remember this.", "symptoms": [], "label_id": 0, "id": "000008BF"}
+{"text": "I actively read anarchist subs and I find no communist symbolism on them, except for a few times that someone decides to mix it with the anarchist symbolism, but almost everyone ends up telling them to not use that symbolism because it represents authoritarianism more than a proletarian cause.", "symptoms": [], "label_id": 0, "id": "000008C0"}
+{"text": "Im good to go now if you are?", "symptoms": [], "label_id": 0, "id": "000008C1"}
+{"text": "Both", "symptoms": [], "label_id": 0, "id": "000008C2"}
+{"text": "*Kyo'an*\n\n**Tye'algend tikyo'otokoln'li inkin kyo'ezem'tri.", "symptoms": [], "label_id": 0, "id": "000008C3"}
+{"text": "Am I the only one that wants an Obi Wan movie and an Anakin TV show?", "symptoms": [], "label_id": 0, "id": "000008C4"}
+{"text": "When I talked to financial aid, they made it sound like you couldn't get a loan that would be available to you in time to pay it.", "symptoms": [], "label_id": 0, "id": "000008C5"}
+{"text": "If someone punches you in the face, do you owe them a lesson in why punching people is wrong?", "symptoms": [], "label_id": 0, "id": "000008C6"}
+{"text": "Hello.", "symptoms": [], "label_id": 0, "id": "000008C7"}
+{"text": "oak, birch, spruce, and acacia", "symptoms": [], "label_id": 0, "id": "000008C8"}
+{"text": "It's nice that companies feel they can dedicate entire lines of product which are rainbow-themed just to be sold in June but I also feel like it can erase queer history by making it just about pretty displays and fun colours.", "symptoms": [], "label_id": 0, "id": "000008C9"}
+{"text": "Probably the opposite of what you're looking for, but I'm in a long term committed poly relationship with someone I have a strong emotional connection with and who I hope to be a life partner.", "symptoms": [], "label_id": 0, "id": "000008CA"}
+{"text": "In a panicked moment, I cast Hideous Laughter.", "symptoms": [], "label_id": 0, "id": "000008CB"}
+{"text": "My partner and I had our first threesome together!", "symptoms": [], "label_id": 0, "id": "000008CC"}
+{"text": "UPDATE: I'll try and rephrase a point that I didn't get across before.", "symptoms": [], "label_id": 0, "id": "000008CD"}
+{"text": "In Canada, visible minorities are people who aren't white or Indigenous.", "symptoms": [], "label_id": 0, "id": "000008CE"}
+{"text": "I'm planning on ringing out both, but I'm also open to the idea of a program that sends frequencies and detects what sort of levels graphics should be set at to avoid feedback.", "symptoms": [], "label_id": 0, "id": "000008CF"}
+{"text": "Being 14ish I realised I could portmanteu inferno with nova (infernova) and that was the coolest shit ever.", "symptoms": [], "label_id": 0, "id": "000008D0"}
+{"text": "Many of you are aware of my attempt to [troll the trolls](https://www.reddit.com/r/HighQualityGifs/comments/5eo8rq/the_donald_gets_infiltrated_by_reddits_ceo/?st=IVWNCVHU sh=a9c7a036) last week.", "symptoms": [], "label_id": 0, "id": "000008D1"}
+{"text": "It's just a matter of time / engineers.", "symptoms": [], "label_id": 0, "id": "000008D2"}
+{"text": "/u/trollabot subject6073", "symptoms": [], "label_id": 0, "id": "000008D3"}
+{"text": "Semen.", "symptoms": [], "label_id": 0, "id": "000008D4"}
+{"text": "Right?", "symptoms": [], "label_id": 0, "id": "000008D5"}
+{"text": "A couple of times, my players tried to coax me into doing this by forcing two NPCs to interact, I imagine because they thought it would be funny watching me try to keep track of the whole thing while having a conversation with myself.", "symptoms": [], "label_id": 0, "id": "000008D6"}
+{"text": "Hair victory!", "symptoms": [], "label_id": 0, "id": "000008D7"}
+{"text": "These types of content are prohibited [1]:\n\n * Spam\n * Anything illegal (i.e.", "symptoms": [], "label_id": 0, "id": "000008D8"}
+{"text": "its just how the meal swipes convert into dining points.", "symptoms": [], "label_id": 0, "id": "000008D9"}
+{"text": "Can you be my new best friend!!!!!", "symptoms": [], "label_id": 0, "id": "000008DA"}
+{"text": "I'm sure luck played a huge role in my situation.", "symptoms": [], "label_id": 0, "id": "000008DB"}
+{"text": "u/powerlanguage, u/Eabryt just wants to help!", "symptoms": [], "label_id": 0, "id": "000008DC"}
+{"text": "Isn't he dead by el camino?", "symptoms": [], "label_id": 0, "id": "000008DD"}
+{"text": "Thats what Im doing!", "symptoms": [], "label_id": 0, "id": "000008DE"}
+{"text": "Cursed iHop 2020", "symptoms": [], "label_id": 0, "id": "000008DF"}
+{"text": "Or plant in hay bales like we do on our farm!", "symptoms": [], "label_id": 0, "id": "000008E0"}
+{"text": "!FINAL ANSWER IN NEXT HINT!", "symptoms": [], "label_id": 0, "id": "000008E1"}
+{"text": "Its beautiful!", "symptoms": [], "label_id": 0, "id": "000008E2"}
+{"text": "Oh gosh.", "symptoms": [], "label_id": 0, "id": "000008E3"}
+{"text": "A nice pink glass buttplug on the TV stand.", "symptoms": [], "label_id": 0, "id": "000008E4"}
+{"text": "A family is a justified hierarchy, a boss-worker hierarchy is unjustified, because it can't be justified - it's involuntary and abusive.", "symptoms": [], "label_id": 0, "id": "000008E5"}
+{"text": "I've never three marked a tank, but the first I two marked was my 13 90 (whilst it still was T8), and I was hella surprised, and proud too.", "symptoms": [], "label_id": 0, "id": "000008E6"}
+{"text": "In my experience from the couple side of things, we've tried really hard to accommodate potential partners.", "symptoms": [], "label_id": 0, "id": "000008E7"}
+{"text": "These issues are frustrating for us as well.", "symptoms": [], "label_id": 0, "id": "000008E8"}
+{"text": "Then in the new era, Nine had such a non-descript outfit (actually claimed to have been a purposeful design choice).", "symptoms": [], "label_id": 0, "id": "000008E9"}
+{"text": "Sounds really communist.", "symptoms": [], "label_id": 0, "id": "000008EA"}
+{"text": "I was absolutely terrified of being kicked out.", "symptoms": [], "label_id": 0, "id": "000008EB"}
+{"text": "Which cartoon teaches kids the best lessons?", "symptoms": [], "label_id": 0, "id": "000008EC"}
+{"text": "That's why we're so excited to rewrite desktop web.", "symptoms": [], "label_id": 0, "id": "000008ED"}
+{"text": "I'm curious", "symptoms": [], "label_id": 0, "id": "000008EE"}
+{"text": "Bands trying to emulate this often result in some horrible mixes.", "symptoms": [], "label_id": 0, "id": "000008EF"}
+{"text": "After a user posted a link to a leaked Twenty One Pilots song from the Suicide Squad soundtrack, Atlantic petitioned a NY court to order us to turn over all information related to the user and any users with the same IP address.", "symptoms": [], "label_id": 0, "id": "000008F0"}
+{"text": "In Norway they have a brand called Bamse-mums which are comparable to marshmallow bears dipped in chocolate.", "symptoms": [], "label_id": 0, "id": "000008F1"}
+{"text": "3) No comment.", "symptoms": [], "label_id": 0, "id": "000008F2"}
+{"text": "On the way back there was a family waiting in the corridor next to the stairs, checking their watches and grumbling to themselves.", "symptoms": [], "label_id": 0, "id": "000008F3"}
+{"text": "But I approve.", "symptoms": [], "label_id": 0, "id": "000008F4"}
+{"text": "PTL or juke both work well instead.", "symptoms": [], "label_id": 0, "id": "000008F5"}
+{"text": "got dethroned as the male Youtuber who does makeup and now people are searching for a less controversial replacement.", "symptoms": [], "label_id": 0, "id": "000008F6"}
+{"text": "I have a feeling that 15 gas might not be the best build for a newb.", "symptoms": [], "label_id": 0, "id": "000008F7"}
+{"text": "Right above that one is  [\"an expert at programming and solving problems with a computer\"](http://www.merriam-webster.com/dictionary/hacker)", "symptoms": [], "label_id": 0, "id": "000008F8"}
+{"text": "The whole thing was pretty unclear and the finaid department didn't help me a lot.", "symptoms": [], "label_id": 0, "id": "000008F9"}
+{"text": "I know that it can't be -4 because of the denominator, but why can't x be 0?", "symptoms": [], "label_id": 0, "id": "000008FA"}
+{"text": "Fatigue feels deeper, so to say", "symptoms": [], "label_id": 0, "id": "000008FB"}
+{"text": "not Y E T", "symptoms": [], "label_id": 0, "id": "000008FC"}
+{"text": "Get a better power supply it could be overheating  run it for a about a hour if the psu fan is on full blast that your problem", "symptoms": [], "label_id": 0, "id": "000008FD"}
+{"text": "So basically Netherlands and Biles lol", "symptoms": [], "label_id": 0, "id": "000008FE"}
+{"text": "I stay at my partner's place frequently and we don't do the sheets changing thing, primarily because nothing dirty happens in bed.", "symptoms": [], "label_id": 0, "id": "000008FF"}
+{"text": "they used to put out bread for the birds, daisy's been there before, the owners of the house know her so i'm not too worried.", "symptoms": [], "label_id": 0, "id": "00000900"}
+{"text": "so she gets... speceal gifts... and i do nt...?", "symptoms": [], "label_id": 0, "id": "00000901"}
+{"text": "Youre right... looks amazing!", "symptoms": [], "label_id": 0, "id": "00000902"}
+{"text": "I knew someone pulled it open again, had to rewatch to see who.", "symptoms": [], "label_id": 0, "id": "00000903"}
+{"text": "Man is it Mahler season or what?", "symptoms": [], "label_id": 0, "id": "00000904"}
+{"text": "But I know I dont like it.", "symptoms": [], "label_id": 0, "id": "00000905"}
+{"text": "She disappointed me every time.", "symptoms": [], "label_id": 0, "id": "00000906"}
+{"text": "2,017,662", "symptoms": [], "label_id": 0, "id": "00000907"}
+{"text": "Thank you for your judgement", "symptoms": [], "label_id": 0, "id": "00000908"}
+{"text": "Getting a real tilt table test to find out how severe it actually is soon though.", "symptoms": [], "label_id": 0, "id": "00000909"}
+{"text": "Theyve never been into a fight without full HP and full spell slots.", "symptoms": [], "label_id": 0, "id": "0000090A"}
+{"text": "A 6 month old should have 200ml of milk three to four times a day, with some water on the side!", "symptoms": [], "label_id": 0, "id": "0000090B"}
+{"text": "Id say just trust you artist, they know best.", "symptoms": [], "label_id": 0, "id": "0000090C"}
+{"text": "Im an INFJ married to an INTP.", "symptoms": [], "label_id": 0, "id": "0000090D"}
+{"text": "Here is what I recommend-\n\nGo ahead and drink as much coffee or whatever as you want.", "symptoms": [], "label_id": 0, "id": "0000090E"}
+{"text": "You stole my post!", "symptoms": [], "label_id": 0, "id": "0000090F"}
+{"text": "I loved 3k.", "symptoms": [], "label_id": 0, "id": "00000910"}
+{"text": "There's [video](https://www.youtube.com/watch?v=l8U0IaMsRf4) of him boasting of it, whether he actually assaulted people or not is not contained in that headline.", "symptoms": [], "label_id": 0, "id": "00000911"}
+{"text": "If pitch shifted a recordig in C major up a whole step would it still have the same innate \"pure, innocent joy?\"", "symptoms": [], "label_id": 0, "id": "00000912"}
+{"text": "The battle is worth it, keep fighting!", "symptoms": [], "label_id": 0, "id": "00000913"}
+{"text": "Ive even flown an airplane before (under supervision).", "symptoms": [], "label_id": 0, "id": "00000914"}
+{"text": "Fought rush hour traffic at his insistence to get to a place to have a fully comprehensive Session Zero.", "symptoms": [], "label_id": 0, "id": "00000915"}
+{"text": "Oh, thats precious!", "symptoms": [], "label_id": 0, "id": "00000916"}
+{"text": "/noen nako kalal o lakon ka deo asenal o laken alo le akol./\n\n\"People fear taking a new step and uttering a new word the most.\"", "symptoms": [], "label_id": 0, "id": "00000917"}
+{"text": "But my current partners are both soooooooo fantastic in every way so my methods definitely worked for me haha.", "symptoms": [], "label_id": 0, "id": "00000918"}
+{"text": "That was my whole point.", "symptoms": [], "label_id": 0, "id": "00000919"}
+{"text": "Wording them clearly is not.", "symptoms": [], "label_id": 0, "id": "0000091A"}
+{"text": "I think it depends on how you identify and what experiences you had.", "symptoms": [], "label_id": 0, "id": "0000091B"}
+{"text": "Sorry if this is a repost but I thought about it the other day.", "symptoms": [], "label_id": 0, "id": "0000091C"}
+{"text": "I personally think she has someone in mind already, which is a HUGE no-no in newly opening relationships.", "symptoms": [], "label_id": 0, "id": "0000091D"}
+{"text": "Im heartbroken.", "symptoms": [], "label_id": 0, "id": "0000091E"}
+{"text": "Casual and relaxed.", "symptoms": [], "label_id": 0, "id": "0000091F"}
+{"text": "But humidity and your wash day products makes a lot of difference also.", "symptoms": [], "label_id": 0, "id": "00000920"}
+{"text": "The equations of the line are given in the form of y=ax+b", "symptoms": [], "label_id": 0, "id": "00000921"}
+{"text": "He referred me.", "symptoms": [], "label_id": 0, "id": "00000922"}
+{"text": "X-wing would work pretty well these days too.", "symptoms": [], "label_id": 0, "id": "00000923"}
+{"text": "He has cheek pockets", "symptoms": [], "label_id": 0, "id": "00000924"}
+{"text": "I love it!", "symptoms": ["Loss_of_Pleasure"], "label_id": 100000000000000000, "id": "00000925"}
+{"text": "L", "symptoms": [], "label_id": 0, "id": "00000926"}
+{"text": "(The good kind!!)", "symptoms": [], "label_id": 0, "id": "00000927"}
+{"text": "Sorry for being this hostile, but if you're seriously saying this your brain cells might be kind of dead.", "symptoms": [], "label_id": 0, "id": "00000928"}
+{"text": "He's 2 years old and runs around a lot so he's often kicking himself in the face.", "symptoms": [], "label_id": 0, "id": "00000929"}
+{"text": "No, I need someone to share my excitement with!!", "symptoms": [], "label_id": 0, "id": "0000092A"}
+{"text": "All the more reason, right?", "symptoms": [], "label_id": 0, "id": "0000092B"}
+{"text": "Some militaries, out desperation, resort to nuclear weapons.", "symptoms": [], "label_id": 0, "id": "0000092C"}
+{"text": "Anything for Spy/action, cthulhu mythos, superhero, star trek, or really anything.", "symptoms": [], "label_id": 0, "id": "0000092D"}
+{"text": "May the floodgates open.", "symptoms": [], "label_id": 0, "id": "0000092E"}
+{"text": "I have to set timers so that I'll work for a set amount of time before sitting down and resting.", "symptoms": [], "label_id": 0, "id": "0000092F"}
+{"text": "the fact that i have to move back to boston in less than a week to do my sophomore year of college.", "symptoms": [], "label_id": 0, "id": "00000930"}
+{"text": "Big nope from me.", "symptoms": [], "label_id": 0, "id": "00000931"}
+{"text": "The biggest mistake Digg made was they couldn't undo the change, or didn't want to, or just didn't.", "symptoms": [], "label_id": 0, "id": "00000932"}
+{"text": "Fatigue is lowest in the morning, brain fog is least while laying down.", "symptoms": [], "label_id": 0, "id": "00000933"}
+{"text": "My Fiestas dash looks like Yoshi: https://i.wheelsage.org/image/format/picture/picture-preview-large/f/ford/fiesta_zetec_s_red/ford_fiesta_zetec_s_red_8.jpg", "symptoms": [], "label_id": 0, "id": "00000934"}
+{"text": "They can't risk putting troops on the ground without guns, so they rely more and more on explosives to fight the enemy.", "symptoms": [], "label_id": 0, "id": "00000935"}
+{"text": "While I don't consider Rachel Maddow.", "symptoms": [], "label_id": 0, "id": "00000936"}
+{"text": "The cough syrup will mot work enough against the pain unfortunately.", "symptoms": [], "label_id": 0, "id": "00000937"}
+{"text": "Its not hard to learn\n\nYes it is.", "symptoms": [], "label_id": 0, "id": "00000938"}
+{"text": "You're a Bard with high charisma for fuck sake!", "symptoms": [], "label_id": 0, "id": "00000939"}
+{"text": "smash that reply button", "symptoms": [], "label_id": 0, "id": "0000093A"}
+{"text": "In others, it's shiny and new.", "symptoms": [], "label_id": 0, "id": "0000093B"}
+{"text": "I could never see myself being attracted to men or wanting relationships with them.", "symptoms": [], "label_id": 0, "id": "0000093C"}
+{"text": "I haven't found a canon answer, and only weak fanon answers.", "symptoms": [], "label_id": 0, "id": "0000093D"}
+{"text": "does he look like he's on a diet at all\n\nYes.", "symptoms": [], "label_id": 0, "id": "0000093E"}
+{"text": "I get however why you want to try it this way.", "symptoms": [], "label_id": 0, "id": "0000093F"}
+{"text": "When our purpose comes into conflict with a policy, we make sure our purpose wins.", "symptoms": [], "label_id": 0, "id": "00000940"}
+{"text": "Found the mobile user", "symptoms": [], "label_id": 0, "id": "00000941"}
+{"text": "We collect as little as possible to run the site; we share as little with advertisers as possible (specifically, we do not share individual browsing habits); and we want you to understand what you have control over (almost everything).", "symptoms": [], "label_id": 0, "id": "00000942"}
+{"text": "Whats proper English, the kind you use?", "symptoms": [], "label_id": 0, "id": "00000943"}
+{"text": "Honesty and open communication 2.", "symptoms": [], "label_id": 0, "id": "00000944"}
+{"text": "This!", "symptoms": [], "label_id": 0, "id": "00000945"}
+{"text": "These are good points.", "symptoms": [], "label_id": 0, "id": "00000946"}
+{"text": "r/thathappened", "symptoms": [], "label_id": 0, "id": "00000947"}
+{"text": "We're also treading carefully.", "symptoms": [], "label_id": 0, "id": "00000948"}
+{"text": "I've been super curious about \"queer.\"", "symptoms": [], "label_id": 0, "id": "00000949"}
+{"text": "Also... isnt LA Looks (the blue one) da bomb!!!", "symptoms": [], "label_id": 0, "id": "0000094A"}
+{"text": "Explain why you think you have it, then hear him/her out.", "symptoms": [], "label_id": 0, "id": "0000094B"}
+{"text": "Im the older sister.", "symptoms": [], "label_id": 0, "id": "0000094C"}
+{"text": "Needless to say, this meme did not go the way I expected it to.", "symptoms": [], "label_id": 0, "id": "0000094D"}
+{"text": "Here are some defintions you need to know:\n\nTotal revenue= selling price*quantity \n\nTotal cost=fixed costs+variable costs\n\nMarginal revenue is the derivative of the total revenue\n\nMarginal cost is the derivative of the total cost\n\nBreak-even: total cost=total revenue\n\nMaximum revenue: marginal revenue=0\n\nMaximum profit: marginal revenue=marginal costs\n\nCan you solve it now?", "symptoms": [], "label_id": 0, "id": "0000094E"}
+{"text": "In fact I have never gone to the doctor with the flu.", "symptoms": [], "label_id": 0, "id": "0000094F"}
+{"text": "It didn't mean that the monarch was a God, but that God itself influenced on who became a monarch, \"God's will\".", "symptoms": [], "label_id": 0, "id": "00000950"}
+{"text": "Im feeling more encouraged by the minute!", "symptoms": [], "label_id": 0, "id": "00000951"}
+{"text": "From the look of things, you're never going to get much higher than 50% unless you are the Soviet Union.", "symptoms": [], "label_id": 0, "id": "00000952"}
+{"text": "I'm hoping it'll get better and better the more we see each other", "symptoms": [], "label_id": 0, "id": "00000953"}
+{"text": "Many afternoons I wonder why my battery is less than 50% and it's because bluetooth has been on all day doing nothing besides draining my battery.", "symptoms": [], "label_id": 0, "id": "00000954"}
+{"text": "Do they exist digitally?", "symptoms": [], "label_id": 0, "id": "00000955"}
