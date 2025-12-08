@@ -1,6 +1,7 @@
 import argparse
 import gc
 import os
+import pickle
 import jieba
 import jieba.analyse
 import matplotlib.pyplot as plt
@@ -16,11 +17,10 @@ from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_sc
 from textwrap import wrap
 from torch import nn, optim, functional as F
 from torch.utils.data import Dataset, DataLoader
-from transformers import BertModel, BertTokenizer, AdamW, get_linear_schedule_with_warmup
+from transformers import BertModel, BertTokenizer, AdamW, RobertaTokenizer, RobertaModel, get_linear_schedule_with_warmup
 
 device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
-emotion_list = ['anger', 'brain dysfunction (forget)', 'emptiness', 'hopelessness', 'loneliness', 'sadness', 'suicide intent', 'worthlessness']
-symptom_list = ['Sadness', 'Pessimism', 'Sense_of_failure', 'Loss_of_Pleasure', 'Guilty_feelings', 'Sense_of_punishment', 'Self-dislike', 'Self-incrimination', 'Suicidal_ideas', 'Crying', 'Agitation', 'Social_withdrawal', 'Indecision', 'Feelings_of_worthlessness', 'Loss_of_energy', 'Change_of_sleep', 'Irritability', 'Changes_in_appetite', 'Concentration_difficulty', 'Tiredness_or_fatigue', 'Loss_of_interest_in_sex']
+
 
 class PreparedDataset():
     def __init__(self, ids, texts, categories, tokenizer, max_len):
@@ -93,7 +93,10 @@ class PreparedDataset():
 class CategoryClassifier(nn.Module):
     def __init__(self, n_labels, pretrained_model = 'bert-base-cased', hidden_sizes = [256, 128]):
         super(CategoryClassifier, self).__init__()
-        self.bert = BertModel.from_pretrained(pretrained_model)
+        if 'roberta' in pretrained_model:
+            self.bert = RobertaModel.from_pretrained(pretrained_model)
+        else:
+            self.bert = BertModel.from_pretrained(pretrained_model)
         self.drop = nn.Dropout(p=0.1)
         if hidden_sizes is None:
             self.hidden_sizes = []
@@ -373,7 +376,12 @@ def train_model(train_set, val_set, pretrained_model = 'bert-base-cased', hidden
                 epochs = 40, max_len = 256, batch_size = 8):
 
     # prepare dataset
-    tokenizer = BertTokenizer.from_pretrained(pretrained_model)
+    if 'roberta' in pretrained_model:
+        vocab_file = os.path.join(pretrained_model, 'vocab.json')
+        merges_file = os.path.join(pretrained_model, 'merges.txt')
+        tokenizer = RobertaTokenizer(vocab_file, merges_file)
+    else:
+        tokenizer = BertTokenizer.from_pretrained(pretrained_model)
 
     train_data_loader = create_data_loader(train_set, tokenizer, label_list, max_len, batch_size)
     val_data_loader = create_data_loader(val_set, tokenizer, label_list, max_len, batch_size)
@@ -476,7 +484,12 @@ def test_dataset(test_set, pretrained_model = 'bert-base-cased', hidden_sizes = 
                 saved_model_file = 'best_bert_model.bin', saved_best_threshold = 'best_threshold.json',
                 saved_history_file = 'best_bert_model.json', max_len = 256, batch_size = 8, best_x = 0.0, best_y = 0.0):
     
-    tokenizer = BertTokenizer.from_pretrained(pretrained_model)
+    if 'roberta' in pretrained_model:
+        vocab_file = os.path.join(pretrained_model, 'vocab.json')
+        merges_file = os.path.join(pretrained_model, 'merges.txt')
+        tokenizer = RobertaTokenizer(vocab_file, merges_file)
+    else:
+        tokenizer = BertTokenizer.from_pretrained(pretrained_model)
     best_threshold = json.load(open(saved_best_threshold, 'r'))
 
     #train_data_loader = create_data_loader(train_set, tokenizer, class_names, max_len, batch_size)
@@ -540,9 +553,13 @@ def test_dataset(test_set, pretrained_model = 'bert-base-cased', hidden_sizes = 
 
 def main(args):
 
-    train_set = read_list_from_jsonl_file(args.train_path)
-    val_set = read_list_from_jsonl_file(args.val_path)
-    test_set = read_list_from_jsonl_file(args.test_path)
+    train_path = "Dataset/train_"+args.dataset+".json"
+    val_path = "Dataset/val_"+args.dataset+".json"
+    test_path = "Dataset/test_"+args.dataset+".json"
+        
+    train_set = read_list_from_jsonl_file(train_path)
+    val_set = read_list_from_jsonl_file(val_path)
+    test_set = read_list_from_jsonl_file(test_path)
 
     global sample_weights
     sample_weights = {}
@@ -578,16 +595,12 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description='Training Parameters')
     parser.add_argument('--mode', type=str, default='train') # or test
-    parser.add_argument('--model_name', type=str, default='bert-base-cased') # or test
-    parser.add_argument('--train_path', type=str, default='dataset/train.json') 
-    parser.add_argument('--test_path', type=str, default='dataset/test.json')
-    parser.add_argument('--val_path', type=str, default='dataset/val.json')
+    parser.add_argument('--model_name', type=str, default='bert-base-cased') 
+    parser.add_argument('--dataset', type=str, default='depressionEMO')
     parser.add_argument('--epochs', type=int, default=40)
     parser.add_argument('--batch_size', type=int, default=4)
     parser.add_argument('--test_batch_size', type=int, default=16)
     parser.add_argument('--max_length', type=int, default=256)
-    parser.add_argument('--model_path', type=str, default='bart-base\checkpoint-452')
-    parser.add_argument('--test_file', type=str, default='dataset/test.json')
     parser.add_argument('--Beam_Search_Range', type=int, default=20)
     parser.add_argument('--Beam_Search_Step', type=float, default=0.1)
     
@@ -599,6 +612,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     print(args)
-    label_list = symptom_list if "BDISen" in args.train_path else emotion_list
+    with open("Dataset/"+args.dataset+"_labels.pkl", "rb") as f:
+        label_list = pickle.load(f)
 
     main(args)

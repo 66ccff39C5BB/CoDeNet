@@ -1,1 +1,7 @@
 __pycache__/**
+try.py
+test.sh
+train.sh
+xgb/
+temp.sh
+*bert*/
